@@ -104,15 +104,53 @@ line 259), and the AP verified all 32 messages, with all bytes in order
 \vspace{2cm}
 
 \subsection*{Q5}
-% Write your answer here and include the F/S/L comparison table.
-% For each condition, report: successful trials out of three; median and
-% minimum--maximum successful goodput (bytes/s); median DATA retransmissions
-% across all three trials; and the largest queue occupancy observed.
-% Use N/A for goodput when no trial succeeded.
-% Explain performance using your measurements and earlier traces. Include
-% integrity checks and full-queue discard counts.
-% Describe one bug fixed or a specific correctness check, with evidence.
-% Submit all nine trial rows separately in the required CSV file.
+\begin{table}[H]
+\centering
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\hline
+Condition & Successful trials & Median goodput (B/s) &
+Goodput range (B/s) & Median DATA retransmissions &
+Largest queue occupancy \\
+\hline
+F & 3/3 & 642062.823 & 633880.204--644837.511 & 0 & 2 \\
+S & 3/3 & 14596.905 & 14592.622--14597.476 & 0 & 8 \\
+L & 3/3 & 53609.039 & 48242.936--55756.446 & 199 & 4 \\
+\hline
+\end{tabular}%
+}
+\caption{Q5 results across the three trials for each condition.}
+\end{table}
+
+\textbf{Performance}
+F was the fastest condition, with a median goodput of 642062.823 B/s and no
+application delay. Its largest queue occupancy was 2 out of 8 slots. F1 and F2
+had no DATA retransmissions, while F3 had 38; the median across the three
+trials was 0.
+
+S was much slower than F, with a median goodput of 14596.905 B/s. The
+application's 100\,ms delay before each queue read limited how quickly it
+could consume messages. All three S trials reached a peak queue occupancy of
+8. S2 had 12 retransmissions, while S1 and S3 had none, giving a median of 0.
+
+L had a median goodput of 53609.039 B/s, lower than F but higher than S.
+The 5\% DATA loss caused frequent retransmissions: L1 had 199, L2 had 192,
+and L3 had 224, for a median of 199. L's queue peaked at 4 out of 8 slots,
+and there were no full-queue discards.
+
+\textbf{Correctness check}
+In L1, 32 DATA drops were injected. The transmitter eventually received ACK
+512 after 199 retransmissions. The AP verified all 512 messages and 746077
+bytes, with correct order, integrity, and exactly-once delivery
+(\texttt{order=1}, \texttt{integrity=1}, \texttt{unique=1}). The AP also
+reported zero full-queue discards (\texttt{full=0}). This shows that
+retransmission recovered the dropped DATA without losing or duplicating
+application deliveries. 
+
+Evidence: \texttt{logs/q5/ap\_q5-20261129T171145.180575Z.log}\\
+and \texttt{logs/q5/transmitter\_q5-20261129T172049.765037Z.log}.
+
 \vspace{2cm}
 
 \end{document}
