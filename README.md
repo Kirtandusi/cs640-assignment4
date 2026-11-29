@@ -1,4 +1,8 @@
-# Assignment 4 — Question 1 (group 10)
+# Assignment 4 — Question 2 (group 10)
+
+The current firmware implements Step 2. See [Q2 setup and capture](logs/q2/README.md) for the three environment pairs and log locations. Q1 firmware, configuration, and instructions are preserved at commit `2243a0c`.
+
+## Archived Q1 instructions (commit 2243a0c)
 
 Heltec WiFi LoRa 32 V3 firmware for Step 1 only. Both board roles live in this
 project: select the `ap` or `transmitter` PlatformIO environment. The default is

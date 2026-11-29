@@ -11,7 +11,11 @@
 
 constexpr char kSsid[] = "CS640-A4-10";
 constexpr char kPassword[] = "cs640wifi";
-constexpr char kRun[] = "q1-001";  // Change on both boards for each recorded run.
+#ifndef Q2_FAULT
+#define Q2_FAULT 0
+#endif
+constexpr const char *kRun = Q2_FAULT == 1 ? "q2-loss" :
+                             Q2_FAULT == 2 ? "q2-corrupt" : "q2-normal";
 QueueHandle_t messages;
 int rawSocket = -1;
 
@@ -95,82 +99,142 @@ void applicationTask(void *) {
   }
 }
 
+#endif
+
+// recv() includes IPv4, while sendto() takes just the transport packet.
+uint8_t *receiveHeader(uint8_t (&packet)[1536], size_t &length, bool wait) {
+  const int size = recv(rawSocket, packet, sizeof(packet), wait ? 0 : MSG_DONTWAIT);
+  if (size < 20 || packet[0] >> 4 != 4 || packet[9] != 253) return nullptr;
+  const size_t ihl = (packet[0] & 15) * 4;
+  if (ihl < 20 || ihl + a4::kHeader > static_cast<size_t>(size) ||
+      a4::read16(packet + 2) != size || (a4::read16(packet + 6) & 0x3fff)) return nullptr;
+  length = size - ihl;
+  return packet + ihl;
+}
+
+#if A4_AP
 void transportTask(void *) {
   uint8_t packet[1536];
   a4::Message message{};
+  uint32_t accepted = 0;
+  sockaddr_in peer{};
+  peer.sin_family = AF_INET;
+  bool injected = false;
   for (;;) {
-    const int size = recv(rawSocket, packet, sizeof(packet), 0);
-    if (size < 0) { LOG("recv error=%d\n", errno); vTaskDelay(pdMS_TO_TICKS(10)); continue; }
-    if (size < 20 || (packet[0] >> 4) != 4 || packet[9] != 253) continue;
-    const size_t ihl = (packet[0] & 0x0f) * 4;
-    if (ihl < 20 || ihl + a4::kHeader > static_cast<size_t>(size) ||
-        a4::read16(packet + 2) != size || (a4::read16(packet + 6) & 0x3fff)) continue;
-    uint8_t *header = packet + ihl;
-    uint32_t received = 0, computed = 0;
-    if (!a4::decode(header, size - ihl, message, received, computed)) {
-      LOG("RX discard malformed/wrong-port/bad-CRC received=%08lx computed=%08lx\n",
-          static_cast<unsigned long>(received), static_cast<unsigned long>(computed));
+    size_t size;
+    auto *header = receiveHeader(packet, size, true);
+    if (!header) continue;
+    const uint32_t seq = a4::read32(header + 4);
+    if (accepted == 0 && seq != 1) continue;
+    if (accepted && memcmp(packet + 12, &peer.sin_addr, 4)) continue;
+    if (Q2_FAULT == 1 && !injected && seq == 3) {
+      injected = true;
+      LOG("FAULT drop first DATA 3 before CRC length=%u\n", a4::read16(header + 12));
       continue;
     }
-    {
-      char hex[3 * a4::kHeader + 1]{};
-      for (size_t i = 0; i < a4::kHeader; ++i)
-        snprintf(hex + 3 * i, sizeof(hex) - 3 * i, "%02x ", header[i]);
-      LOG("DATA HEADER hex: %s\n", hex);
-      LOG("DECODE src=%u dst=%u seq=%lu ack=%lu length=%u window=%u CRC=%08lx recomputed=%08lx PASS IHL=%u\n",
-          a4::read16(header), a4::read16(header + 2),
-          static_cast<unsigned long>(a4::read32(header + 4)),
-          static_cast<unsigned long>(a4::read32(header + 8)), a4::read16(header + 12),
-          a4::read16(header + 14), static_cast<unsigned long>(received),
-          static_cast<unsigned long>(computed), static_cast<unsigned>(ihl));
-      LOG("Peer IP=%u.%u.%u.%u\n", packet[12], packet[13], packet[14], packet[15]);
+    uint32_t received = 0, computed = 0;
+    if (!a4::decode(header, size, message, received, computed)) {
+      LOG("discard DATA seq=%lu received_crc=%08lx computed_crc=%08lx\n", seq, received, computed);
+      continue;
     }
-    LOG("RX seq=%lu length=%u CRC=PASS\n",
-        static_cast<unsigned long>(a4::read32(header + 4)), message.length);
-    if (xQueueSend(messages, &message, 0) != pdTRUE) {
-      LOG("RX discard: queue full\n");
-    } else {
-      LOG("RX accepted seq=%lu into application queue port=6401\n",
-          static_cast<unsigned long>(a4::read32(header + 4)));
+    const char *result;
+    if (seq <= accepted) result = "duplicate";
+    else if (seq != accepted + 1) result = "out-of-order";
+    else if (xQueueSend(messages, &message, 0) != pdTRUE) result = "queue-full";
+    else {
+      result = "accepted";
+      if (!accepted) {
+        memcpy(&peer.sin_addr, packet + 12, 4);
+        LOG("sender IP=%s\n", inet_ntoa(peer.sin_addr));
+      }
+      ++accepted;
     }
-    // Step 1 deliberately sends no ACKs.
+    uint8_t ack[a4::kHeader]{};
+    a4::write16(ack, 6401);
+    a4::write16(ack + 2, 6400);
+    a4::write32(ack + 8, accepted);
+    a4::write16(ack + 14, 4);
+    a4::write32(ack + 16, a4::crc32(ack, sizeof(ack)));
+    int sent = sendto(rawSocket, ack, sizeof(ack), 0, reinterpret_cast<sockaddr *>(&peer), sizeof(peer));
+    LOG("RX DATA seq=%lu length=%u %s; TX ACK=%lu Window=4 result=%d\n",
+        seq, message.length, result, accepted, sent);
   }
 }
 #else
+a4::Message slots[8];
+SemaphoreHandle_t freeSlots, readySlots;
+a4::Message &slot(uint32_t seq) { return slots[(seq - 1) % 8]; }
+
 void applicationTask(void *) {
-  a4::Message message{};
-  for (uint32_t sequence = 1; sequence <= a4::kMessages; ++sequence) {
-    a4::generate(message, sequence);
-    xQueueSend(messages, &message, portMAX_DELAY);
+  for (uint32_t seq = 1; seq <= a4::kMessages; ++seq) {
+    xSemaphoreTake(freeSlots, portMAX_DELAY);
+    a4::generate(slot(seq), seq);
+    xSemaphoreGive(readySlots);
   }
   vTaskDelete(nullptr);
 }
+
 void transportTask(void *) {
-  sockaddr_in destination{};
-  destination.sin_family = AF_INET;
-  destination.sin_addr.s_addr = inet_addr("192.168.4.1");
-  // The raw socket has no UDP/TCP port; ports are in our custom header.
-  a4::Message message{};
-  uint8_t packet[a4::kHeader + a4::kMaxPayload];
-  LOG("IP acquired; AP receiver ready before association. First send delayed 2000 ms\n");
-  const uint32_t delayStarted = millis();
-  vTaskDelay(pdMS_TO_TICKS(2000));
-  LOG("INITIAL DELAY elapsed_ms=%lu target_ms=2000\n",
-      static_cast<unsigned long>(millis() - delayStarted));
-  unsigned successfulSends = 0;
-  for (uint32_t sequence = 1; sequence <= a4::kMessages; ++sequence) {
-    xQueueReceive(messages, &message, portMAX_DELAY);
-    const size_t length = a4::encode(packet, message);
-    const int sent = sendto(rawSocket, packet, length, 0,
-                            reinterpret_cast<sockaddr *>(&destination), sizeof(destination));
-    if (sent == static_cast<int>(length)) ++successfulSends;
-    LOG("TX first seq=%lu payload=%u transport_bytes=%u result=%d errno=%d\n",
-        static_cast<unsigned long>(sequence), message.length,
-        static_cast<unsigned>(length), sent, sent < 0 ? errno : 0);
-    if (sequence < a4::kMessages) vTaskDelay(pdMS_TO_TICKS(100));
+  sockaddr_in peer{};
+  peer.sin_family = AF_INET;
+  peer.sin_addr.s_addr = inet_addr("192.168.4.1");
+  uint8_t packet[1536];
+  uint32_t acked = 0, highest = 0, ready = 0, timer = 0, first = 0;
+  bool injected = false, started = false;
+  auto transmit = [&](uint32_t seq, bool retry) {
+    size_t size = a4::encode(packet, slot(seq));
+    int sent = sendto(rawSocket, packet, size, 0, reinterpret_cast<sockaddr *>(&peer), sizeof(peer));
+    LOG("TX %s seq=%lu length=%u result=%d As=%lu\n",
+        retry ? "retry" : "first", seq, slot(seq).length, sent, acked);
+    return sent == static_cast<int>(size);
+  };
+  while (acked < a4::kMessages) {
+    if (started && millis() - first >= 180000) {
+      LOG("RUN FAILED deadline As=%lu highest=%lu\n", acked, highest);
+      break;
+    }
+    while (xSemaphoreTake(readySlots, 0) == pdTRUE) ++ready;
+    while (highest < ready && highest < (acked ? acked + 4 : 1)) {
+      const uint32_t now = millis();
+      if (!started) { started = true; first = now; }
+      if (!transmit(highest + 1, false)) break;
+      if (highest == acked) timer = now;
+      ++highest;
+      LOG("outstanding=%lu..%lu timer_start_ms=%lu\n", acked + 1, highest, timer);
+    }
+    size_t size;
+    auto *h = receiveHeader(packet, size, false);
+    if (h && size == a4::kHeader && !memcmp(packet + 12, &peer.sin_addr, 4)) {
+      const uint32_t ack = a4::read32(h + 8);
+      if (Q2_FAULT == 2 && !injected && ack == 20) {
+        injected = true;
+        h[15] ^= 1;
+        LOG("FAULT first ACK 20 byte 15 XOR 01 before CRC\n");
+      }
+      uint32_t received = a4::read32(h + 16);
+      a4::write32(h + 16, 0);
+      uint32_t computed = a4::crc32(h, size);
+      if (received != computed || a4::read16(h) != 6401 || a4::read16(h + 2) != 6400 ||
+          a4::read32(h + 4) || a4::read16(h + 12) || a4::read16(h + 14) != 4 || ack > highest) {
+        LOG("reject ACK=%lu Window=%u received_crc=%08lx computed_crc=%08lx As=%lu highest=%lu\n",
+            ack, a4::read16(h + 14), received, computed, acked, highest);
+      } else {
+        LOG("RX valid ACK=%lu Window=4 previous_As=%lu\n", ack, acked);
+        if (ack > acked) {
+          timer = millis();
+          while (acked < ack) { ++acked; xSemaphoreGive(freeSlots); }
+        }
+      }
+    }
+    if (highest > acked && millis() - timer >= 500) {
+      LOG("TIMEOUT timer_start_ms=%lu elapsed_ms=%lu retransmit=%lu..%lu\n",
+          timer, millis() - timer, acked + 1, highest);
+      for (uint32_t seq = acked + 1; seq <= highest; ++seq) transmit(seq, true);
+      timer = millis();
+    }
+    vTaskDelay(1);
   }
-  LOG("TX complete: attempts=20 successful=%u no ACK/retry in Step 1; delivery requires AP verification\n", successfulSends);
-  LOG("Type l to replay this board transcript into your monitor log.\n");
+  if (acked == a4::kMessages) LOG("TX complete valid ACK 20\n");
   vTaskDelete(nullptr);
 }
 #endif
@@ -184,13 +248,19 @@ void setup() {
     for (;;) delay(1000);
   }
   LOG("RUN BEGIN; serial commands: l=replay saved transcript, r=restart board\n");
-  LOG("firmware=a4-q1-v2 role=%s N=20 slots=8 app_delay=0 send_interval=100 first_delay=2000 faults=none ACK/retry=disabled\n",
-      A4_AP ? "AP" : "transmitter");
+  LOG("firmware=a4-q2-v1 role=%s N=20 slots=8 app_delay=0 Window=4 timer_ms=500 fault=%s\n",
+      A4_AP ? "AP" : "transmitter", kRun);
   const uint8_t crcTest[] = "123456789";
   if (a4::crc32(crcTest, 9) != 0xcbf43926) fatal("CRC self-test failed");
   LOG("CRC self-test 123456789 = CBF43926 PASS\n");
+#if A4_AP
   messages = xQueueCreate(8, sizeof(a4::Message));
   if (!messages) fatal("queue allocation");
+#else
+  freeSlots = xSemaphoreCreateCounting(8, 8);
+  readySlots = xSemaphoreCreateCounting(8, 0);
+  if (!freeSlots || !readySlots) fatal("sender semaphore allocation");
+#endif
   // Initialize the IP stack without advertising an AP yet.
   WiFi.mode(WIFI_STA);
   rawSocket = socket(AF_INET, SOCK_RAW, 253);
