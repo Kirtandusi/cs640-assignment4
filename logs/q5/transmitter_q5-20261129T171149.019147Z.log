@@ -1,0 +1,16 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+Q5: enter condition and trial (F1-F3, S1-S3, L1-L3)
+[9201 ms][q5-f-01] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[9201 ms][q5-f-01] firmware=a4-q5-v1 role=transmitter condition=F N=512 slots=8 app_delay=0 data_timer_ms=500 update_timer_ms=500 loss_pct=0 prng=xorshift32 seed=2654435769
+[9222 ms][q5-f-01] CRC self-test 123456789 = CBF43926 PASS
+[9381 ms][q5-f-01] Client IP=192.168.4.2 AP IP=192.168.4.1
+[10556 ms][q5-f-01] Q5 TX ack=512 retransmissions=0 elapsed_ms=1174
+[10556 ms][q5-f-01] TX complete valid ACK 512
