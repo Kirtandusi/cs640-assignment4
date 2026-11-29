@@ -364,6 +364,76 @@ the receiver has already accepted DATA up to 16 (\texttt{ack=16}). Every
 message after the first behaves the same way; only message 1 is read
 immediately (1~ms after it is accepted).
 
+
+\paragraph{(c) From the sender log, choose one ACK $(a,w)$. Show the resulting $R$ and the new sequence numbers it allowed the sender to transmit.}
+
+The receiver acknowledges a highest sequence number of 1 ($ACK=1$) while advertising an available window size of 8 ($Window=8$), this means that the sender can send packets of sequence number 2--9. Therefore, the highest sequence number the sender is allowed to send is 9 ($R=9$).
+
+\textbf{Sender Log}
+
+\begin{small}
+\begin{verbatim}
+[5835 ms][q3-slow] RX valid ACK=1 Window=8
+    previous_As=1 R_before=8 R=9 highest=8
+\end{verbatim}
+\end{small}
+
+\paragraph{(d) Explain how the observed behavior prevents overflow, and compare the fast and slow runs.}
+
+\textbf{How Prevent Overflow:} \\ The receiver discourages the sender to send more packets than the receiver's queue can hold, telling the sender to stop transmitting when the receiver is out of space to store the incoming packets.
+
+\textbf{Compare Fast and Slow Runs:}
+
+The fast application takes 270 ms to fill while slow application takes 93 ms. This difference is due to the slow AP taking longer to process data, which saturates the queue faster, as opposed to the fast AP which processes data without an intentional delay.
+
+However, once all the packets are successfully transmitted from the sender to the receiver, and the application starts clearing the queue, we notice a significant difference in time (fast application takes 235ms to drain while slow application takes 826ms). There is also a significant difference in the total processing time, with the fast run taking 1180ms while the slow run taking 3841ms.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{q3-fast.png}
+    \caption{Queue occupancy $Q$ and advertised window $W$ during the fast run (AP clock).}
+    \label{fig:queue-window-fast}
+\end{figure}
+
+AP (receiver) log -- excluding acks.
+
+\begin{center}
+\begin{tabular}{|l|r|r|r|}
+\hline
+ & \textbf{Fill (ms)} & \textbf{Drain (ms)} &
+ \textbf{Total Processing Time (ms)} \\ \hline
+\textbf{Fast}       & 270  & 235  & 1180 \\ 
+\textbf{Slow}       & 93   & 826  & 3841 \\
+\textbf{Difference} & -177 & +591 & +2661 \\ \hline
+\end{tabular}
+\end{center}
+
+Fill = first accepted DATA to first $Q=8$.
+
+Drain = last accepted DATA (seq 32) to last application read.
+
+Total processing time = first accepted DATA to last application read.
+
+Difference = slow $-$ fast.
+
+\textbf{Fill}
+\begin{itemize}
+    \item Fast: $4951 - 4681 = 270$ ms
+    \item Slow: $16294 - 16201 = 93$ ms
+\end{itemize}
+
+\textbf{Drain}
+\begin{itemize}
+    \item Fast: $5861 - 5626 = 235$ ms
+    \item Slow: $20042 - 19216 = 826$ ms
+\end{itemize}
+
+\textbf{Total Processing Time}
+\begin{itemize}
+    \item Fast: $5861 - 4681 = 1180$ ms
+    \item Slow: $20042 - 16201 = 3841$ ms
+\end{itemize}
+
 % Q3 (c) and (d): to be added.
 \vspace{2cm}
 
