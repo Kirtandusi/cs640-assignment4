@@ -172,13 +172,121 @@ events within each board only.
 \vspace{2cm}
 
 \subsection*{Q2}
-% Write your answer here.
-% Annotate the normal-delivery trace to show several outstanding DATA packets.
-% For the DATA 3 loss, show repeated ACKs, discarded out-of-order packets,
-% the timeout, and the retransmitted range.
-% For the corrupted final ACK, show received/recomputed CRCs, rejection before
-% state changes, and recovery without duplicate application delivery.
-% Compare the observed timeout with 500 ms using one board's timestamps.
+\textbf{Evidence:} firmware \texttt{a4-q2-v1}, $N=20$, 8 sender slots, 8
+receiver slots, fixed Window 4, 500~ms timer. Logs are in \texttt{logs/q2/}:
+\texttt{normal/recieve.log}, \texttt{loss/ap\_loss-20261129T162448\ldots log},
+\texttt{loss/transmitter\_loss-20261129T162450\ldots log},
+\texttt{corrupt/ap\_corrupt-20261129T162936\ldots log} and
+\texttt{corrupt/transmitter\_corrupt-20261129T162940\ldots log} (second reset
+cycle, from line 355). Timestamps are never compared across boards.
+
+\paragraph{(a) Pipelining during normal delivery.}
+AP receiver trace (\texttt{normal/recieve.log}, lines 28--36):
+\begin{small}
+\begin{verbatim}
+[45488 ms][q2-normal] RX DATA seq=13 length=1460 accepted; TX ACK=13 Window=4
+[45509 ms][q2-normal] RX DATA seq=14 length=1460 queue-full; TX ACK=13 Window=4
+[45520 ms][q2-normal] RX DATA seq=15 length=1460 out-of-order; TX ACK=13 Window=4
+[45541 ms][q2-normal] RX DATA seq=16 length=1460 out-of-order; TX ACK=13 Window=4
+[45552 ms][q2-normal] RX DATA seq=17 length=1460 out-of-order; TX ACK=13 Window=4
+\end{verbatim}
+\end{small}
+Here the receiver's highest acknowledged number is 13, yet DATA 14, 15, 16 and
+17 all arrive back to back. With $A_s=13$ and the window of 4, the sender may
+transmit up to sequence $13+4=17$, so four DATA packets (14--17) were
+outstanding at the same time, without any ACK between them. DATA 14 was
+discarded because the application queue was full at that moment, and 15--17
+were then discarded as out of order. Go-Back-N recovered them: DATA 14 is
+accepted at 46035~ms (line 60) and the run finishes with all 20 messages
+verified.
+
+\paragraph{(b) Recovery from a lost DATA packet.}
+The receiver dropped the first copy of DATA 3 (AP log \texttt{ap\_loss},
+lines 59--77):
+\begin{small}
+\begin{verbatim}
+[34194 ms] RX DATA seq=2 length=1460 accepted; TX ACK=2 Window=4
+[34205 ms] FAULT drop first DATA 3 before CRC length=1460
+[34225 ms] RX DATA seq=4 length=1460 out-of-order; TX ACK=2 Window=4
+[34236 ms] RX DATA seq=5 length=1460 out-of-order; TX ACK=2 Window=4
+[34257 ms] RX DATA seq=6 length=1460 out-of-order; TX ACK=2 Window=4
+[34742 ms] RX DATA seq=3 length=1460 accepted; TX ACK=3 Window=4
+[34763 ms] RX DATA seq=4 length=1460 accepted; TX ACK=4 Window=4
+[34784 ms] RX DATA seq=5 length=1460 accepted; TX ACK=5 Window=4
+[34795 ms] RX DATA seq=6 length=1460 accepted; TX ACK=6 Window=4
+\end{verbatim}
+\end{small}
+\begin{itemize}
+\item \textbf{Repeated ACK number:} ACK 2 is sent again for each of DATA 4, 5
+and 6.
+\item \textbf{Discarded out-of-order packets:} DATA 4, 5 and 6 arrive ahead of
+the missing DATA 3 and are discarded without buffering.
+\item \textbf{Timer expiry and retransmitted range:} the sender log shows the
+500~ms timer expiring and the whole outstanding range being resent
+(\texttt{transmitter\_loss-20261129T162450\ldots log}, lines 1--5):
+\begin{small}
+\begin{verbatim}
+[6411 ms] TIMEOUT timer_start_ms=5911 elapsed_ms=500 retransmit=3..6
+[6412 ms] TX retry seq=3 length=1460 result=1480 As=2
+[6413 ms] TX retry seq=4 length=1460 result=1480 As=2
+[6425 ms] TX retry seq=5 length=1460 result=1480 As=2
+[6426 ms] TX retry seq=6 length=1460 result=1480 As=2
+\end{verbatim}
+\end{small}
+The retransmitted range is DATA 3 through 6, starting from the oldest
+unacknowledged packet ($A_s=2$).
+\item \textbf{Timer versus 500~ms:} on the sender's clock the timer started
+at 5911~ms and expired at 6411~ms, an elapsed time of 500~ms (retransmission
+begins 1~ms later). On the AP's clock, the dropped DATA 3 (34205~ms) is
+replaced by the retransmitted copy at 34742~ms, 537~ms later, i.e. the 500~ms
+timeout plus transmission and processing delay.
+\end{itemize}
+After DATA 3 is accepted, the receiver's ACK advances one packet at a time and
+all 20 messages are delivered once and verified (\texttt{APP SUMMARY
+messages=20 bytes=27757 \ldots\ PASS}, line 141).
+
+\textit{Note:} the loss sender log we captured begins mid-run (the monitor was
+attached late), so we cite only its first timeout. We did not confirm that it
+is from the same reset cycle as the AP log above, so the timer comparison uses
+each board's own clock separately.
+
+\paragraph{(c) Recovery from a corrupted final ACK.}
+Transmitter log (\texttt{transmitter\_corrupt-\ldots log}, lines 427--432):
+\begin{small}
+\begin{verbatim}
+[2196 ms] FAULT first ACK 20 byte 15 XOR 01 before CRC
+[2196 ms] reject ACK=20 Window=5 received_crc=1241ac4c
+    computed_crc=2f2185fc As=19 highest=20
+[2685 ms] TIMEOUT timer_start_ms=2185 elapsed_ms=500 retransmit=20..20
+[2686 ms] TX retry seq=20 length=17 result=37 As=19
+[2697 ms] RX valid ACK=20 Window=4 previous_As=19
+[2698 ms] TX complete valid ACK 20
+\end{verbatim}
+\end{small}
+\begin{itemize}
+\item \textbf{CRCs:} flipping the lowest bit of byte 15 changes Window from 4
+to 5 without recomputing the CRC. The received CRC (\texttt{1241ac4c}) differs
+from the recomputed one (\texttt{2f2185fc}), so the ACK fails verification.
+\item \textbf{Rejection before state changes:} the sender logs only
+\texttt{reject}; $A_s$ stays 19 and no ACK, window or timer update is applied.
+\item \textbf{Retransmission:} the timer expires 500~ms after it started
+(2185~ms $\to$ 2685~ms) and DATA 20 is resent. The next ACK 20 is valid and
+the sender completes (\texttt{TX complete valid ACK 20}).
+\item \textbf{No duplicate delivery:} the AP accepted DATA 20 once and later
+saw the retransmitted copy as a duplicate (AP log
+\texttt{ap\_corrupt-\ldots log}, lines 86, 98 and 101):
+\begin{small}
+\begin{verbatim}
+[42222 ms] RX DATA seq=20 length=17 accepted; TX ACK=20 Window=4
+[42315 ms] APP SUMMARY messages=20 bytes=27757 order/length/every-byte=PASS
+[42706 ms] RX DATA seq=20 length=17 duplicate; TX ACK=20 Window=4
+\end{verbatim}
+\end{small}
+The duplicate is re-ACKed but not delivered again, so the application received
+exactly 20 messages. The gap between the accepted copy and the duplicate on
+the AP clock (42222 $\to$ 42706~ms, 484~ms) is consistent with the sender's
+500~ms timeout.
+\end{itemize}
 \vspace{2cm}
 
 \subsection*{Q3}
