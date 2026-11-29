@@ -1,0 +1,101 @@
+PS      : 0x00060036  A0      : 0x8037dac8  A1�ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1195 ms][q2-corrupt] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1196 ms][q2-corrupt] firmware=a4-q2-v1 role=AP N=20 slots=8 app_delay=0 Window=4 timer_ms=500 fault=q2-corrupt
+[1206 ms][q2-corrupt] CRC self-test 123456789 = CBF43926 PASS
+[1274 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=1274 expected=1
+[1282 ms][q2-corrupt] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401
+[41379 ms][q2-corrupt] sender IP=192.168.4.2
+[41379 ms][q2-corrupt] APP delivery number=1 expected=1 length=1460 wait_ms=40105 Q=0 verify=PASS
+[41389 ms][q2-corrupt] RX DATA seq=1 length=1460 accepted; TX ACK=1 Window=4 result=20
+[41390 ms][q2-corrupt] APP timing wait_start_ms=1274 delivery_ms=41379 blocked_interval_ms=40105
+[41400 ms][q2-corrupt] RX DATA seq=2 length=1460 accepted; TX ACK=2 Window=4 result=20
+[41411 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41401 expected=2
+[41421 ms][q2-corrupt] RX DATA seq=3 length=1460 accepted; TX ACK=3 Window=4 result=20
+[41422 ms][q2-corrupt] APP delivery number=2 expected=2 length=1460 wait_ms=21 Q=2 verify=PASS
+[41432 ms][q2-corrupt] RX DATA seq=4 length=1460 accepted; TX ACK=4 Window=4 result=20
+[41443 ms][q2-corrupt] APP timing wait_start_ms=41401 delivery_ms=41422 blocked_interval_ms=21
+[41453 ms][q2-corrupt] RX DATA seq=5 length=1460 accepted; TX ACK=5 Window=4 result=20
+[41454 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41454 expected=3
+[41464 ms][q2-corrupt] RX DATA seq=6 length=1460 accepted; TX ACK=6 Window=4 result=20
+[41475 ms][q2-corrupt] APP delivery number=3 expected=3 length=1460 wait_ms=11 Q=3 verify=PASS
+[41475 ms][q2-corrupt] APP timing wait_start_ms=41454 delivery_ms=41465 blocked_interval_ms=11
+[41485 ms][q2-corrupt] RX DATA seq=7 length=1460 accepted; TX ACK=7 Window=4 result=20
+[41496 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41486 expected=4
+[41506 ms][q2-corrupt] RX DATA seq=8 length=1460 accepted; TX ACK=8 Window=4 result=20
+[41506 ms][q2-corrupt] APP delivery number=4 expected=4 length=1460 wait_ms=20 Q=4 verify=PASS
+[41517 ms][q2-corrupt] RX DATA seq=9 length=1460 accepted; TX ACK=9 Window=4 result=20
+[41527 ms][q2-corrupt] APP timing wait_start_ms=41486 delivery_ms=41506 blocked_interval_ms=20
+[41538 ms][q2-corrupt] RX DATA seq=10 length=1460 accepted; TX ACK=10 Window=4 result=20
+[41538 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41538 expected=5
+[41548 ms][q2-corrupt] RX DATA seq=11 length=1460 accepted; TX ACK=11 Window=4 result=20
+[41559 ms][q2-corrupt] APP delivery number=5 expected=5 length=1460 wait_ms=11 Q=6 verify=PASS
+[41569 ms][q2-corrupt] RX DATA seq=12 length=1460 accepted; TX ACK=12 Window=4 result=20
+[41570 ms][q2-corrupt] APP timing wait_start_ms=41538 delivery_ms=41549 blocked_interval_ms=11
+[41580 ms][q2-corrupt] RX DATA seq=13 length=1460 accepted; TX ACK=13 Window=4 result=20
+[41591 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41581 expected=6
+[41601 ms][q2-corrupt] RX DATA seq=14 length=1460 queue-full; TX ACK=13 Window=4 result=20
+[41602 ms][q2-corrupt] APP delivery number=6 expected=6 length=1460 wait_ms=21 Q=7 verify=PASS
+[41613 ms][q2-corrupt] RX DATA seq=15 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[41623 ms][q2-corrupt] APP timing wait_start_ms=41581 delivery_ms=41602 blocked_interval_ms=21
+[41634 ms][q2-corrupt] RX DATA seq=16 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[41634 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41634 expected=7
+[41644 ms][q2-corrupt] RX DATA seq=17 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[41655 ms][q2-corrupt] APP delivery number=7 expected=7 length=1460 wait_ms=11 Q=6 verify=PASS
+[41665 ms][q2-corrupt] APP timing wait_start_ms=41634 delivery_ms=41645 blocked_interval_ms=11
+[41675 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41675 expected=8
+[41675 ms][q2-corrupt] APP delivery number=8 expected=8 length=1460 wait_ms=0 Q=5 verify=PASS
+[41686 ms][q2-corrupt] APP timing wait_start_ms=41675 delivery_ms=41675 blocked_interval_ms=0
+[41696 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41696 expected=9
+[41706 ms][q2-corrupt] APP delivery number=9 expected=9 length=1460 wait_ms=10 Q=4 verify=PASS
+[41717 ms][q2-corrupt] APP timing wait_start_ms=41696 delivery_ms=41706 blocked_interval_ms=10
+[41717 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41717 expected=10
+[41727 ms][q2-corrupt] APP delivery number=10 expected=10 length=1460 wait_ms=10 Q=3 verify=PASS
+[41737 ms][q2-corrupt] APP timing wait_start_ms=41717 delivery_ms=41727 blocked_interval_ms=10
+[41748 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41748 expected=11
+[41758 ms][q2-corrupt] APP delivery number=11 expected=11 length=1460 wait_ms=10 Q=2 verify=PASS
+[41758 ms][q2-corrupt] APP timing wait_start_ms=41748 delivery_ms=41758 blocked_interval_ms=10
+[41768 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41768 expected=12
+[41779 ms][q2-corrupt] APP delivery number=12 expected=12 length=1460 wait_ms=11 Q=1 verify=PASS
+[41789 ms][q2-corrupt] APP timing wait_start_ms=41768 delivery_ms=41779 blocked_interval_ms=11
+[41799 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41799 expected=13
+[41799 ms][q2-corrupt] APP delivery number=13 expected=13 length=1460 wait_ms=0 Q=0 verify=PASS
+[41810 ms][q2-corrupt] APP timing wait_start_ms=41799 delivery_ms=41799 blocked_interval_ms=0
+[41820 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=41820 expected=14
+[42115 ms][q2-corrupt] APP delivery number=14 expected=14 length=1460 wait_ms=295 Q=0 verify=PASS
+[42116 ms][q2-corrupt] APP timing wait_start_ms=41820 delivery_ms=42115 blocked_interval_ms=295
+[42126 ms][q2-corrupt] RX DATA seq=14 length=1460 accepted; TX ACK=14 Window=4 result=20
+[42136 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42126 expected=15
+[42147 ms][q2-corrupt] RX DATA seq=15 length=1460 accepted; TX ACK=15 Window=4 result=20
+[42148 ms][q2-corrupt] APP delivery number=15 expected=15 length=1460 wait_ms=22 Q=1 verify=PASS
+[42158 ms][q2-corrupt] RX DATA seq=16 length=1460 accepted; TX ACK=16 Window=4 result=20
+[42169 ms][q2-corrupt] APP timing wait_start_ms=42126 delivery_ms=42148 blocked_interval_ms=22
+[42179 ms][q2-corrupt] RX DATA seq=17 length=1460 accepted; TX ACK=17 Window=4 result=20
+[42180 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42180 expected=16
+[42190 ms][q2-corrupt] RX DATA seq=18 length=1460 accepted; TX ACK=18 Window=4 result=20
+[42201 ms][q2-corrupt] APP delivery number=16 expected=16 length=1460 wait_ms=11 Q=2 verify=PASS
+[42211 ms][q2-corrupt] RX DATA seq=19 length=1460 accepted; TX ACK=19 Window=4 result=20
+[42212 ms][q2-corrupt] APP timing wait_start_ms=42180 delivery_ms=42191 blocked_interval_ms=11
+[42222 ms][q2-corrupt] RX DATA seq=20 length=17 accepted; TX ACK=20 Window=4 result=20
+[42232 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42222 expected=17
+[42243 ms][q2-corrupt] APP delivery number=17 expected=17 length=1460 wait_ms=21 Q=3 verify=PASS
+[42243 ms][q2-corrupt] APP timing wait_start_ms=42222 delivery_ms=42243 blocked_interval_ms=21
+[42253 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42253 expected=18
+[42264 ms][q2-corrupt] APP delivery number=18 expected=18 length=1460 wait_ms=11 Q=2 verify=PASS
+[42274 ms][q2-corrupt] APP timing wait_start_ms=42253 delivery_ms=42264 blocked_interval_ms=11
+[42284 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42284 expected=19
+[42284 ms][q2-corrupt] APP delivery number=19 expected=19 length=1460 wait_ms=0 Q=1 verify=PASS
+[42295 ms][q2-corrupt] APP timing wait_start_ms=42284 delivery_ms=42284 blocked_interval_ms=0
+[42305 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42305 expected=20
+[42315 ms][q2-corrupt] APP delivery number=20 expected=20 length=17 wait_ms=10 Q=0 verify=PASS
+[42315 ms][q2-corrupt] APP SUMMARY messages=20 bytes=27757 order/length/every-byte=PASS
+[42325 ms][q2-corrupt] APP timing wait_start_ms=42305 delivery_ms=42315 blocked_interval_ms=10
+[42336 ms][q2-corrupt] APP WAIT: blocking on port 6401 queue wait_start_ms=42336 expected=21
+[42706 ms][q2-corrupt] RX DATA seq=20 length=17 duplicate; TX ACK=20 Window=4 result=20

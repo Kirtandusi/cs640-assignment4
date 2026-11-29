@@ -1,0 +1,139 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1196 ms][q2-normal] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1196 ms][q2-normal] firmware=a4-q2-v1 role=AP N=20 slots=8 app_delay=0 Window=4 timer_ms=500 fault=q2-normal
+[1206 ms][q2-normal] CRC self-test 123456789 = CBF43926 PASS
+[1270 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=1270 expected=1
+[1278 ms][q2-normal] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401
+[10577 ms][q2-normal] sender IP=192.168.4.2
+[10577 ms][q2-normal] APP delivery number=1 expected=1 length=1460 wait_ms=9307 Q=0 verify=PASS
+[10588 ms][q2-normal] RX DATA seq=1 length=1460 accepted; TX ACK=1 Window=4 result=20
+[10588 ms][q2-normal] APP timing wait_start_ms=1270 delivery_ms=10577 blocked_interval_ms=9307
+[10598 ms][q2-normal] RX DATA seq=2 length=1460 accepted; TX ACK=2 Window=4 result=20
+[10609 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10599 expected=2
+[10619 ms][q2-normal] RX DATA seq=3 length=1460 accepted; TX ACK=3 Window=4 result=20
+[10620 ms][q2-normal] APP delivery number=2 expected=2 length=1460 wait_ms=21 Q=2 verify=PASS
+[10630 ms][q2-normal] RX DATA seq=4 length=1460 accepted; TX ACK=4 Window=4 result=20
+[10641 ms][q2-normal] APP timing wait_start_ms=10599 delivery_ms=10620 blocked_interval_ms=21
+[10641 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10641 expected=3
+[10651 ms][q2-normal] RX DATA seq=5 length=1460 accepted; TX ACK=5 Window=4 result=20
+[10662 ms][q2-normal] APP delivery number=3 expected=3 length=1460 wait_ms=11 Q=2 verify=PASS
+[10672 ms][q2-normal] RX DATA seq=6 length=1460 accepted; TX ACK=6 Window=4 result=20
+[10673 ms][q2-normal] APP timing wait_start_ms=10641 delivery_ms=10652 blocked_interval_ms=11
+[10683 ms][q2-normal] RX DATA seq=7 length=1460 accepted; TX ACK=7 Window=4 result=20
+[10694 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10684 expected=4
+[10705 ms][q2-normal] RX DATA seq=8 length=1460 accepted; TX ACK=8 Window=4 result=20
+[10705 ms][q2-normal] APP delivery number=4 expected=4 length=1460 wait_ms=21 Q=4 verify=PASS
+[10715 ms][q2-normal] RX DATA seq=9 length=1460 accepted; TX ACK=9 Window=4 result=20
+[10726 ms][q2-normal] APP timing wait_start_ms=10684 delivery_ms=10705 blocked_interval_ms=21
+[10736 ms][q2-normal] RX DATA seq=10 length=1460 accepted; TX ACK=10 Window=4 result=20
+[10737 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10737 expected=5
+[10747 ms][q2-normal] RX DATA seq=11 length=1460 accepted; TX ACK=11 Window=4 result=20
+[10758 ms][q2-normal] APP delivery number=5 expected=5 length=1460 wait_ms=11 Q=6 verify=PASS
+[10758 ms][q2-normal] APP timing wait_start_ms=10737 delivery_ms=10748 blocked_interval_ms=11
+[10768 ms][q2-normal] RX DATA seq=12 length=1460 accepted; TX ACK=12 Window=4 result=20
+[10779 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10768 expected=6
+[10789 ms][q2-normal] RX DATA seq=13 length=1460 accepted; TX ACK=13 Window=4 result=20
+[10790 ms][q2-normal] APP delivery number=6 expected=6 length=1460 wait_ms=22 Q=7 verify=PASS
+[10800 ms][q2-normal] RX DATA seq=14 length=1460 queue-full; TX ACK=13 Window=4 result=20
+[10811 ms][q2-normal] APP timing wait_start_ms=10768 delivery_ms=10790 blocked_interval_ms=22
+[10821 ms][q2-normal] RX DATA seq=15 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[10822 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10822 expected=7
+[10832 ms][q2-normal] RX DATA seq=16 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[10843 ms][q2-normal] APP delivery number=7 expected=7 length=1460 wait_ms=11 Q=6 verify=PASS
+[10853 ms][q2-normal] RX DATA seq=17 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[10853 ms][q2-normal] APP timing wait_start_ms=10822 delivery_ms=10833 blocked_interval_ms=11
+[10864 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10864 expected=8
+[10874 ms][q2-normal] APP delivery number=8 expected=8 length=1460 wait_ms=10 Q=5 verify=PASS
+[10884 ms][q2-normal] APP timing wait_start_ms=10864 delivery_ms=10874 blocked_interval_ms=10
+[10894 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10894 expected=9
+[10895 ms][q2-normal] APP delivery number=9 expected=9 length=1460 wait_ms=1 Q=4 verify=PASS
+[10905 ms][q2-normal] APP timing wait_start_ms=10894 delivery_ms=10895 blocked_interval_ms=1
+[10915 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10915 expected=10
+[10926 ms][q2-normal] APP delivery number=10 expected=10 length=1460 wait_ms=11 Q=3 verify=PASS
+[10936 ms][q2-normal] APP timing wait_start_ms=10915 delivery_ms=10926 blocked_interval_ms=11
+[10936 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10936 expected=11
+[10946 ms][q2-normal] APP delivery number=11 expected=11 length=1460 wait_ms=10 Q=2 verify=PASS
+[10957 ms][q2-normal] APP timing wait_start_ms=10936 delivery_ms=10946 blocked_interval_ms=10
+[10967 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10967 expected=12
+[10967 ms][q2-normal] APP delivery number=12 expected=12 length=1460 wait_ms=0 Q=1 verify=PASS
+[10977 ms][q2-normal] APP timing wait_start_ms=10967 delivery_ms=10967 blocked_interval_ms=0
+[10988 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=10988 expected=13
+[10998 ms][q2-normal] APP delivery number=13 expected=13 length=1460 wait_ms=10 Q=0 verify=PASS
+[11008 ms][q2-normal] APP timing wait_start_ms=10988 delivery_ms=10998 blocked_interval_ms=10
+[11008 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11008 expected=14
+[11314 ms][q2-normal] APP delivery number=14 expected=14 length=1460 wait_ms=306 Q=0 verify=PASS
+[11315 ms][q2-normal] APP timing wait_start_ms=11008 delivery_ms=11314 blocked_interval_ms=306
+[11325 ms][q2-normal] RX DATA seq=14 length=1460 accepted; TX ACK=14 Window=4 result=20
+[11335 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11325 expected=15
+[11346 ms][q2-normal] RX DATA seq=15 length=1460 accepted; TX ACK=15 Window=4 result=20
+[11346 ms][q2-normal] APP delivery number=15 expected=15 length=1460 wait_ms=21 Q=0 verify=PASS
+[11356 ms][q2-normal] RX DATA seq=16 length=1460 accepted; TX ACK=16 Window=4 result=20
+[11367 ms][q2-normal] APP timing wait_start_ms=11325 delivery_ms=11346 blocked_interval_ms=21
+[11377 ms][q2-normal] RX DATA seq=17 length=1460 accepted; TX ACK=17 Window=4 result=20
+[11378 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11378 expected=16
+[11388 ms][q2-normal] RX DATA seq=18 length=1460 accepted; TX ACK=18 Window=4 result=20
+[11399 ms][q2-normal] APP delivery number=16 expected=16 length=1460 wait_ms=11 Q=2 verify=PASS
+[11409 ms][q2-normal] RX DATA seq=19 length=1460 accepted; TX ACK=19 Window=4 result=20
+[11410 ms][q2-normal] APP timing wait_start_ms=11378 delivery_ms=11389 blocked_interval_ms=11
+[11420 ms][q2-normal] RX DATA seq=20 length=17 accepted; TX ACK=20 Window=4 result=20
+[11430 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11420 expected=17
+[11431 ms][q2-normal] APP delivery number=17 expected=17 length=1460 wait_ms=10 Q=3 verify=PASS
+[11441 ms][q2-normal] APP timing wait_start_ms=11420 delivery_ms=11430 blocked_interval_ms=10
+[11451 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11451 expected=18
+[11461 ms][q2-normal] APP delivery number=18 expected=18 length=1460 wait_ms=10 Q=2 verify=PASS
+[11472 ms][q2-normal] APP timing wait_start_ms=11451 delivery_ms=11461 blocked_interval_ms=10
+[11472 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11472 expected=19
+[11482 ms][q2-normal] APP delivery number=19 expected=19 length=1460 wait_ms=10 Q=1 verify=PASS
+[11492 ms][q2-normal] APP timing wait_start_ms=11472 delivery_ms=11482 blocked_interval_ms=10
+[11503 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11503 expected=20
+[11513 ms][q2-normal] APP delivery number=20 expected=20 length=17 wait_ms=10 Q=0 verify=PASS
+[11513 ms][q2-normal] APP SUMMARY messages=20 bytes=27757 order/length/every-byte=PASS
+[11523 ms][q2-normal] APP timing wait_start_ms=11503 delivery_ms=11513 blocked_interval_ms=10
+[11534 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=11534 expected=21
+[57983 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[58481 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[58981 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[59482 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[59983 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[60484 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[60985 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[61490 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[61988 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[62492 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[62991 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[63494 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[64003 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[64505 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[65006 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[65507 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[66007 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[66509 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[67010 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[67511 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[68013 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[68515 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[69016 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[69528 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[70028 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[70529 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[71030 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[71533 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[72032 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[72535 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[73047 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[73550 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[74052 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[74551 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[75051 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[75553 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[76054 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[76558 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[77056 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20

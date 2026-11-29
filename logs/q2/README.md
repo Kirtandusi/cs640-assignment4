@@ -15,6 +15,8 @@ pio run -e ENV -t upload --upload-port PORT
 pio device monitor -e ENV --port PORT
 ```
 
+Each monitor captures only its own USB port. If only the AP has a monitor, the sender transcript stays in the transmitter's RAM. To recover it, keep the transmitter powered, attach its USB data port, open the matching transmitter monitor, and type lowercase `l`. Opening the monitor uses inactive DTR and RTS. Resetting or uploading clears the saved transcript. If the transmitter uses another computer, its monitor saves under that computer's project directory.
+
 Reset the AP, wait for AP READY, then reset the transmitter. Each open monitor prints its save path and flushes incoming output to a unique environment/UTC file. Repeat runs get separate files. Use the two files from the same reset cycle. Type `l` to replay the RAM transcript if a monitor opened late. Count each event once. The sender reports completion on valid ACK 20 or failure after 180 seconds. Check the AP independently for the 20-message, 27,757-byte PASS summary.
 
 Save separate run directories for normal delivery, first-copy DATA 3 loss,
