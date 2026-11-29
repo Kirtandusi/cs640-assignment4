@@ -1,0 +1,1191 @@
+[6411 ms][q2-loss] TIMEOUT timer_start_ms=5911 elapsed_ms=500 retransmit=3..6
+[6412 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[6413 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[6425 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[6426 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[6937 ms][q2-loss] TIMEOUT timer_start_ms=6437 elapsed_ms=500 retransmit=3..6
+[6938 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[6939 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[6951 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[6952 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[7463 ms][q2-loss] TIMEOUT timer_start_ms=6963 elapsed_ms=500 retransmit=3..6
+[7464 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[7466 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[7477 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[7478 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[7989 ms][q2-loss] TIMEOUT timer_start_ms=7489 elapsed_ms=500 retransmit=3..6
+[7990 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[7992 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[8003 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[8004 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[8515 ms][q2-loss] TIMEOUT timer_start_ms=8015 elapsed_ms=500 retransmit=3..6
+[8516 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[8518 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[8529 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[8530 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[9041 ms][q2-loss] TIMEOUT timer_start_ms=8541 elapsed_ms=500 retransmit=3..6
+[9042 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[9044 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[9055 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[9056 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[9567 ms][q2-loss] TIMEOUT timer_start_ms=9067 elapsed_ms=500 retransmit=3..6
+[9568 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[9570 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[9581 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[9583 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[10093 ms][q2-loss] TIMEOUT timer_start_ms=9593 elapsed_ms=500 retransmit=3..6
+[10094 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[10096 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[10107 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[10108 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[10619 ms][q2-loss] TIMEOUT timer_start_ms=10119 elapsed_ms=500 retransmit=3..6
+[10620 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[10622 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[10633 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[10635 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[11145 ms][q2-loss] TIMEOUT timer_start_ms=10645 elapsed_ms=500 retransmit=3..6
+[11146 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[11148 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[11159 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[11160 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[11671 ms][q2-loss] TIMEOUT timer_start_ms=11171 elapsed_ms=500 retransmit=3..6
+[11672 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[11674 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[11685 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[11687 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[12197 ms][q2-loss] TIMEOUT timer_start_ms=11697 elapsed_ms=500 retransmit=3..6
+[12198 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[12200 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[12211 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[12213 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[12723 ms][q2-loss] TIMEOUT timer_start_ms=12223 elapsed_ms=500 retransmit=3..6
+[12724 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[12726 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[12737 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[12739 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[13249 ms][q2-loss] TIMEOUT timer_start_ms=12749 elapsed_ms=500 retransmit=3..6
+[13250 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[13252 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[13263 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[13265 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[13775 ms][q2-loss] TIMEOUT timer_start_ms=13275 elapsed_ms=500 retransmit=3..6
+[13776 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[13778 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[13789 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[13790 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[14301 ms][q2-loss] TIMEOUT timer_start_ms=13801 elapsed_ms=500 retransmit=3..6
+[14302 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[14304 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[14315 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[14316 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[14827 ms][q2-loss] TIMEOUT timer_start_ms=14327 elapsed_ms=500 retransmit=3..6
+[14828 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[14830 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[14841 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[14843 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[15353 ms][q2-loss] TIMEOUT timer_start_ms=14853 elapsed_ms=500 retransmit=3..6
+[15354 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[15355 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[15367 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[15368 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[15879 ms][q2-loss] TIMEOUT timer_start_ms=15379 elapsed_ms=500 retransmit=3..6
+[15880 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[15882 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[15893 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[15895 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[16405 ms][q2-loss] TIMEOUT timer_start_ms=15905 elapsed_ms=500 retransmit=3..6
+[16406 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[16408 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[16419 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[16420 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[16931 ms][q2-loss] TIMEOUT timer_start_ms=16431 elapsed_ms=500 retransmit=3..6
+[16932 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[16934 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[16945 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[16947 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[17457 ms][q2-loss] TIMEOUT timer_start_ms=16957 elapsed_ms=500 retransmit=3..6
+[17458 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[17460 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[17471 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[17473 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[17983 ms][q2-loss] TIMEOUT timer_start_ms=17483 elapsed_ms=500 retransmit=3..6
+[17984 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[17986 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[17997 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[17998 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[18509 ms][q2-loss] TIMEOUT timer_start_ms=18009 elapsed_ms=500 retransmit=3..6
+[18510 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[18512 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[18523 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[18525 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[19035 ms][q2-loss] TIMEOUT timer_start_ms=18535 elapsed_ms=500 retransmit=3..6
+[19036 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[19038 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[19049 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[19051 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[19561 ms][q2-loss] TIMEOUT timer_start_ms=19061 elapsed_ms=500 retransmit=3..6
+[19562 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[19564 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[19575 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[19577 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[20087 ms][q2-loss] TIMEOUT timer_start_ms=19587 elapsed_ms=500 retransmit=3..6
+[20088 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[20090 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[20101 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[20102 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[20613 ms][q2-loss] TIMEOUT timer_start_ms=20113 elapsed_ms=500 retransmit=3..6
+[20614 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[20616 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[20627 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[20629 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[21139 ms][q2-loss] TIMEOUT timer_start_ms=20639 elapsed_ms=500 retransmit=3..6
+[21140 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[21142 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[21153 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[21154 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[21665 ms][q2-loss] TIMEOUT timer_start_ms=21165 elapsed_ms=500 retransmit=3..6
+[21666 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[21668 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[21679 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[21680 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[22191 ms][q2-loss] TIMEOUT timer_start_ms=21691 elapsed_ms=500 retransmit=3..6
+[22192 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[22194 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[22205 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[22206 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[22717 ms][q2-loss] TIMEOUT timer_start_ms=22217 elapsed_ms=500 retransmit=3..6
+[22718 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[22720 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[22731 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[22733 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[23243 ms][q2-loss] TIMEOUT timer_start_ms=22743 elapsed_ms=500 retransmit=3..6
+[23244 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[23246 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[23257 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[23259 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[23769 ms][q2-loss] TIMEOUT timer_start_ms=23269 elapsed_ms=500 retransmit=3..6
+[23770 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[23772 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[23783 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[23784 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[24295 ms][q2-loss] TIMEOUT timer_start_ms=23795 elapsed_ms=500 retransmit=3..6
+[24296 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[24298 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[24309 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[24311 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[24821 ms][q2-loss] TIMEOUT timer_start_ms=24321 elapsed_ms=500 retransmit=3..6
+[24822 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[24824 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[24835 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[24836 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[25347 ms][q2-loss] TIMEOUT timer_start_ms=24847 elapsed_ms=500 retransmit=3..6
+[25348 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[25350 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[25361 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[25362 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[25873 ms][q2-loss] TIMEOUT timer_start_ms=25373 elapsed_ms=500 retransmit=3..6
+[25874 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[25875 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[25887 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[25888 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[26399 ms][q2-loss] TIMEOUT timer_start_ms=25899 elapsed_ms=500 retransmit=3..6
+[26400 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[26401 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[26413 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[26414 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[26925 ms][q2-loss] TIMEOUT timer_start_ms=26425 elapsed_ms=500 retransmit=3..6
+[26926 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[26927 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[26939 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[26940 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[27451 ms][q2-loss] TIMEOUT timer_start_ms=26951 elapsed_ms=500 retransmit=3..6
+[27452 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[27454 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[27465 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[27467 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[27977 ms][q2-loss] TIMEOUT timer_start_ms=27477 elapsed_ms=500 retransmit=3..6
+[27978 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[27980 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[27991 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[27993 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[28503 ms][q2-loss] TIMEOUT timer_start_ms=28003 elapsed_ms=500 retransmit=3..6
+[28504 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[28506 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[28517 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[28518 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[29029 ms][q2-loss] TIMEOUT timer_start_ms=28529 elapsed_ms=500 retransmit=3..6
+[29030 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[29032 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[29043 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[29045 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[29555 ms][q2-loss] TIMEOUT timer_start_ms=29055 elapsed_ms=500 retransmit=3..6
+[29556 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[29558 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[29569 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[29571 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[30081 ms][q2-loss] TIMEOUT timer_start_ms=29581 elapsed_ms=500 retransmit=3..6
+[30082 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[30084 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[30095 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[30096 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[30607 ms][q2-loss] TIMEOUT timer_start_ms=30107 elapsed_ms=500 retransmit=3..6
+[30608 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[30610 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[30621 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[30623 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[31133 ms][q2-loss] TIMEOUT timer_start_ms=30633 elapsed_ms=500 retransmit=3..6
+[31134 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[31136 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[31147 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[31148 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[31659 ms][q2-loss] TIMEOUT timer_start_ms=31159 elapsed_ms=500 retransmit=3..6
+[31660 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[31662 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[31673 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[31674 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[32185 ms][q2-loss] TIMEOUT timer_start_ms=31685 elapsed_ms=500 retransmit=3..6
+[32186 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[32188 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[32199 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[32200 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[32711 ms][q2-loss] TIMEOUT timer_start_ms=32211 elapsed_ms=500 retransmit=3..6
+[32712 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[32714 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[32725 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[32727 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[33237 ms][q2-loss] TIMEOUT timer_start_ms=32737 elapsed_ms=500 retransmit=3..6
+[33238 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[33240 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[33251 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[33253 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[33763 ms][q2-loss] TIMEOUT timer_start_ms=33263 elapsed_ms=500 retransmit=3..6
+[33764 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[33766 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[33777 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[33778 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[34289 ms][q2-loss] TIMEOUT timer_start_ms=33789 elapsed_ms=500 retransmit=3..6
+[34290 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[34292 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[34303 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[34304 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[34815 ms][q2-loss] TIMEOUT timer_start_ms=34315 elapsed_ms=500 retransmit=3..6
+[34816 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[34817 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[34829 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[34830 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[35341 ms][q2-loss] TIMEOUT timer_start_ms=34841 elapsed_ms=500 retransmit=3..6
+[35342 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[35344 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[35355 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[35357 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[35867 ms][q2-loss] TIMEOUT timer_start_ms=35367 elapsed_ms=500 retransmit=3..6
+[35868 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[35870 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[35881 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[35883 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[36393 ms][q2-loss] TIMEOUT timer_start_ms=35893 elapsed_ms=500 retransmit=3..6
+[36394 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[36396 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[36407 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[36408 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[36919 ms][q2-loss] TIMEOUT timer_start_ms=36419 elapsed_ms=500 retransmit=3..6
+[36920 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[36922 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[36933 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[36935 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[37445 ms][q2-loss] TIMEOUT timer_start_ms=36945 elapsed_ms=500 retransmit=3..6
+[37446 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[37448 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[37459 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[37460 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[37971 ms][q2-loss] TIMEOUT timer_start_ms=37471 elapsed_ms=500 retransmit=3..6
+[37972 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[37974 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[37985 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[37986 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[38497 ms][q2-loss] TIMEOUT timer_start_ms=37997 elapsed_ms=500 retransmit=3..6
+[38498 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[38500 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[38511 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[38513 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[39023 ms][q2-loss] TIMEOUT timer_start_ms=38523 elapsed_ms=500 retransmit=3..6
+[39024 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[39026 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[39037 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[39038 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[39549 ms][q2-loss] TIMEOUT timer_start_ms=39049 elapsed_ms=500 retransmit=3..6
+[39550 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[39551 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[39563 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[39564 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[40075 ms][q2-loss] TIMEOUT timer_start_ms=39575 elapsed_ms=500 retransmit=3..6
+[40076 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[40078 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[40089 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[40091 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[40601 ms][q2-loss] TIMEOUT timer_start_ms=40101 elapsed_ms=500 retransmit=3..6
+[40602 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[40604 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[40615 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[40616 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[41127 ms][q2-loss] TIMEOUT timer_start_ms=40627 elapsed_ms=500 retransmit=3..6
+[41128 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[41130 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[41141 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[41143 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[41653 ms][q2-loss] TIMEOUT timer_start_ms=41153 elapsed_ms=500 retransmit=3..6
+[41654 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[41656 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[41667 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[41668 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[42179 ms][q2-loss] TIMEOUT timer_start_ms=41679 elapsed_ms=500 retransmit=3..6
+[42180 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[42182 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[42193 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[42194 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[42705 ms][q2-loss] TIMEOUT timer_start_ms=42205 elapsed_ms=500 retransmit=3..6
+[42706 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[42708 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[42719 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[42721 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[43231 ms][q2-loss] TIMEOUT timer_start_ms=42731 elapsed_ms=500 retransmit=3..6
+[43232 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[43234 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[43245 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[43246 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[43757 ms][q2-loss] TIMEOUT timer_start_ms=43257 elapsed_ms=500 retransmit=3..6
+[43758 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[43760 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[43771 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[43772 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[44283 ms][q2-loss] TIMEOUT timer_start_ms=43783 elapsed_ms=500 retransmit=3..6
+[44284 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[44286 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[44297 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[44298 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[44809 ms][q2-loss] TIMEOUT timer_start_ms=44309 elapsed_ms=500 retransmit=3..6
+[44810 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[44812 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[44824 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[44825 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[45335 ms][q2-loss] TIMEOUT timer_start_ms=44835 elapsed_ms=500 retransmit=3..6
+[45336 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[45338 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[45349 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[45350 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[45861 ms][q2-loss] TIMEOUT timer_start_ms=45361 elapsed_ms=500 retransmit=3..6
+[45862 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[45863 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[45875 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[45876 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[46387 ms][q2-loss] TIMEOUT timer_start_ms=45887 elapsed_ms=500 retransmit=3..6
+[46388 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[46390 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[46401 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[46403 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[46913 ms][q2-loss] TIMEOUT timer_start_ms=46413 elapsed_ms=500 retransmit=3..6
+[46914 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[46916 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[46927 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[46928 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[47439 ms][q2-loss] TIMEOUT timer_start_ms=46939 elapsed_ms=500 retransmit=3..6
+[47440 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[47442 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[47453 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[47454 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[47965 ms][q2-loss] TIMEOUT timer_start_ms=47465 elapsed_ms=500 retransmit=3..6
+[47966 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[47968 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[47979 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[47980 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[48491 ms][q2-loss] TIMEOUT timer_start_ms=47991 elapsed_ms=500 retransmit=3..6
+[48492 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[48494 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[48505 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[48506 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[49017 ms][q2-loss] TIMEOUT timer_start_ms=48517 elapsed_ms=500 retransmit=3..6
+[49018 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[49020 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[49031 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[49033 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[49543 ms][q2-loss] TIMEOUT timer_start_ms=49043 elapsed_ms=500 retransmit=3..6
+[49544 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[49546 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[49557 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[49559 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[50069 ms][q2-loss] TIMEOUT timer_start_ms=49569 elapsed_ms=500 retransmit=3..6
+[50070 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[50072 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[50083 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[50084 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[50595 ms][q2-loss] TIMEOUT timer_start_ms=50095 elapsed_ms=500 retransmit=3..6
+[50596 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[50598 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[50609 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[50611 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[51121 ms][q2-loss] TIMEOUT timer_start_ms=50621 elapsed_ms=500 retransmit=3..6
+[51122 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[51124 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[51135 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[51136 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[51647 ms][q2-loss] TIMEOUT timer_start_ms=51147 elapsed_ms=500 retransmit=3..6
+[51648 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[51650 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[51661 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[51662 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[52173 ms][q2-loss] TIMEOUT timer_start_ms=51673 elapsed_ms=500 retransmit=3..6
+[52174 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[52176 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[52187 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[52188 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[52699 ms][q2-loss] TIMEOUT timer_start_ms=52199 elapsed_ms=500 retransmit=3..6
+[52700 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[52702 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[52713 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[52714 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[53225 ms][q2-loss] TIMEOUT timer_start_ms=52725 elapsed_ms=500 retransmit=3..6
+[53226 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[53228 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[53239 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[53240 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[53751 ms][q2-loss] TIMEOUT timer_start_ms=53251 elapsed_ms=500 retransmit=3..6
+[53752 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[53754 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[53765 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[53767 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[54277 ms][q2-loss] TIMEOUT timer_start_ms=53777 elapsed_ms=500 retransmit=3..6
+[54278 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[54280 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[54291 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[54292 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[54803 ms][q2-loss] TIMEOUT timer_start_ms=54303 elapsed_ms=500 retransmit=3..6
+[54804 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[54806 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[54817 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[54819 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[55329 ms][q2-loss] TIMEOUT timer_start_ms=54829 elapsed_ms=500 retransmit=3..6
+[55330 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[55332 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[55343 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[55344 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[55855 ms][q2-loss] TIMEOUT timer_start_ms=55355 elapsed_ms=500 retransmit=3..6
+[55856 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[55858 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[55869 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[55871 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[56381 ms][q2-loss] TIMEOUT timer_start_ms=55881 elapsed_ms=500 retransmit=3..6
+[56382 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[56384 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[56395 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[56396 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[56907 ms][q2-loss] TIMEOUT timer_start_ms=56407 elapsed_ms=500 retransmit=3..6
+[56908 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[56910 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[56921 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[56922 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[57433 ms][q2-loss] TIMEOUT timer_start_ms=56933 elapsed_ms=500 retransmit=3..6
+[57434 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[57436 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[57447 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[57449 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[57959 ms][q2-loss] TIMEOUT timer_start_ms=57459 elapsed_ms=500 retransmit=3..6
+[57960 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[57962 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[57973 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[57974 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[58485 ms][q2-loss] TIMEOUT timer_start_ms=57985 elapsed_ms=500 retransmit=3..6
+[58486 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[58487 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[58499 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[58500 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[59011 ms][q2-loss] TIMEOUT timer_start_ms=58511 elapsed_ms=500 retransmit=3..6
+[59012 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[59014 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[59025 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[59026 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[59537 ms][q2-loss] TIMEOUT timer_start_ms=59037 elapsed_ms=500 retransmit=3..6
+[59538 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[59540 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[59551 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[59553 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[60063 ms][q2-loss] TIMEOUT timer_start_ms=59563 elapsed_ms=500 retransmit=3..6
+[60064 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[60066 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[60077 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[60079 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[60589 ms][q2-loss] TIMEOUT timer_start_ms=60089 elapsed_ms=500 retransmit=3..6
+[60590 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[60592 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[60603 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[60604 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[61115 ms][q2-loss] TIMEOUT timer_start_ms=60615 elapsed_ms=500 retransmit=3..6
+[61116 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[61118 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[61129 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[61131 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[61641 ms][q2-loss] TIMEOUT timer_start_ms=61141 elapsed_ms=500 retransmit=3..6
+[61642 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[61644 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[61655 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[61656 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[62167 ms][q2-loss] TIMEOUT timer_start_ms=61667 elapsed_ms=500 retransmit=3..6
+[62168 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[62170 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[62181 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[62182 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[62693 ms][q2-loss] TIMEOUT timer_start_ms=62193 elapsed_ms=500 retransmit=3..6
+[62694 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[62696 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[62707 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[62708 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[63219 ms][q2-loss] TIMEOUT timer_start_ms=62719 elapsed_ms=500 retransmit=3..6
+[63220 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[63222 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[63233 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[63235 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[63745 ms][q2-loss] TIMEOUT timer_start_ms=63245 elapsed_ms=500 retransmit=3..6
+[63746 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[63748 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[63759 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[63761 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[64271 ms][q2-loss] TIMEOUT timer_start_ms=63771 elapsed_ms=500 retransmit=3..6
+[64272 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[64274 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[64285 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[64287 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[64797 ms][q2-loss] TIMEOUT timer_start_ms=64297 elapsed_ms=500 retransmit=3..6
+[64798 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[64800 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[64811 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[64812 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[65323 ms][q2-loss] TIMEOUT timer_start_ms=64823 elapsed_ms=500 retransmit=3..6
+[65324 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[65325 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[65337 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[65338 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[65849 ms][q2-loss] TIMEOUT timer_start_ms=65349 elapsed_ms=500 retransmit=3..6
+[65850 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[65852 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[65863 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[65864 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[66375 ms][q2-loss] TIMEOUT timer_start_ms=65875 elapsed_ms=500 retransmit=3..6
+[66376 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[66378 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[66389 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[66391 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[66901 ms][q2-loss] TIMEOUT timer_start_ms=66401 elapsed_ms=500 retransmit=3..6
+[66902 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[66904 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[66915 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[66916 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[67427 ms][q2-loss] TIMEOUT timer_start_ms=66927 elapsed_ms=500 retransmit=3..6
+[67428 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[67430 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[67441 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[67443 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[67953 ms][q2-loss] TIMEOUT timer_start_ms=67453 elapsed_ms=500 retransmit=3..6
+[67954 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[67956 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[67967 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[67968 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[68479 ms][q2-loss] TIMEOUT timer_start_ms=67979 elapsed_ms=500 retransmit=3..6
+[68480 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[68482 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[68493 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[68495 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[69005 ms][q2-loss] TIMEOUT timer_start_ms=68505 elapsed_ms=500 retransmit=3..6
+[69006 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[69008 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[69019 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[69021 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[69531 ms][q2-loss] TIMEOUT timer_start_ms=69031 elapsed_ms=500 retransmit=3..6
+[69532 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[69534 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[69545 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[69546 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[70057 ms][q2-loss] TIMEOUT timer_start_ms=69557 elapsed_ms=500 retransmit=3..6
+[70058 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[70060 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[70071 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[70072 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[70583 ms][q2-loss] TIMEOUT timer_start_ms=70083 elapsed_ms=500 retransmit=3..6
+[70584 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[70586 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[70597 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[70598 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[71109 ms][q2-loss] TIMEOUT timer_start_ms=70609 elapsed_ms=500 retransmit=3..6
+[71110 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[71112 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[71123 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[71124 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[71635 ms][q2-loss] TIMEOUT timer_start_ms=71135 elapsed_ms=500 retransmit=3..6
+[71636 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[71638 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[71649 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[71650 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[72161 ms][q2-loss] TIMEOUT timer_start_ms=71661 elapsed_ms=500 retransmit=3..6
+[72162 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[72164 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[72175 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[72176 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[72687 ms][q2-loss] TIMEOUT timer_start_ms=72187 elapsed_ms=500 retransmit=3..6
+[72688 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[72690 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[72701 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[72703 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[73213 ms][q2-loss] TIMEOUT timer_start_ms=72713 elapsed_ms=500 retransmit=3..6
+[73214 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[73216 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[73227 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[73229 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[73739 ms][q2-loss] TIMEOUT timer_start_ms=73239 elapsed_ms=500 retransmit=3..6
+[73740 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[73742 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[73753 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[73754 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[74265 ms][q2-loss] TIMEOUT timer_start_ms=73765 elapsed_ms=500 retransmit=3..6
+[74266 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[74268 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[74279 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[74281 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[74791 ms][q2-loss] TIMEOUT timer_start_ms=74291 elapsed_ms=500 retransmit=3..6
+[74792 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[74794 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[74805 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[74806 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[75317 ms][q2-loss] TIMEOUT timer_start_ms=74817 elapsed_ms=500 retransmit=3..6
+[75318 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[75320 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[75331 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[75332 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[75843 ms][q2-loss] TIMEOUT timer_start_ms=75343 elapsed_ms=500 retransmit=3..6
+[75844 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[75846 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[75857 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[75858 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[76369 ms][q2-loss] TIMEOUT timer_start_ms=75869 elapsed_ms=500 retransmit=3..6
+[76370 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[76372 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[76383 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[76385 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[76895 ms][q2-loss] TIMEOUT timer_start_ms=76395 elapsed_ms=500 retransmit=3..6
+[76896 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[76898 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[76909 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[76911 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[77421 ms][q2-loss] TIMEOUT timer_start_ms=76921 elapsed_ms=500 retransmit=3..6
+[77422 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[77424 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[77435 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[77436 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[77947 ms][q2-loss] TIMEOUT timer_start_ms=77447 elapsed_ms=500 retransmit=3..6
+[77948 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[77950 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[77961 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[77962 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[78473 ms][q2-loss] TIMEOUT timer_start_ms=77973 elapsed_ms=500 retransmit=3..6
+[78474 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[78476 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[78487 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[78488 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[78999 ms][q2-loss] TIMEOUT timer_start_ms=78499 elapsed_ms=500 retransmit=3..6
+[79000 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+TRANSCRIPT FULL: subsequent lines are live-only
+[79002 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[79013 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[79025 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[79525 ms][q2-loss] TIMEOUT timer_start_ms=79025 elapsed_ms=500 retransmit=3..6
+[79526 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[79528 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[79539 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[79541 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[80051 ms][q2-loss] TIMEOUT timer_start_ms=79551 elapsed_ms=500 retransmit=3..6
+[80052 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[80054 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[80065 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[80066 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[80577 ms][q2-loss] TIMEOUT timer_start_ms=80077 elapsed_ms=500 retransmit=3..6
+[80578 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[80580 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[80591 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[80593 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[81103 ms][q2-loss] TIMEOUT timer_start_ms=80603 elapsed_ms=500 retransmit=3..6
+[81104 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[81106 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[81117 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[81118 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[81629 ms][q2-loss] TIMEOUT timer_start_ms=81129 elapsed_ms=500 retransmit=3..6
+[81630 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[81632 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[81643 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[81644 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[82155 ms][q2-loss] TIMEOUT timer_start_ms=81655 elapsed_ms=500 retransmit=3..6
+[82156 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[82158 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[82169 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[82170 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[82681 ms][q2-loss] TIMEOUT timer_start_ms=82181 elapsed_ms=500 retransmit=3..6
+[82682 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[82684 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[82695 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[82696 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[83207 ms][q2-loss] TIMEOUT timer_start_ms=82707 elapsed_ms=500 retransmit=3..6
+[83208 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[83210 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[83221 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[83223 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[83733 ms][q2-loss] TIMEOUT timer_start_ms=83233 elapsed_ms=500 retransmit=3..6
+[83734 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[83736 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[83747 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[83748 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[84259 ms][q2-loss] TIMEOUT timer_start_ms=83759 elapsed_ms=500 retransmit=3..6
+[84260 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[84262 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[84273 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[84275 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[84785 ms][q2-loss] TIMEOUT timer_start_ms=84285 elapsed_ms=500 retransmit=3..6
+[84786 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[84788 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[84799 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[84800 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[85311 ms][q2-loss] TIMEOUT timer_start_ms=84811 elapsed_ms=500 retransmit=3..6
+[85312 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[85314 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[85325 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[85327 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[85837 ms][q2-loss] TIMEOUT timer_start_ms=85337 elapsed_ms=500 retransmit=3..6
+[85838 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[85839 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[85851 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[85852 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[86363 ms][q2-loss] TIMEOUT timer_start_ms=85863 elapsed_ms=500 retransmit=3..6
+[86364 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[86366 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[86377 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[86378 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[86889 ms][q2-loss] TIMEOUT timer_start_ms=86389 elapsed_ms=500 retransmit=3..6
+[86890 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[86892 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[86903 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[86905 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[87415 ms][q2-loss] TIMEOUT timer_start_ms=86915 elapsed_ms=500 retransmit=3..6
+[87416 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[87418 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[87429 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[87430 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[87941 ms][q2-loss] TIMEOUT timer_start_ms=87441 elapsed_ms=500 retransmit=3..6
+[87942 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[87944 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[87955 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[87957 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[88467 ms][q2-loss] TIMEOUT timer_start_ms=87967 elapsed_ms=500 retransmit=3..6
+[88468 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[88469 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[88481 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[88482 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[88993 ms][q2-loss] TIMEOUT timer_start_ms=88493 elapsed_ms=500 retransmit=3..6
+[88994 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[88996 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[89007 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[89008 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[89519 ms][q2-loss] TIMEOUT timer_start_ms=89019 elapsed_ms=500 retransmit=3..6
+[89520 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[89522 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[89533 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[89534 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[90045 ms][q2-loss] TIMEOUT timer_start_ms=89545 elapsed_ms=500 retransmit=3..6
+[90046 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[90048 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[90059 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[90060 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[90571 ms][q2-loss] TIMEOUT timer_start_ms=90071 elapsed_ms=500 retransmit=3..6
+[90572 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[90574 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[90585 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[90587 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[91097 ms][q2-loss] TIMEOUT timer_start_ms=90597 elapsed_ms=500 retransmit=3..6
+[91098 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[91100 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[91112 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[91113 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[91623 ms][q2-loss] TIMEOUT timer_start_ms=91123 elapsed_ms=500 retransmit=3..6
+[91624 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[91626 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[91637 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[91638 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[92149 ms][q2-loss] TIMEOUT timer_start_ms=91649 elapsed_ms=500 retransmit=3..6
+[92150 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[92152 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[92163 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[92165 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[92675 ms][q2-loss] TIMEOUT timer_start_ms=92175 elapsed_ms=500 retransmit=3..6
+[92676 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[92678 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[92689 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[92690 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[93201 ms][q2-loss] TIMEOUT timer_start_ms=92701 elapsed_ms=500 retransmit=3..6
+[93202 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[93204 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[93215 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[93216 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[93727 ms][q2-loss] TIMEOUT timer_start_ms=93227 elapsed_ms=500 retransmit=3..6
+[93728 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[93730 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[93741 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[93743 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[94253 ms][q2-loss] TIMEOUT timer_start_ms=93753 elapsed_ms=500 retransmit=3..6
+[94254 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[94256 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[94267 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[94268 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[94779 ms][q2-loss] TIMEOUT timer_start_ms=94279 elapsed_ms=500 retransmit=3..6
+[94780 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[94782 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[94793 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[94795 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[95305 ms][q2-loss] TIMEOUT timer_start_ms=94805 elapsed_ms=500 retransmit=3..6
+[95306 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[95308 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[95319 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[95320 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[95831 ms][q2-loss] TIMEOUT timer_start_ms=95331 elapsed_ms=500 retransmit=3..6
+[95832 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[95834 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[95845 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[95847 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[96357 ms][q2-loss] TIMEOUT timer_start_ms=95857 elapsed_ms=500 retransmit=3..6
+[96358 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[96360 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[96371 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[96372 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[96883 ms][q2-loss] TIMEOUT timer_start_ms=96383 elapsed_ms=500 retransmit=3..6
+[96884 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[96886 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[96897 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[96898 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[97409 ms][q2-loss] TIMEOUT timer_start_ms=96909 elapsed_ms=500 retransmit=3..6
+[97410 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[97412 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[97423 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[97425 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[97935 ms][q2-loss] TIMEOUT timer_start_ms=97435 elapsed_ms=500 retransmit=3..6
+[97936 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[97938 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[97949 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[97951 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[98461 ms][q2-loss] TIMEOUT timer_start_ms=97961 elapsed_ms=500 retransmit=3..6
+[98462 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[98464 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[98475 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[98476 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[98987 ms][q2-loss] TIMEOUT timer_start_ms=98487 elapsed_ms=500 retransmit=3..6
+[98988 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[98990 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[99001 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[99003 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[99513 ms][q2-loss] TIMEOUT timer_start_ms=99013 elapsed_ms=500 retransmit=3..6
+[99514 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[99516 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[99527 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[99528 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[100039 ms][q2-loss] TIMEOUT timer_start_ms=99539 elapsed_ms=500 retransmit=3..6
+[100040 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[100041 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[100053 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[100054 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[100565 ms][q2-loss] TIMEOUT timer_start_ms=100065 elapsed_ms=500 retransmit=3..6
+[100566 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[100568 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[100579 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[100581 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[101091 ms][q2-loss] TIMEOUT timer_start_ms=100591 elapsed_ms=500 retransmit=3..6
+[101092 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[101094 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[101105 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[101106 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[101617 ms][q2-loss] TIMEOUT timer_start_ms=101117 elapsed_ms=500 retransmit=3..6
+[101618 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[101620 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[101631 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[101632 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[102143 ms][q2-loss] TIMEOUT timer_start_ms=101643 elapsed_ms=500 retransmit=3..6
+[102144 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[102146 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[102157 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[102158 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[102669 ms][q2-loss] TIMEOUT timer_start_ms=102169 elapsed_ms=500 retransmit=3..6
+[102670 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[102672 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[102683 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[102684 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[103195 ms][q2-loss] TIMEOUT timer_start_ms=102695 elapsed_ms=500 retransmit=3..6
+[103196 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[103197 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[103209 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[103210 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[103721 ms][q2-loss] TIMEOUT timer_start_ms=103221 elapsed_ms=500 retransmit=3..6
+[103722 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[103724 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[103736 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[103737 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[104247 ms][q2-loss] TIMEOUT timer_start_ms=103747 elapsed_ms=500 retransmit=3..6
+[104248 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[104250 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[104261 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[104262 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[104773 ms][q2-loss] TIMEOUT timer_start_ms=104273 elapsed_ms=500 retransmit=3..6
+[104774 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[104776 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[104787 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[104789 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[105299 ms][q2-loss] TIMEOUT timer_start_ms=104799 elapsed_ms=500 retransmit=3..6
+[105300 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[105302 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[105313 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[105315 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[105825 ms][q2-loss] TIMEOUT timer_start_ms=105325 elapsed_ms=500 retransmit=3..6
+[105826 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[105828 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[105840 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[105841 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[106351 ms][q2-loss] TIMEOUT timer_start_ms=105851 elapsed_ms=500 retransmit=3..6
+[106352 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[106354 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[106365 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[106367 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[106877 ms][q2-loss] TIMEOUT timer_start_ms=106377 elapsed_ms=500 retransmit=3..6
+[106878 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[106880 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[106891 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[106892 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[107403 ms][q2-loss] TIMEOUT timer_start_ms=106903 elapsed_ms=500 retransmit=3..6
+[107404 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[107406 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[107417 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[107419 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[107929 ms][q2-loss] TIMEOUT timer_start_ms=107429 elapsed_ms=500 retransmit=3..6
+[107930 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[107931 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[107943 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[107944 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[108455 ms][q2-loss] TIMEOUT timer_start_ms=107955 elapsed_ms=500 retransmit=3..6
+[108456 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[108458 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[108469 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[108470 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[108981 ms][q2-loss] TIMEOUT timer_start_ms=108481 elapsed_ms=500 retransmit=3..6
+[108982 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[108984 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[108995 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[108996 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[109507 ms][q2-loss] TIMEOUT timer_start_ms=109007 elapsed_ms=500 retransmit=3..6
+[109508 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[109510 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[109521 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[109522 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[110033 ms][q2-loss] TIMEOUT timer_start_ms=109533 elapsed_ms=500 retransmit=3..6
+[110034 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[110036 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[110047 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[110049 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[110559 ms][q2-loss] TIMEOUT timer_start_ms=110059 elapsed_ms=500 retransmit=3..6
+[110560 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[110562 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[110573 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[110574 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[111085 ms][q2-loss] TIMEOUT timer_start_ms=110585 elapsed_ms=500 retransmit=3..6
+[111086 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[111088 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[111100 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[111101 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[111612 ms][q2-loss] TIMEOUT timer_start_ms=111112 elapsed_ms=500 retransmit=3..6
+[111613 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[111615 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[111626 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[111627 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[112138 ms][q2-loss] TIMEOUT timer_start_ms=111638 elapsed_ms=500 retransmit=3..6
+[112139 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[112141 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[112152 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[112154 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[112664 ms][q2-loss] TIMEOUT timer_start_ms=112164 elapsed_ms=500 retransmit=3..6
+[112665 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[112667 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[112678 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[112680 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[113190 ms][q2-loss] TIMEOUT timer_start_ms=112690 elapsed_ms=500 retransmit=3..6
+[113191 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[113193 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[113204 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[113205 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[113716 ms][q2-loss] TIMEOUT timer_start_ms=113216 elapsed_ms=500 retransmit=3..6
+[113717 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[113719 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[113730 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[113731 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[114242 ms][q2-loss] TIMEOUT timer_start_ms=113742 elapsed_ms=500 retransmit=3..6
+[114243 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[114245 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[114256 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[114258 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[114768 ms][q2-loss] TIMEOUT timer_start_ms=114268 elapsed_ms=500 retransmit=3..6
+[114769 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[114770 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[114782 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[114783 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[115294 ms][q2-loss] TIMEOUT timer_start_ms=114794 elapsed_ms=500 retransmit=3..6
+[115295 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[115297 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[115308 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[115309 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[115820 ms][q2-loss] TIMEOUT timer_start_ms=115320 elapsed_ms=500 retransmit=3..6
+[115821 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[115823 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[115834 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[115835 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[116346 ms][q2-loss] TIMEOUT timer_start_ms=115846 elapsed_ms=500 retransmit=3..6
+[116347 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[116349 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[116360 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[116361 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[116872 ms][q2-loss] TIMEOUT timer_start_ms=116372 elapsed_ms=500 retransmit=3..6
+[116873 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[116875 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[116886 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[116887 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[117398 ms][q2-loss] TIMEOUT timer_start_ms=116898 elapsed_ms=500 retransmit=3..6
+[117399 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[117401 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[117412 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[117414 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[117924 ms][q2-loss] TIMEOUT timer_start_ms=117424 elapsed_ms=500 retransmit=3..6
+[117925 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[117927 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[117938 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[117940 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[118450 ms][q2-loss] TIMEOUT timer_start_ms=117950 elapsed_ms=500 retransmit=3..6
+[118451 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[118453 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[118464 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[118465 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[118976 ms][q2-loss] TIMEOUT timer_start_ms=118476 elapsed_ms=500 retransmit=3..6
+[118977 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[118979 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[118990 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[118992 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[119502 ms][q2-loss] TIMEOUT timer_start_ms=119002 elapsed_ms=500 retransmit=3..6
+[119503 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[119505 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[119516 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[119517 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[120028 ms][q2-loss] TIMEOUT timer_start_ms=119528 elapsed_ms=500 retransmit=3..6
+[120029 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[120031 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[120042 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[120044 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[120554 ms][q2-loss] TIMEOUT timer_start_ms=120054 elapsed_ms=500 retransmit=3..6
+[120555 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[120557 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[120568 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[120569 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[121080 ms][q2-loss] TIMEOUT timer_start_ms=120580 elapsed_ms=500 retransmit=3..6
+[121081 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[121083 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[121094 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[121096 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[121606 ms][q2-loss] TIMEOUT timer_start_ms=121106 elapsed_ms=500 retransmit=3..6
+[121607 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[121609 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[121620 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[121621 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[122132 ms][q2-loss] TIMEOUT timer_start_ms=121632 elapsed_ms=500 retransmit=3..6
+[122133 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[122145 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[122146 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[122147 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[122658 ms][q2-loss] TIMEOUT timer_start_ms=122158 elapsed_ms=500 retransmit=3..6
+[122659 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[122661 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[122672 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[122674 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[123184 ms][q2-loss] TIMEOUT timer_start_ms=122684 elapsed_ms=500 retransmit=3..6
+[123185 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[123197 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[123198 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[123199 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[123709 ms][q2-loss] TIMEOUT timer_start_ms=123209 elapsed_ms=500 retransmit=3..6
+[123710 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[123722 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[123723 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[123724 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[124235 ms][q2-loss] TIMEOUT timer_start_ms=123735 elapsed_ms=500 retransmit=3..6
+[124236 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[124247 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[124249 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[124250 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[124760 ms][q2-loss] TIMEOUT timer_start_ms=124260 elapsed_ms=500 retransmit=3..6
+[124761 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[124762 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[124774 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[124775 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[125286 ms][q2-loss] TIMEOUT timer_start_ms=124786 elapsed_ms=500 retransmit=3..6
+[125287 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[125289 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[125300 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[125301 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[125812 ms][q2-loss] TIMEOUT timer_start_ms=125312 elapsed_ms=500 retransmit=3..6
+[125813 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[125815 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[125826 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[125827 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[126338 ms][q2-loss] TIMEOUT timer_start_ms=125838 elapsed_ms=500 retransmit=3..6
+[126339 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[126340 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[126352 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[126353 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[126864 ms][q2-loss] TIMEOUT timer_start_ms=126364 elapsed_ms=500 retransmit=3..6
+[126865 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[126867 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[126878 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[126879 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[127390 ms][q2-loss] TIMEOUT timer_start_ms=126890 elapsed_ms=500 retransmit=3..6
+[127391 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[127403 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[127404 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[127405 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[127916 ms][q2-loss] TIMEOUT timer_start_ms=127416 elapsed_ms=500 retransmit=3..6
+[127917 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[127929 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[127930 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[127931 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[128442 ms][q2-loss] TIMEOUT timer_start_ms=127942 elapsed_ms=500 retransmit=3..6
+[128443 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[128445 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[128456 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[128457 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[128968 ms][q2-loss] TIMEOUT timer_start_ms=128468 elapsed_ms=500 retransmit=3..6
+[128969 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[128980 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[128982 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[128983 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[129493 ms][q2-loss] TIMEOUT timer_start_ms=128993 elapsed_ms=500 retransmit=3..6
+[129494 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[129505 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[129507 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[129508 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[130018 ms][q2-loss] TIMEOUT timer_start_ms=129518 elapsed_ms=500 retransmit=3..6
+[130019 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[130020 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[130032 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[130033 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[130544 ms][q2-loss] TIMEOUT timer_start_ms=130044 elapsed_ms=500 retransmit=3..6
+[130545 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[130547 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[130558 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[130560 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2
+[131070 ms][q2-loss] TIMEOUT timer_start_ms=130570 elapsed_ms=500 retransmit=3..6
+[131071 ms][q2-loss] TX retry seq=3 length=1460 result=1480 As=2
+[131073 ms][q2-loss] TX retry seq=4 length=1460 result=1480 As=2
+[131084 ms][q2-loss] TX retry seq=5 length=1460 result=1480 As=2
+[131085 ms][q2-loss] TX retry seq=6 length=1460 result=1480 As=2

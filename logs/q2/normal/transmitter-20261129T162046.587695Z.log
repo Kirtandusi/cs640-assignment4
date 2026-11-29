@@ -1,0 +1,201 @@
+[13287 ms][q2-normal] TIMEOUT timer_start_ms=12787 elapsed_ms=500 retransmit=1..1
+[13288 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[13291 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[13789 ms][q2-normal] TIMEOUT timer_start_ms=13289 elapsed_ms=500 retransmit=1..1
+[13790 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[13793 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[14290 ms][q2-normal] TIMEOUT timer_start_ms=13790 elapsed_ms=500 retransmit=1..1
+[14291 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[14303 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[14802 ms][q2-normal] TIMEOUT timer_start_ms=14302 elapsed_ms=500 retransmit=1..1
+[14803 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[14806 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[15303 ms][q2-normal] TIMEOUT timer_start_ms=14803 elapsed_ms=500 retransmit=1..1
+[15304 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[15307 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[15804 ms][q2-normal] TIMEOUT timer_start_ms=15304 elapsed_ms=500 retransmit=1..1
+[15805 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[15808 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[16306 ms][q2-normal] TIMEOUT timer_start_ms=15806 elapsed_ms=500 retransmit=1..1
+[16307 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[16310 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[16807 ms][q2-normal] TIMEOUT timer_start_ms=16307 elapsed_ms=500 retransmit=1..1
+[16808 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[16820 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[17319 ms][q2-normal] TIMEOUT timer_start_ms=16819 elapsed_ms=500 retransmit=1..1
+[17320 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[17325 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[17820 ms][q2-normal] TIMEOUT timer_start_ms=17320 elapsed_ms=500 retransmit=1..1
+[17821 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[17824 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[18321 ms][q2-normal] TIMEOUT timer_start_ms=17821 elapsed_ms=500 retransmit=1..1
+[18322 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[18334 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[18833 ms][q2-normal] TIMEOUT timer_start_ms=18333 elapsed_ms=500 retransmit=1..1
+[18834 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[18846 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[19345 ms][q2-normal] TIMEOUT timer_start_ms=18845 elapsed_ms=500 retransmit=1..1
+[19346 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[19351 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[19846 ms][q2-normal] TIMEOUT timer_start_ms=19346 elapsed_ms=500 retransmit=1..1
+[19847 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[19859 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[20358 ms][q2-normal] TIMEOUT timer_start_ms=19858 elapsed_ms=500 retransmit=1..1
+[20359 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[20362 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[20859 ms][q2-normal] TIMEOUT timer_start_ms=20359 elapsed_ms=500 retransmit=1..1
+[20860 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[20872 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[21371 ms][q2-normal] TIMEOUT timer_start_ms=20871 elapsed_ms=500 retransmit=1..1
+[21372 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[21375 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[21872 ms][q2-normal] TIMEOUT timer_start_ms=21372 elapsed_ms=500 retransmit=1..1
+[21873 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[21876 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[22374 ms][q2-normal] TIMEOUT timer_start_ms=21874 elapsed_ms=500 retransmit=1..1
+[22375 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[22379 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[22875 ms][q2-normal] TIMEOUT timer_start_ms=22375 elapsed_ms=500 retransmit=1..1
+[22876 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[22888 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[23387 ms][q2-normal] TIMEOUT timer_start_ms=22887 elapsed_ms=500 retransmit=1..1
+[23388 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[23393 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[23888 ms][q2-normal] TIMEOUT timer_start_ms=23388 elapsed_ms=500 retransmit=1..1
+[23889 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[23893 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[24389 ms][q2-normal] TIMEOUT timer_start_ms=23889 elapsed_ms=500 retransmit=1..1
+[24390 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[24395 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[24891 ms][q2-normal] TIMEOUT timer_start_ms=24391 elapsed_ms=500 retransmit=1..1
+[24892 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[24896 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[25392 ms][q2-normal] TIMEOUT timer_start_ms=24892 elapsed_ms=500 retransmit=1..1
+[25393 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[25399 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[25893 ms][q2-normal] TIMEOUT timer_start_ms=25393 elapsed_ms=500 retransmit=1..1
+[25894 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[25897 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[26394 ms][q2-normal] TIMEOUT timer_start_ms=25894 elapsed_ms=500 retransmit=1..1
+[26395 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[26398 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[26895 ms][q2-normal] TIMEOUT timer_start_ms=26395 elapsed_ms=500 retransmit=1..1
+[26896 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[26899 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[27397 ms][q2-normal] TIMEOUT timer_start_ms=26897 elapsed_ms=500 retransmit=1..1
+[27398 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[27410 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[27909 ms][q2-normal] TIMEOUT timer_start_ms=27409 elapsed_ms=500 retransmit=1..1
+[27910 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[27913 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[28410 ms][q2-normal] TIMEOUT timer_start_ms=27910 elapsed_ms=500 retransmit=1..1
+[28411 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[28416 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[28911 ms][q2-normal] TIMEOUT timer_start_ms=28411 elapsed_ms=500 retransmit=1..1
+[28912 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[28915 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[29412 ms][q2-normal] TIMEOUT timer_start_ms=28912 elapsed_ms=500 retransmit=1..1
+[29413 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[29418 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[29913 ms][q2-normal] TIMEOUT timer_start_ms=29413 elapsed_ms=500 retransmit=1..1
+[29914 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[29918 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[30414 ms][q2-normal] TIMEOUT timer_start_ms=29914 elapsed_ms=500 retransmit=1..1
+[30415 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[30420 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[30915 ms][q2-normal] TIMEOUT timer_start_ms=30415 elapsed_ms=500 retransmit=1..1
+[30916 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[30920 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[31416 ms][q2-normal] TIMEOUT timer_start_ms=30916 elapsed_ms=500 retransmit=1..1
+[31417 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[31423 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[31918 ms][q2-normal] TIMEOUT timer_start_ms=31418 elapsed_ms=500 retransmit=1..1
+[31919 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[31922 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[32419 ms][q2-normal] TIMEOUT timer_start_ms=31919 elapsed_ms=500 retransmit=1..1
+[32420 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[32423 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[32920 ms][q2-normal] TIMEOUT timer_start_ms=32420 elapsed_ms=500 retransmit=1..1
+[32921 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[32925 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[33422 ms][q2-normal] TIMEOUT timer_start_ms=32922 elapsed_ms=500 retransmit=1..1
+[33423 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[33426 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[33923 ms][q2-normal] TIMEOUT timer_start_ms=33423 elapsed_ms=500 retransmit=1..1
+[33924 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[33927 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[34424 ms][q2-normal] TIMEOUT timer_start_ms=33924 elapsed_ms=500 retransmit=1..1
+[34425 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[34428 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[34925 ms][q2-normal] TIMEOUT timer_start_ms=34425 elapsed_ms=500 retransmit=1..1
+[34926 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[34930 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[35426 ms][q2-normal] TIMEOUT timer_start_ms=34926 elapsed_ms=500 retransmit=1..1
+[35427 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[35430 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[35927 ms][q2-normal] TIMEOUT timer_start_ms=35427 elapsed_ms=500 retransmit=1..1
+[35928 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[35938 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[36428 ms][q2-normal] TIMEOUT timer_start_ms=35928 elapsed_ms=500 retransmit=1..1
+[36429 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[36432 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[36930 ms][q2-normal] TIMEOUT timer_start_ms=36430 elapsed_ms=500 retransmit=1..1
+[36931 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[36935 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[37431 ms][q2-normal] TIMEOUT timer_start_ms=36931 elapsed_ms=500 retransmit=1..1
+[37432 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[37435 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[37933 ms][q2-normal] TIMEOUT timer_start_ms=37433 elapsed_ms=500 retransmit=1..1
+[37934 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[37937 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[38434 ms][q2-normal] TIMEOUT timer_start_ms=37934 elapsed_ms=500 retransmit=1..1
+[38435 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[38447 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[38946 ms][q2-normal] TIMEOUT timer_start_ms=38446 elapsed_ms=500 retransmit=1..1
+[38947 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[38950 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[39448 ms][q2-normal] TIMEOUT timer_start_ms=38948 elapsed_ms=500 retransmit=1..1
+[39449 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[39453 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[39949 ms][q2-normal] TIMEOUT timer_start_ms=39449 elapsed_ms=500 retransmit=1..1
+[39950 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[39953 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[40451 ms][q2-normal] TIMEOUT timer_start_ms=39951 elapsed_ms=500 retransmit=1..1
+[40452 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[40457 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[40952 ms][q2-normal] TIMEOUT timer_start_ms=40452 elapsed_ms=500 retransmit=1..1
+[40953 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[40965 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[41464 ms][q2-normal] TIMEOUT timer_start_ms=40964 elapsed_ms=500 retransmit=1..1
+[41465 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[41477 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[41976 ms][q2-normal] TIMEOUT timer_start_ms=41476 elapsed_ms=500 retransmit=1..1
+[41977 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[41989 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[42488 ms][q2-normal] TIMEOUT timer_start_ms=41988 elapsed_ms=500 retransmit=1..1
+[42489 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[42494 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[42989 ms][q2-normal] TIMEOUT timer_start_ms=42489 elapsed_ms=500 retransmit=1..1
+[42990 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[42994 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[43490 ms][q2-normal] TIMEOUT timer_start_ms=42990 elapsed_ms=500 retransmit=1..1
+[43491 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[43494 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[43991 ms][q2-normal] TIMEOUT timer_start_ms=43491 elapsed_ms=500 retransmit=1..1
+[43992 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[44004 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[44503 ms][q2-normal] TIMEOUT timer_start_ms=44003 elapsed_ms=500 retransmit=1..1
+[44504 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[44511 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[45004 ms][q2-normal] TIMEOUT timer_start_ms=44504 elapsed_ms=500 retransmit=1..1
+[45005 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[45008 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[45506 ms][q2-normal] TIMEOUT timer_start_ms=45006 elapsed_ms=500 retransmit=1..1
+[45507 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[45510 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[46007 ms][q2-normal] TIMEOUT timer_start_ms=45507 elapsed_ms=500 retransmit=1..1
+[46008 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[46011 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1
+[46508 ms][q2-normal] TIMEOUT timer_start_ms=46008 elapsed_ms=500 retransmit=1..1
+[46509 ms][q2-normal] TX retry seq=1 length=1460 result=1480 As=0
+[46512 ms][q2-normal] reject ACK=20 Window=4 received_crc=1241ac4c computed_crc=1241ac4c As=0 highest=1

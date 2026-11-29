@@ -1,0 +1,432 @@
+������u�TX retry seq=15 length=1460 result=1480 As=13
+[5784 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[5786 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[6296 ms][q2-corrupt] TIMEOUT timer_start_ms=5796 elapsed_ms=500 retransmit=14..17
+[6297 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[6309 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[6310 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[6311 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[6822 ms][q2-corrupt] TIMEOUT timer_start_ms=6322 elapsed_ms=500 retransmit=14..17
+[6823 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[6835 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[6836 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[6837 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[7348 ms][q2-corrupt] TIMEOUT timer_start_ms=6848 elapsed_ms=500 retransmit=14..17
+[7349 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[7361 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[7362 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[7363 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[7874 ms][q2-corrupt] TIMEOUT timer_start_ms=7374 elapsed_ms=500 retransmit=14..17
+[7875 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[7887 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[7888 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[7889 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[8400 ms][q2-corrupt] TIMEOUT timer_start_ms=7900 elapsed_ms=500 retransmit=14..17
+[8401 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[8413 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[8414 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[8416 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[8926 ms][q2-corrupt] TIMEOUT timer_start_ms=8426 elapsed_ms=500 retransmit=14..17
+[8927 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[8939 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[8940 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[8941 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[9452 ms][q2-corrupt] TIMEOUT timer_start_ms=8952 elapsed_ms=500 retransmit=14..17
+[9453 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[9465 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[9466 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[9467 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[9978 ms][q2-corrupt] TIMEOUT timer_start_ms=9478 elapsed_ms=500 retransmit=14..17
+[9979 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[9991 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[9992 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[9994 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[10504 ms][q2-corrupt] TIMEOUT timer_start_ms=10004 elapsed_ms=500 retransmit=14..17
+[10505 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[10517 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[10518 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[10520 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[11030 ms][q2-corrupt] TIMEOUT timer_start_ms=10530 elapsed_ms=500 retransmit=14..17
+[11031 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[11043 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[11044 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[11046 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[11556 ms][q2-corrupt] TIMEOUT timer_start_ms=11056 elapsed_ms=500 retransmit=14..17
+[11557 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[11569 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[11570 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[11571 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[12082 ms][q2-corrupt] TIMEOUT timer_start_ms=11582 elapsed_ms=500 retransmit=14..17
+[12083 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[12095 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[12096 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[12097 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[12608 ms][q2-corrupt] TIMEOUT timer_start_ms=12108 elapsed_ms=500 retransmit=14..17
+[12609 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[12621 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[12622 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[12624 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[13134 ms][q2-corrupt] TIMEOUT timer_start_ms=12634 elapsed_ms=500 retransmit=14..17
+[13135 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[13147 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[13148 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[13150 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[13660 ms][q2-corrupt] TIMEOUT timer_start_ms=13160 elapsed_ms=500 retransmit=14..17
+[13661 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[13673 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[13674 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[13675 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[14186 ms][q2-corrupt] TIMEOUT timer_start_ms=13686 elapsed_ms=500 retransmit=14..17
+[14187 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[14199 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[14200 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[14201 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[14712 ms][q2-corrupt] TIMEOUT timer_start_ms=14212 elapsed_ms=500 retransmit=14..17
+[14713 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[14725 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[14726 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[14728 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[15238 ms][q2-corrupt] TIMEOUT timer_start_ms=14738 elapsed_ms=500 retransmit=14..17
+[15239 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[15251 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[15252 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[15253 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[15764 ms][q2-corrupt] TIMEOUT timer_start_ms=15264 elapsed_ms=500 retransmit=14..17
+[15765 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[15777 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[15778 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[15779 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[16290 ms][q2-corrupt] TIMEOUT timer_start_ms=15790 elapsed_ms=500 retransmit=14..17
+[16291 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[16303 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[16304 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[16306 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[16816 ms][q2-corrupt] TIMEOUT timer_start_ms=16316 elapsed_ms=500 retransmit=14..17
+[16817 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[16829 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[16831 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[16832 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[17343 ms][q2-corrupt] TIMEOUT timer_start_ms=16843 elapsed_ms=500 retransmit=14..17
+[17344 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[17356 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[17357 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[17358 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[17869 ms][q2-corrupt] TIMEOUT timer_start_ms=17369 elapsed_ms=500 retransmit=14..17
+[17870 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[17882 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[17883 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[17884 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[18395 ms][q2-corrupt] TIMEOUT timer_start_ms=17895 elapsed_ms=500 retransmit=14..17
+[18396 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[18408 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[18409 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[18411 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[18921 ms][q2-corrupt] TIMEOUT timer_start_ms=18421 elapsed_ms=500 retransmit=14..17
+[18922 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[18934 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[18935 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[18937 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[19447 ms][q2-corrupt] TIMEOUT timer_start_ms=18947 elapsed_ms=500 retransmit=14..17
+[19448 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[19460 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[19461 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[19463 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[19973 ms][q2-corrupt] TIMEOUT timer_start_ms=19473 elapsed_ms=500 retransmit=14..17
+[19974 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[19986 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[19987 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[19988 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[20499 ms][q2-corrupt] TIMEOUT timer_start_ms=19999 elapsed_ms=500 retransmit=14..17
+[20500 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[20512 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[20514 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[20515 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[21026 ms][q2-corrupt] TIMEOUT timer_start_ms=20526 elapsed_ms=500 retransmit=14..17
+[21027 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[21039 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[21040 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[21042 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[21552 ms][q2-corrupt] TIMEOUT timer_start_ms=21052 elapsed_ms=500 retransmit=14..17
+[21553 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[21565 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[21566 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[21568 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[22078 ms][q2-corrupt] TIMEOUT timer_start_ms=21578 elapsed_ms=500 retransmit=14..17
+[22079 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[22091 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[22092 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[22094 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[22604 ms][q2-corrupt] TIMEOUT timer_start_ms=22104 elapsed_ms=500 retransmit=14..17
+[22605 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[22617 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[22618 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[22619 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[23130 ms][q2-corrupt] TIMEOUT timer_start_ms=22630 elapsed_ms=500 retransmit=14..17
+[23131 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[23143 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[23144 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[23145 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[23656 ms][q2-corrupt] TIMEOUT timer_start_ms=23156 elapsed_ms=500 retransmit=14..17
+[23657 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[23669 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[23670 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[23671 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[24182 ms][q2-corrupt] TIMEOUT timer_start_ms=23682 elapsed_ms=500 retransmit=14..17
+[24183 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[24195 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[24196 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[24198 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[24708 ms][q2-corrupt] TIMEOUT timer_start_ms=24208 elapsed_ms=500 retransmit=14..17
+[24709 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[24721 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[24722 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[24723 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[25234 ms][q2-corrupt] TIMEOUT timer_start_ms=24734 elapsed_ms=500 retransmit=14..17
+[25235 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[25247 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[25248 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[25249 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[25760 ms][q2-corrupt] TIMEOUT timer_start_ms=25260 elapsed_ms=500 retransmit=14..17
+[25761 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[25773 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[25774 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[25775 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[26286 ms][q2-corrupt] TIMEOUT timer_start_ms=25786 elapsed_ms=500 retransmit=14..17
+[26287 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[26299 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[26300 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[26301 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[26812 ms][q2-corrupt] TIMEOUT timer_start_ms=26312 elapsed_ms=500 retransmit=14..17
+[26813 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[26825 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[26826 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[26828 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[27338 ms][q2-corrupt] TIMEOUT timer_start_ms=26838 elapsed_ms=500 retransmit=14..17
+[27339 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[27351 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[27352 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[27353 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[27864 ms][q2-corrupt] TIMEOUT timer_start_ms=27364 elapsed_ms=500 retransmit=14..17
+[27865 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[27877 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[27878 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[27879 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[28390 ms][q2-corrupt] TIMEOUT timer_start_ms=27890 elapsed_ms=500 retransmit=14..17
+[28391 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[28403 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[28404 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[28406 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[28916 ms][q2-corrupt] TIMEOUT timer_start_ms=28416 elapsed_ms=500 retransmit=14..17
+[28917 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[28929 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[28930 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[28932 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[29442 ms][q2-corrupt] TIMEOUT timer_start_ms=28942 elapsed_ms=500 retransmit=14..17
+[29443 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[29455 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[29456 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[29457 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[29968 ms][q2-corrupt] TIMEOUT timer_start_ms=29468 elapsed_ms=500 retransmit=14..17
+[29969 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[29981 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[29982 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[29983 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[30494 ms][q2-corrupt] TIMEOUT timer_start_ms=29994 elapsed_ms=500 retransmit=14..17
+[30495 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[30507 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[30508 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[30509 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[31020 ms][q2-corrupt] TIMEOUT timer_start_ms=30520 elapsed_ms=500 retransmit=14..17
+[31021 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[31033 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[31034 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[31036 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[31546 ms][q2-corrupt] TIMEOUT timer_start_ms=31046 elapsed_ms=500 retransmit=14..17
+[31547 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[31559 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[31560 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[31561 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[32072 ms][q2-corrupt] TIMEOUT timer_start_ms=31572 elapsed_ms=500 retransmit=14..17
+[32073 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[32085 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[32086 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[32088 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[32598 ms][q2-corrupt] TIMEOUT timer_start_ms=32098 elapsed_ms=500 retransmit=14..17
+[32599 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[32611 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[32612 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[32613 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[33124 ms][q2-corrupt] TIMEOUT timer_start_ms=32624 elapsed_ms=500 retransmit=14..17
+[33125 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[33137 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[33138 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[33139 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[33650 ms][q2-corrupt] TIMEOUT timer_start_ms=33150 elapsed_ms=500 retransmit=14..17
+[33651 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[33663 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[33664 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[33665 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[34176 ms][q2-corrupt] TIMEOUT timer_start_ms=33676 elapsed_ms=500 retransmit=14..17
+[34177 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[34189 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[34190 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[34192 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[34702 ms][q2-corrupt] TIMEOUT timer_start_ms=34202 elapsed_ms=500 retransmit=14..17
+[34703 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[34715 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[34716 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[34717 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[35228 ms][q2-corrupt] TIMEOUT timer_start_ms=34728 elapsed_ms=500 retransmit=14..17
+[35229 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[35241 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[35242 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[35243 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[35754 ms][q2-corrupt] TIMEOUT timer_start_ms=35254 elapsed_ms=500 retransmit=14..17
+[35755 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[35767 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[35768 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[35769 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[36280 ms][q2-corrupt] TIMEOUT timer_start_ms=35780 elapsed_ms=500 retransmit=14..17
+[36281 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[36293 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[36294 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[36295 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[36806 ms][q2-corrupt] TIMEOUT timer_start_ms=36306 elapsed_ms=500 retransmit=14..17
+[36807 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[36819 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[36820 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[36822 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[37332 ms][q2-corrupt] TIMEOUT timer_start_ms=36832 elapsed_ms=500 retransmit=14..17
+[37333 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[37345 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[37346 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[37348 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[37858 ms][q2-corrupt] TIMEOUT timer_start_ms=37358 elapsed_ms=500 retransmit=14..17
+[37859 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[37871 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[37872 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[37874 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[38384 ms][q2-corrupt] TIMEOUT timer_start_ms=37884 elapsed_ms=500 retransmit=14..17
+[38385 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[38397 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[38398 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[38399 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[38910 ms][q2-corrupt] TIMEOUT timer_start_ms=38410 elapsed_ms=500 retransmit=14..17
+[38911 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[38923 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[38924 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[38925 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[39436 ms][q2-corrupt] TIMEOUT timer_start_ms=38936 elapsed_ms=500 retransmit=14..17
+[39437 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[39449 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[39450 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[39452 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[39962 ms][q2-corrupt] TIMEOUT timer_start_ms=39462 elapsed_ms=500 retransmit=14..17
+[39963 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[39975 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[39976 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[39978 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[40488 ms][q2-corrupt] TIMEOUT timer_start_ms=39988 elapsed_ms=500 retransmit=14..17
+[40489 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[40501 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[40502 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[40504 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[41014 ms][q2-corrupt] TIMEOUT timer_start_ms=40514 elapsed_ms=500 retransmit=14..17
+[41015 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[41027 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[41028 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[41029 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[41540 ms][q2-corrupt] TIMEOUT timer_start_ms=41040 elapsed_ms=500 retransmit=14..17
+[41541 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[41553 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[41554 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[41555 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[41672 ms][q2-corrupt] Restart requested; RAM transcript will be cleared.
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40377259
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1176 ms][q2-corrupt] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1176 ms][q2-corrupt] firmware=a4-q2-v1 role=transmitter N=20 slots=8 app_delay=0 Window=4 timer_ms=500 fault=q2-corrupt
+[1187 ms][q2-corrupt] CRC self-test 123456789 = CBF43926 PASS
+[1355 ms][q2-corrupt] Client IP=192.168.4.2 AP IP=192.168.4.1
+[1357 ms][q2-corrupt] TX first seq=1 length=1460 result=1480 As=0
+[1357 ms][q2-corrupt] outstanding=1..1 timer_start_ms=1356
+[1368 ms][q2-corrupt] RX valid ACK=1 Window=4 previous_As=0
+[1370 ms][q2-corrupt] TX first seq=2 length=1460 result=1480 As=1
+[1380 ms][q2-corrupt] outstanding=2..2 timer_start_ms=1369
+[1382 ms][q2-corrupt] TX first seq=3 length=1460 result=1480 As=1
+[1392 ms][q2-corrupt] outstanding=2..3 timer_start_ms=1369
+[1393 ms][q2-corrupt] TX first seq=4 length=1460 result=1480 As=1
+[1393 ms][q2-corrupt] outstanding=2..4 timer_start_ms=1369
+[1405 ms][q2-corrupt] TX first seq=5 length=1460 result=1480 As=1
+[1405 ms][q2-corrupt] outstanding=2..5 timer_start_ms=1369
+[1416 ms][q2-corrupt] RX valid ACK=2 Window=4 previous_As=1
+[1418 ms][q2-corrupt] TX first seq=6 length=1460 result=1480 As=2
+[1428 ms][q2-corrupt] outstanding=3..6 timer_start_ms=1416
+[1428 ms][q2-corrupt] RX valid ACK=3 Window=4 previous_As=2
+[1441 ms][q2-corrupt] TX first seq=7 length=1460 result=1480 As=3
+[1441 ms][q2-corrupt] outstanding=4..7 timer_start_ms=1439
+[1441 ms][q2-corrupt] RX valid ACK=4 Window=4 previous_As=3
+[1453 ms][q2-corrupt] TX first seq=8 length=1460 result=1480 As=4
+[1453 ms][q2-corrupt] outstanding=5..8 timer_start_ms=1452
+[1463 ms][q2-corrupt] RX valid ACK=5 Window=4 previous_As=4
+[1465 ms][q2-corrupt] TX first seq=9 length=1460 result=1480 As=5
+[1475 ms][q2-corrupt] outstanding=6..9 timer_start_ms=1464
+[1476 ms][q2-corrupt] RX valid ACK=6 Window=4 previous_As=5
+[1488 ms][q2-corrupt] TX first seq=10 length=1460 result=1480 As=6
+[1488 ms][q2-corrupt] outstanding=7..10 timer_start_ms=1486
+[1498 ms][q2-corrupt] RX valid ACK=7 Window=4 previous_As=6
+[1500 ms][q2-corrupt] TX first seq=11 length=1460 result=1480 As=7
+[1510 ms][q2-corrupt] outstanding=8..11 timer_start_ms=1499
+[1511 ms][q2-corrupt] RX valid ACK=8 Window=4 previous_As=7
+[1523 ms][q2-corrupt] TX first seq=12 length=1460 result=1480 As=8
+[1523 ms][q2-corrupt] outstanding=9..12 timer_start_ms=1521
+[1523 ms][q2-corrupt] RX valid ACK=9 Window=4 previous_As=8
+[1536 ms][q2-corrupt] TX first seq=13 length=1460 result=1480 As=9
+[1536 ms][q2-corrupt] outstanding=10..13 timer_start_ms=1534
+[1546 ms][q2-corrupt] RX valid ACK=10 Window=4 previous_As=9
+[1548 ms][q2-corrupt] TX first seq=14 length=1460 result=1480 As=10
+[1558 ms][q2-corrupt] outstanding=11..14 timer_start_ms=1547
+[1558 ms][q2-corrupt] RX valid ACK=11 Window=4 previous_As=10
+[1571 ms][q2-corrupt] TX first seq=15 length=1460 result=1480 As=11
+[1571 ms][q2-corrupt] outstanding=12..15 timer_start_ms=1569
+[1582 ms][q2-corrupt] RX valid ACK=12 Window=4 previous_As=11
+[1584 ms][q2-corrupt] TX first seq=16 length=1460 result=1480 As=12
+[1584 ms][q2-corrupt] outstanding=13..16 timer_start_ms=1582
+[1595 ms][q2-corrupt] RX valid ACK=13 Window=4 previous_As=12
+[1597 ms][q2-corrupt] TX first seq=17 length=1460 result=1480 As=13
+[1607 ms][q2-corrupt] outstanding=14..17 timer_start_ms=1595
+[1607 ms][q2-corrupt] RX valid ACK=13 Window=4 previous_As=13
+[1619 ms][q2-corrupt] RX valid ACK=13 Window=4 previous_As=13
+[1620 ms][q2-corrupt] RX valid ACK=13 Window=4 previous_As=13
+[1631 ms][q2-corrupt] RX valid ACK=13 Window=4 previous_As=13
+[2095 ms][q2-corrupt] TIMEOUT timer_start_ms=1595 elapsed_ms=500 retransmit=14..17
+[2096 ms][q2-corrupt] TX retry seq=14 length=1460 result=1480 As=13
+[2108 ms][q2-corrupt] TX retry seq=15 length=1460 result=1480 As=13
+[2109 ms][q2-corrupt] TX retry seq=16 length=1460 result=1480 As=13
+[2111 ms][q2-corrupt] TX retry seq=17 length=1460 result=1480 As=13
+[2122 ms][q2-corrupt] RX valid ACK=14 Window=4 previous_As=13
+[2124 ms][q2-corrupt] TX first seq=18 length=1460 result=1480 As=14
+[2134 ms][q2-corrupt] outstanding=15..18 timer_start_ms=2122
+[2135 ms][q2-corrupt] RX valid ACK=15 Window=4 previous_As=14
+[2147 ms][q2-corrupt] TX first seq=19 length=1460 result=1480 As=15
+[2147 ms][q2-corrupt] outstanding=16..19 timer_start_ms=2145
+[2158 ms][q2-corrupt] RX valid ACK=16 Window=4 previous_As=15
+[2159 ms][q2-corrupt] TX first seq=20 length=17 result=37 As=16
+[2160 ms][q2-corrupt] outstanding=17..20 timer_start_ms=2158
+[2170 ms][q2-corrupt] RX valid ACK=17 Window=4 previous_As=16
+[2171 ms][q2-corrupt] RX valid ACK=18 Window=4 previous_As=17
+[2185 ms][q2-corrupt] RX valid ACK=19 Window=4 previous_As=18
+[2196 ms][q2-corrupt] FAULT first ACK 20 byte 15 XOR 01 before CRC
+[2196 ms][q2-corrupt] reject ACK=20 Window=5 received_crc=1241ac4c computed_crc=2f2185fc As=19 highest=20
+[2685 ms][q2-corrupt] TIMEOUT timer_start_ms=2185 elapsed_ms=500 retransmit=20..20
+[2686 ms][q2-corrupt] TX retry seq=20 length=17 result=37 As=19
+[2697 ms][q2-corrupt] RX valid ACK=20 Window=4 previous_As=19
+[2698 ms][q2-corrupt] TX complete valid ACK 20

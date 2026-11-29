@@ -1,0 +1,25 @@
+[5549 ms][q1-001] Client IP=192.168.4.2 AP IP=192.168.4.1
+[5549 ms][q1-001] IP acquired; AP receiver ready before association. First send delayed 2000 ms
+[7559 ms][q1-001] INITIAL DELAY elapsed_ms=1999 target_ms=2000
+[7561 ms][q1-001] TX first seq=1 payload=1460 transport_bytes=1480 result=1480 errno=0
+[7663 ms][q1-001] TX first seq=2 payload=1460 transport_bytes=1480 result=1480 errno=0
+[7764 ms][q1-001] TX first seq=3 payload=1460 transport_bytes=1480 result=1480 errno=0
+[7865 ms][q1-001] TX first seq=4 payload=1460 transport_bytes=1480 result=1480 errno=0
+[7966 ms][q1-001] TX first seq=5 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8067 ms][q1-001] TX first seq=6 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8168 ms][q1-001] TX first seq=7 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8269 ms][q1-001] TX first seq=8 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8370 ms][q1-001] TX first seq=9 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8471 ms][q1-001] TX first seq=10 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8572 ms][q1-001] TX first seq=11 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8673 ms][q1-001] TX first seq=12 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8774 ms][q1-001] TX first seq=13 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8875 ms][q1-001] TX first seq=14 payload=1460 transport_bytes=1480 result=1480 errno=0
+[8976 ms][q1-001] TX first seq=15 payload=1460 transport_bytes=1480 result=1480 errno=0
+[9077 ms][q1-001] TX first seq=16 payload=1460 transport_bytes=1480 result=1480 errno=0
+[9178 ms][q1-001] TX first seq=17 payload=1460 transport_bytes=1480 result=1480 errno=0
+[9279 ms][q1-001] TX first seq=18 payload=1460 transport_bytes=1480 result=1480 errno=0
+[9380 ms][q1-001] TX first seq=19 payload=1460 transport_bytes=1480 result=1480 errno=0
+[9480 ms][q1-001] TX first seq=20 payload=17 transport_bytes=37 result=37 errno=0
+[9481 ms][q1-001] TX complete: attempts=20 successful=20 no ACK/retry in Step 1; delivery requires AP verification
+[9491 ms][q1-001] Type l to replay this board transcript into your monitor log.
