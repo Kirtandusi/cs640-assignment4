@@ -4,6 +4,9 @@
 #include <errno.h>
 #include <stdarg.h>
 #include "transport.h"
+#ifdef A4_Q4
+#include "window_repeat.h"
+#endif
 
 #ifndef A4_AP
 #error Select the ap or transmitter PlatformIO environment.
@@ -14,7 +17,9 @@ constexpr char kPassword[] = "cs640wifi";
 #ifndef Q2_FAULT
 #define Q2_FAULT 0
 #endif
-#ifdef Q3_DELAY_MS
+#ifdef A4_Q4
+constexpr char kRun[] = "q4-loss";
+#elif defined(Q3_DELAY_MS)
 constexpr const char *kRun = Q3_DELAY_MS ? "q3-slow" : "q3-fast";
 #else
 constexpr const char *kRun = Q2_FAULT == 1 ? "q2-loss" :
@@ -73,10 +78,18 @@ void fatal(const char *reason) {
 SemaphoreHandle_t receiverMutex, readable;
 uint32_t accepted = 0;
 sockaddr_in peer{};
+#ifdef A4_Q4
+WindowRepeat repeat;
+SemaphoreHandle_t readPermit;
+bool firstReadReleased = false;
+#endif
 
 // Caller holds receiverMutex across the queue change, ACK and trace.
 void advertise(const char *event, uint32_t seq, uint16_t length) {
   const unsigned q = uxQueueMessagesWaiting(messages);
+#ifdef A4_Q4
+  repeat.advertised(accepted, 8 - q, millis());
+#endif
   uint8_t ack[a4::kHeader]{};
   a4::write16(ack, 6401);
   a4::write16(ack + 2, 6400);
@@ -100,6 +113,10 @@ void applicationTask(void *) {
         static_cast<unsigned long>(started), static_cast<unsigned long>(expected));
     // Blocks without polling when the eight-slot application queue is empty.
 #ifdef Q3_DELAY_MS
+#ifdef A4_Q4
+    // One permit for the controlled read, another after DATA 9 arrives.
+    if (expected <= 2) xSemaphoreTake(readPermit, portMAX_DELAY);
+#endif
     if (Q3_DELAY_MS) vTaskDelay(pdMS_TO_TICKS(Q3_DELAY_MS));
     xSemaphoreTake(readable, portMAX_DELAY);
     xSemaphoreTake(receiverMutex, portMAX_DELAY);
@@ -157,6 +174,11 @@ void transportTask(void *) {
   bool injected = false;
   for (;;) {
     size_t size;
+#ifdef A4_Q4
+    xSemaphoreTake(receiverMutex, portMAX_DELAY);
+    if (repeat.due(millis())) advertise("periodic", repeat.zeroAck, 0);
+    xSemaphoreGive(receiverMutex);
+#endif
     auto *header = receiveHeader(packet, size, true);
     if (!header) continue;
     const uint32_t seq = a4::read32(header + 4);
@@ -186,6 +208,13 @@ void transportTask(void *) {
         LOG("sender IP=%s\n", inet_ntoa(peer.sin_addr));
       }
       ++accepted;
+#ifdef A4_Q4
+      if (repeat.accept(seq)) LOG("accepted DATA %lu ends repeats for Z=%lu\n", seq, repeat.zeroAck);
+      if (seq == 9) {
+        LOG("DATA 9 accepted; resuming normal application reads\n");
+        xSemaphoreGive(readPermit);
+      }
+#endif
 #ifdef Q3_DELAY_MS
       xSemaphoreGive(readable);
 #endif
@@ -253,6 +282,14 @@ void transportTask(void *) {
     auto *h = receiveHeader(packet, size, false);
     if (h && size == a4::kHeader && !memcmp(packet + 12, &peer.sin_addr, 4)) {
       const uint32_t ack = a4::read32(h + 8);
+#ifdef A4_Q4
+      if (!injected && ack == 8 && a4::read16(h + 14) == 1) {
+        injected = true;
+        LOG("FAULT dropped first ACK (8,1) As=%lu R=%lu outstanding=%lu\n",
+            acked, limit, highest - acked);
+        continue;
+      }
+#endif
       if (Q2_FAULT == 2 && !injected && ack == 20) {
         injected = true;
         h[15] ^= 1;
@@ -280,6 +317,10 @@ void transportTask(void *) {
           timer = millis();
           while (acked < ack) { ++acked; xSemaphoreGive(freeSlots); }
         }
+#ifdef A4_Q4
+        if (acked == 8 && window == 0 && highest == acked)
+          LOG("ACK (8,0) confirmed; outstanding=0. Type 1 on AP to release one read.\n");
+#endif
       }
     }
     if (highest > acked && millis() - timer >= 500) {
@@ -304,7 +345,10 @@ void setup() {
     for (;;) delay(1000);
   }
   LOG("RUN BEGIN; serial commands: l=replay saved transcript, r=restart board\n");
-#ifdef Q3_DELAY_MS
+#ifdef A4_Q4
+  LOG("firmware=a4-q4-v1 role=%s N=32 slots=8 app_delay=0 initial_reads=paused data_timer_ms=500 update_timer_ms=500 fault=drop-first-ACK(8,1)\n",
+      A4_AP ? "AP" : "transmitter");
+#elif defined(Q3_DELAY_MS)
   LOG("firmware=a4-q3-v1 role=%s N=32 slots=8 app_delay=%u initial_pause=none timer_ms=500 faults=none\n",
       A4_AP ? "AP" : "transmitter", Q3_DELAY_MS);
 #else
@@ -316,6 +360,10 @@ void setup() {
   LOG("CRC self-test 123456789 = CBF43926 PASS\n");
 #if A4_AP
 #ifdef Q3_DELAY_MS
+#ifdef A4_Q4
+  readPermit = xSemaphoreCreateBinary();
+  if (!readPermit) fatal("read permit allocation");
+#endif
   receiverMutex = xSemaphoreCreateMutex();
   readable = xSemaphoreCreateCounting(8, 0);
   if (!receiverMutex || !readable) fatal("receiver synchronization allocation");
@@ -332,8 +380,20 @@ void setup() {
   rawSocket = socket(AF_INET, SOCK_RAW, 253);
   if (rawSocket < 0) fatal("raw protocol-253 socket");
 #if A4_AP
+#ifdef A4_Q4
+  // Wake even without inbound DATA so a lost update cannot stall the link.
+  timeval pollInterval{0, 10000};
+  if (setsockopt(rawSocket, SOL_SOCKET, SO_RCVTIMEO, &pollInterval, sizeof(pollInterval)) < 0)
+    fatal("window timer socket timeout");
+#endif
   const IPAddress ip(192, 168, 4, 1), mask(255, 255, 255, 0);
-  if (xTaskCreate(applicationTask, "application", 4096, nullptr, 1, nullptr) != pdPASS ||
+#ifdef Q3_DELAY_MS
+  // Q3 sends a window update from the reader while its payload is on the stack.
+  constexpr unsigned applicationStackBytes = 8192;
+#else
+  constexpr unsigned applicationStackBytes = 4096;
+#endif
+  if (xTaskCreate(applicationTask, "application", applicationStackBytes, nullptr, 1, nullptr) != pdPASS ||
       xTaskCreate(transportTask, "transport", 6144, nullptr, 2, nullptr) != pdPASS)
     fatal("task creation");
   // softAPConfig also enables the AP: receiver resources must exist first.
@@ -354,6 +414,19 @@ void setup() {
 void loop() {
   if (Serial.available()) {
     const int command = Serial.read();
+#if A4_AP && defined(A4_Q4)
+    if (command == '1') {
+      xSemaphoreTake(receiverMutex, portMAX_DELAY);
+      if (!firstReadReleased && accepted == 8) {
+        firstReadReleased = true;
+        xSemaphoreGive(readPermit);
+        LOG("released exactly one read; further reads paused until DATA 9\n");
+      } else {
+        LOG("read command ignored accepted=%lu released=%u\n", accepted, firstReadReleased);
+      }
+      xSemaphoreGive(receiverMutex);
+    }
+#endif
     if (command == 'l' || command == 'L') replayLog();
     if (command == 'r' || command == 'R') {
       LOG("Restart requested; RAM transcript will be cleared.\n");

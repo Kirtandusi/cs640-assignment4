@@ -1,4 +1,8 @@
-# Assignment 4 — Question 3 (group 10)
+# Assignment 4 — Question 4 (group 10)
+
+Use the [Q4 run instructions](logs/q4/README.md) for the lost-window-update experiment.
+
+## Question 3
 
 Use the [Q3 firmware environments and capture instructions](logs/q3/README.md) for the 32-message flow-control experiments. The default `ap` environment still selects Q2.
 

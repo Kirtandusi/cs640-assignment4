@@ -32,3 +32,8 @@
 - 2026-11-29T16:37Z [TOOL] Fast-forwarded main to origin/main at 1156449, importing transmitter logs alongside local AP captures.
 - 2026-11-29T16:39Z [CODE] Q3 fast/slow environments implement N=32, synchronized queue and ACK updates, monotonic sender limit and automatic logs/q3 capture. No initial fill pause. Plot script exports AP events as CSV and PDF.
 - 2026-11-29T16:39Z [TOOL] Q2 base roles and four Q3 builds passed, as did cppcheck, both packet-test configurations, monitor path checks and synthetic CSV/PDF export. No flashing or Q3 hardware measurements.
+- 2026-11-29T16:42Z [TOOL] First fast AP capture shows application-task stack canary panic before completion. Q3 AP application stack increased from 4096 to 8192 bytes; both AP builds, cppcheck and packet tests pass. Hardware rerun pending.
+- 2026-11-29T16:47Z [TOOL] New fast Q3 AP log 164332 verified all 32 messages and 45277 bytes, drained to Q=0 W=8, and reached its summary without a panic. Matching sender completion remains unverified locally.
+- 2026-11-29T16:48Z [USER] The 164332 capture paired the fast AP with the slow transmitter environment. Receiver PASS stands; user is rerunning with matched environments for Q3 evidence.
+- 2026-11-29T16:59Z [CODE] Q4 ap_q4 and transmitter_q4 implement monitoring under logs/q4/loss, paused reads, AP command 1 after sender ACK (8,0), one dropped (8,1), periodic 500 ms repeats and automatic resume on accepted DATA 9.
+- 2026-11-29T16:59Z [TOOL] Six Q2/Q3/Q4 builds, Q4 cppcheck roles, 32-message codec and repeat timer tests, monitor path/flush checks passed. Hardware Q4 run pending.

@@ -1,0 +1,176 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1196 ms][q3-slow] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1196 ms][q3-slow] firmware=a4-q3-v1 role=AP N=32 slots=8 app_delay=100 initial_pause=none timer_ms=500 faults=none
+[1206 ms][q3-slow] CRC self-test 123456789 = CBF43926 PASS
+[1284 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=1284 expected=1
+[1338 ms][q3-slow] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401
+[16200 ms][q3-slow] sender IP=192.168.4.2
+[16201 ms][q3-slow] FLOW event=accepted seq=1 length=1460 ack=1 Q=1 W=7 ack_bytes=20
+[16202 ms][q3-slow] FLOW event=read seq=1 length=1460 ack=1 Q=0 W=8 ack_bytes=20
+[16213 ms][q3-slow] APP delivery number=1 expected=1 length=1460 wait_ms=14928 Q=1 verify=PASS
+[16223 ms][q3-slow] FLOW event=accepted seq=2 length=1460 ack=2 Q=1 W=7 ack_bytes=20
+[16223 ms][q3-slow] APP timing wait_start_ms=1284 delivery_ms=16212 blocked_interval_ms=14928
+[16234 ms][q3-slow] FLOW event=accepted seq=3 length=1460 ack=3 Q=2 W=6 ack_bytes=20
+[16244 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16234 expected=2
+[16255 ms][q3-slow] FLOW event=accepted seq=4 length=1460 ack=4 Q=3 W=5 ack_bytes=20
+[16257 ms][q3-slow] FLOW event=accepted seq=5 length=1460 ack=5 Q=4 W=4 ack_bytes=20
+[16269 ms][q3-slow] FLOW event=accepted seq=6 length=1460 ack=6 Q=5 W=3 ack_bytes=20
+[16270 ms][q3-slow] FLOW event=accepted seq=7 length=1460 ack=7 Q=6 W=2 ack_bytes=20
+[16282 ms][q3-slow] FLOW event=accepted seq=8 length=1460 ack=8 Q=7 W=1 ack_bytes=20
+[16294 ms][q3-slow] FLOW event=accepted seq=9 length=1460 ack=9 Q=8 W=0 ack_bytes=20
+[16356 ms][q3-slow] FLOW event=read seq=2 length=1460 ack=9 Q=7 W=1 ack_bytes=20
+[16356 ms][q3-slow] APP delivery number=2 expected=2 length=1460 wait_ms=122 Q=7 verify=PASS
+[16366 ms][q3-slow] APP timing wait_start_ms=16234 delivery_ms=16356 blocked_interval_ms=122
+[16377 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16377 expected=3
+[16477 ms][q3-slow] FLOW event=read seq=3 length=1460 ack=9 Q=6 W=2 ack_bytes=20
+[16477 ms][q3-slow] APP delivery number=3 expected=3 length=1460 wait_ms=100 Q=6 verify=PASS
+[16487 ms][q3-slow] APP timing wait_start_ms=16377 delivery_ms=16477 blocked_interval_ms=100
+[16498 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16498 expected=4
+[16553 ms][q3-slow] FLOW event=accepted seq=10 length=1460 ack=10 Q=7 W=1 ack_bytes=20
+[16576 ms][q3-slow] FLOW event=accepted seq=11 length=1460 ack=11 Q=8 W=0 ack_bytes=20
+[16598 ms][q3-slow] FLOW event=read seq=4 length=1460 ack=11 Q=7 W=1 ack_bytes=20
+[16598 ms][q3-slow] APP delivery number=4 expected=4 length=1460 wait_ms=100 Q=7 verify=PASS
+[16609 ms][q3-slow] FLOW event=accepted seq=12 length=1460 ack=12 Q=8 W=0 ack_bytes=20
+[16619 ms][q3-slow] APP timing wait_start_ms=16498 delivery_ms=16598 blocked_interval_ms=100
+[16619 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16619 expected=5
+[16730 ms][q3-slow] FLOW event=read seq=5 length=1460 ack=12 Q=7 W=1 ack_bytes=20
+[16730 ms][q3-slow] APP delivery number=5 expected=5 length=1460 wait_ms=111 Q=7 verify=PASS
+[16740 ms][q3-slow] APP timing wait_start_ms=16619 delivery_ms=16730 blocked_interval_ms=111
+[16751 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16751 expected=6
+[16759 ms][q3-slow] FLOW event=accepted seq=13 length=1460 ack=13 Q=8 W=0 ack_bytes=20
+[16851 ms][q3-slow] FLOW event=read seq=6 length=1460 ack=13 Q=7 W=1 ack_bytes=20
+[16851 ms][q3-slow] APP delivery number=6 expected=6 length=1460 wait_ms=100 Q=7 verify=PASS
+[16861 ms][q3-slow] APP timing wait_start_ms=16751 delivery_ms=16851 blocked_interval_ms=100
+[16872 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16872 expected=7
+[16963 ms][q3-slow] FLOW event=accepted seq=14 length=1460 ack=14 Q=8 W=0 ack_bytes=20
+[16972 ms][q3-slow] FLOW event=read seq=7 length=1460 ack=14 Q=7 W=1 ack_bytes=20
+[16972 ms][q3-slow] APP delivery number=7 expected=7 length=1460 wait_ms=100 Q=7 verify=PASS
+[16983 ms][q3-slow] APP timing wait_start_ms=16872 delivery_ms=16972 blocked_interval_ms=100
+[16993 ms][q3-slow] FLOW event=accepted seq=15 length=1460 ack=15 Q=8 W=0 ack_bytes=20
+[16993 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=16993 expected=8
+[17104 ms][q3-slow] FLOW event=read seq=8 length=1460 ack=15 Q=7 W=1 ack_bytes=20
+[17104 ms][q3-slow] APP delivery number=8 expected=8 length=1460 wait_ms=111 Q=7 verify=PASS
+[17114 ms][q3-slow] APP timing wait_start_ms=16993 delivery_ms=17104 blocked_interval_ms=111
+[17125 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17125 expected=9
+[17167 ms][q3-slow] FLOW event=accepted seq=16 length=1460 ack=16 Q=8 W=0 ack_bytes=20
+[17225 ms][q3-slow] FLOW event=read seq=9 length=1460 ack=16 Q=7 W=1 ack_bytes=20
+[17225 ms][q3-slow] APP delivery number=9 expected=9 length=1460 wait_ms=100 Q=7 verify=PASS
+[17235 ms][q3-slow] APP timing wait_start_ms=17125 delivery_ms=17225 blocked_interval_ms=100
+[17246 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17246 expected=10
+[17346 ms][q3-slow] FLOW event=read seq=10 length=1460 ack=16 Q=6 W=2 ack_bytes=20
+[17346 ms][q3-slow] APP delivery number=10 expected=10 length=1460 wait_ms=100 Q=6 verify=PASS
+[17356 ms][q3-slow] APP timing wait_start_ms=17246 delivery_ms=17346 blocked_interval_ms=100
+[17367 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17367 expected=11
+[17372 ms][q3-slow] FLOW event=accepted seq=17 length=1460 ack=17 Q=7 W=1 ack_bytes=20
+[17395 ms][q3-slow] FLOW event=accepted seq=18 length=1460 ack=18 Q=8 W=0 ack_bytes=20
+[17467 ms][q3-slow] FLOW event=read seq=11 length=1460 ack=18 Q=7 W=1 ack_bytes=20
+[17467 ms][q3-slow] APP delivery number=11 expected=11 length=1460 wait_ms=100 Q=7 verify=PASS
+[17478 ms][q3-slow] APP timing wait_start_ms=17367 delivery_ms=17467 blocked_interval_ms=100
+[17488 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17488 expected=12
+[17578 ms][q3-slow] FLOW event=accepted seq=19 length=1460 ack=19 Q=8 W=0 ack_bytes=20
+[17588 ms][q3-slow] FLOW event=read seq=12 length=1460 ack=19 Q=7 W=1 ack_bytes=20
+[17588 ms][q3-slow] APP delivery number=12 expected=12 length=1460 wait_ms=100 Q=7 verify=PASS
+[17598 ms][q3-slow] APP timing wait_start_ms=17488 delivery_ms=17588 blocked_interval_ms=100
+[17609 ms][q3-slow] FLOW event=accepted seq=20 length=1460 ack=20 Q=8 W=0 ack_bytes=20
+[17609 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17609 expected=13
+[17720 ms][q3-slow] FLOW event=read seq=13 length=1460 ack=20 Q=7 W=1 ack_bytes=20
+[17720 ms][q3-slow] APP delivery number=13 expected=13 length=1460 wait_ms=111 Q=7 verify=PASS
+[17730 ms][q3-slow] APP timing wait_start_ms=17609 delivery_ms=17720 blocked_interval_ms=111
+[17741 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17741 expected=14
+[17782 ms][q3-slow] FLOW event=accepted seq=21 length=1460 ack=21 Q=8 W=0 ack_bytes=20
+[17841 ms][q3-slow] FLOW event=read seq=14 length=1460 ack=21 Q=7 W=1 ack_bytes=20
+[17841 ms][q3-slow] APP delivery number=14 expected=14 length=1460 wait_ms=100 Q=7 verify=PASS
+[17851 ms][q3-slow] APP timing wait_start_ms=17741 delivery_ms=17841 blocked_interval_ms=100
+[17862 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17862 expected=15
+[17962 ms][q3-slow] FLOW event=read seq=15 length=1460 ack=21 Q=6 W=2 ack_bytes=20
+[17962 ms][q3-slow] APP delivery number=15 expected=15 length=1460 wait_ms=100 Q=6 verify=PASS
+[17972 ms][q3-slow] APP timing wait_start_ms=17862 delivery_ms=17962 blocked_interval_ms=100
+[17983 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=17983 expected=16
+[17986 ms][q3-slow] FLOW event=accepted seq=22 length=1460 ack=22 Q=7 W=1 ack_bytes=20
+[18009 ms][q3-slow] FLOW event=accepted seq=23 length=1460 ack=23 Q=8 W=0 ack_bytes=20
+[18083 ms][q3-slow] FLOW event=read seq=16 length=1460 ack=23 Q=7 W=1 ack_bytes=20
+[18083 ms][q3-slow] APP delivery number=16 expected=16 length=1460 wait_ms=100 Q=7 verify=PASS
+[18093 ms][q3-slow] APP timing wait_start_ms=17983 delivery_ms=18083 blocked_interval_ms=100
+[18104 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18104 expected=17
+[18193 ms][q3-slow] FLOW event=accepted seq=24 length=1460 ack=24 Q=8 W=0 ack_bytes=20
+[18204 ms][q3-slow] FLOW event=read seq=17 length=1460 ack=24 Q=7 W=1 ack_bytes=20
+[18204 ms][q3-slow] APP delivery number=17 expected=17 length=1460 wait_ms=100 Q=7 verify=PASS
+[18215 ms][q3-slow] APP timing wait_start_ms=18104 delivery_ms=18204 blocked_interval_ms=100
+[18225 ms][q3-slow] FLOW event=accepted seq=25 length=1460 ack=25 Q=8 W=0 ack_bytes=20
+[18225 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18225 expected=18
+[18336 ms][q3-slow] FLOW event=read seq=18 length=1460 ack=25 Q=7 W=1 ack_bytes=20
+[18336 ms][q3-slow] APP delivery number=18 expected=18 length=1460 wait_ms=111 Q=7 verify=PASS
+[18346 ms][q3-slow] APP timing wait_start_ms=18225 delivery_ms=18336 blocked_interval_ms=111
+[18357 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18357 expected=19
+[18396 ms][q3-slow] FLOW event=accepted seq=26 length=1460 ack=26 Q=8 W=0 ack_bytes=20
+[18457 ms][q3-slow] FLOW event=read seq=19 length=1460 ack=26 Q=7 W=1 ack_bytes=20
+[18457 ms][q3-slow] APP delivery number=19 expected=19 length=1460 wait_ms=100 Q=7 verify=PASS
+[18467 ms][q3-slow] APP timing wait_start_ms=18357 delivery_ms=18457 blocked_interval_ms=100
+[18478 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18478 expected=20
+[18578 ms][q3-slow] FLOW event=read seq=20 length=1460 ack=26 Q=6 W=2 ack_bytes=20
+[18578 ms][q3-slow] APP delivery number=20 expected=20 length=1460 wait_ms=100 Q=6 verify=PASS
+[18588 ms][q3-slow] APP timing wait_start_ms=18478 delivery_ms=18578 blocked_interval_ms=100
+[18599 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18599 expected=21
+[18603 ms][q3-slow] FLOW event=accepted seq=27 length=1460 ack=27 Q=7 W=1 ack_bytes=20
+[18626 ms][q3-slow] FLOW event=accepted seq=28 length=1460 ack=28 Q=8 W=0 ack_bytes=20
+[18699 ms][q3-slow] FLOW event=read seq=21 length=1460 ack=28 Q=7 W=1 ack_bytes=20
+[18699 ms][q3-slow] APP delivery number=21 expected=21 length=1460 wait_ms=100 Q=7 verify=PASS
+[18709 ms][q3-slow] APP timing wait_start_ms=18599 delivery_ms=18699 blocked_interval_ms=100
+[18720 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18720 expected=22
+[18805 ms][q3-slow] FLOW event=accepted seq=29 length=1460 ack=29 Q=8 W=0 ack_bytes=20
+[18820 ms][q3-slow] FLOW event=read seq=22 length=1460 ack=29 Q=7 W=1 ack_bytes=20
+[18820 ms][q3-slow] APP delivery number=22 expected=22 length=1460 wait_ms=100 Q=7 verify=PASS
+[18831 ms][q3-slow] FLOW event=accepted seq=30 length=1460 ack=30 Q=8 W=0 ack_bytes=20
+[18841 ms][q3-slow] APP timing wait_start_ms=18720 delivery_ms=18820 blocked_interval_ms=100
+[18841 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18841 expected=23
+[18952 ms][q3-slow] FLOW event=read seq=23 length=1460 ack=30 Q=7 W=1 ack_bytes=20
+[18952 ms][q3-slow] APP delivery number=23 expected=23 length=1460 wait_ms=111 Q=7 verify=PASS
+[18962 ms][q3-slow] APP timing wait_start_ms=18841 delivery_ms=18952 blocked_interval_ms=111
+[18973 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=18973 expected=24
+[19011 ms][q3-slow] FLOW event=accepted seq=31 length=1460 ack=31 Q=8 W=0 ack_bytes=20
+[19073 ms][q3-slow] FLOW event=read seq=24 length=1460 ack=31 Q=7 W=1 ack_bytes=20
+[19073 ms][q3-slow] APP delivery number=24 expected=24 length=1460 wait_ms=100 Q=7 verify=PASS
+[19083 ms][q3-slow] APP timing wait_start_ms=18973 delivery_ms=19073 blocked_interval_ms=100
+[19094 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19094 expected=25
+[19194 ms][q3-slow] FLOW event=read seq=25 length=1460 ack=31 Q=6 W=2 ack_bytes=20
+[19194 ms][q3-slow] APP delivery number=25 expected=25 length=1460 wait_ms=100 Q=6 verify=PASS
+[19204 ms][q3-slow] APP timing wait_start_ms=19094 delivery_ms=19194 blocked_interval_ms=100
+[19215 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19215 expected=26
+[19216 ms][q3-slow] FLOW event=accepted seq=32 length=17 ack=32 Q=7 W=1 ack_bytes=20
+[19316 ms][q3-slow] FLOW event=read seq=26 length=1460 ack=32 Q=6 W=2 ack_bytes=20
+[19316 ms][q3-slow] APP delivery number=26 expected=26 length=1460 wait_ms=101 Q=6 verify=PASS
+[19326 ms][q3-slow] APP timing wait_start_ms=19215 delivery_ms=19316 blocked_interval_ms=101
+[19337 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19337 expected=27
+[19437 ms][q3-slow] FLOW event=read seq=27 length=1460 ack=32 Q=5 W=3 ack_bytes=20
+[19437 ms][q3-slow] APP delivery number=27 expected=27 length=1460 wait_ms=100 Q=5 verify=PASS
+[19448 ms][q3-slow] APP timing wait_start_ms=19337 delivery_ms=19437 blocked_interval_ms=100
+[19458 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19458 expected=28
+[19558 ms][q3-slow] FLOW event=read seq=28 length=1460 ack=32 Q=4 W=4 ack_bytes=20
+[19558 ms][q3-slow] APP delivery number=28 expected=28 length=1460 wait_ms=100 Q=4 verify=PASS
+[19568 ms][q3-slow] APP timing wait_start_ms=19458 delivery_ms=19558 blocked_interval_ms=100
+[19579 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19579 expected=29
+[19679 ms][q3-slow] FLOW event=read seq=29 length=1460 ack=32 Q=3 W=5 ack_bytes=20
+[19679 ms][q3-slow] APP delivery number=29 expected=29 length=1460 wait_ms=100 Q=3 verify=PASS
+[19689 ms][q3-slow] APP timing wait_start_ms=19579 delivery_ms=19679 blocked_interval_ms=100
+[19700 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19700 expected=30
+[19800 ms][q3-slow] FLOW event=read seq=30 length=1460 ack=32 Q=2 W=6 ack_bytes=20
+[19800 ms][q3-slow] APP delivery number=30 expected=30 length=1460 wait_ms=100 Q=2 verify=PASS
+[19810 ms][q3-slow] APP timing wait_start_ms=19700 delivery_ms=19800 blocked_interval_ms=100
+[19821 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19821 expected=31
+[19921 ms][q3-slow] FLOW event=read seq=31 length=1460 ack=32 Q=1 W=7 ack_bytes=20
+[19921 ms][q3-slow] APP delivery number=31 expected=31 length=1460 wait_ms=100 Q=1 verify=PASS
+[19931 ms][q3-slow] APP timing wait_start_ms=19821 delivery_ms=19921 blocked_interval_ms=100
+[19942 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=19942 expected=32
+[20042 ms][q3-slow] FLOW event=read seq=32 length=17 ack=32 Q=0 W=8 ack_bytes=20
+[20042 ms][q3-slow] APP delivery number=32 expected=32 length=17 wait_ms=100 Q=0 verify=PASS
+[20053 ms][q3-slow] APP SUMMARY messages=32 bytes=45277 order/length/every-byte=PASS
+[20063 ms][q3-slow] APP timing wait_start_ms=19942 delivery_ms=20042 blocked_interval_ms=100
+[20063 ms][q3-slow] APP WAIT: blocking on port 6401 queue wait_start_ms=20063 expected=33

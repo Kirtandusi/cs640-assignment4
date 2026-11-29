@@ -1,0 +1,228 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1196 ms][q3-fast] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1196 ms][q3-fast] firmware=a4-q3-v1 role=AP N=32 slots=8 app_delay=0 initial_pause=none timer_ms=500 faults=none
+[1206 ms][q3-fast] CRC self-test 123456789 = CBF43926 PASS
+[1270 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=1270 expected=1
+[1278 ms][q3-fast] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401
+[2640 ms][q3-fast] sender IP=192.168.4.2
+[2641 ms][q3-fast] FLOW event=accepted seq=1 length=1460 ack=1 Q=1 W=7 ack_bytes=20
+[2643 ms][q3-fast] FLOW event=read seq=1 length=1460 ack=1 Q=0 W=8 ack_bytes=20
+[2653 ms][q3-fast] APP delivery number=1 expected=1 length=1460 wait_ms=1383 Q=1 verify=PASS
+[2664 ms][q3-fast] FLOW event=accepted seq=2 length=1460 ack=2 Q=1 W=7 ack_bytes=20
+[2664 ms][q3-fast] APP timing wait_start_ms=1270 delivery_ms=2653 blocked_interval_ms=1383
+[2675 ms][q3-fast] FLOW event=accepted seq=3 length=1460 ack=3 Q=2 W=6 ack_bytes=20
+[2685 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=2675 expected=2
+[2695 ms][q3-fast] FLOW event=accepted seq=4 length=1460 ack=4 Q=3 W=5 ack_bytes=20
+[2697 ms][q3-fast] FLOW event=read seq=2 length=1460 ack=4 Q=2 W=6 ack_bytes=20
+[2707 ms][q3-fast] APP delivery number=2 expected=2 length=1460 wait_ms=32 Q=3 verify=PASS
+[2708 ms][q3-fast] APP timing wait_start_ms=2675 delivery_ms=2707 blocked_interval_ms=32
+[2718 ms][q3-fast] FLOW event=accepted seq=5 length=1460 ack=5 Q=3 W=5 ack_bytes=20
+[2729 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=2718 expected=3
+[2739 ms][q3-fast] FLOW event=accepted seq=6 length=1460 ack=6 Q=4 W=4 ack_bytes=20
+[2740 ms][q3-fast] FLOW event=read seq=3 length=1460 ack=6 Q=3 W=5 ack_bytes=20
+[2751 ms][q3-fast] APP delivery number=3 expected=3 length=1460 wait_ms=33 Q=4 verify=PASS
+[2761 ms][q3-fast] FLOW event=accepted seq=7 length=1460 ack=7 Q=4 W=4 ack_bytes=20
+[2761 ms][q3-fast] APP timing wait_start_ms=2718 delivery_ms=2751 blocked_interval_ms=33
+[2772 ms][q3-fast] FLOW event=accepted seq=8 length=1460 ack=8 Q=5 W=3 ack_bytes=20
+[2782 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=2772 expected=4
+[2783 ms][q3-fast] FLOW event=read seq=4 length=1460 ack=8 Q=4 W=4 ack_bytes=20
+[2794 ms][q3-fast] APP delivery number=4 expected=4 length=1460 wait_ms=22 Q=5 verify=PASS
+[2804 ms][q3-fast] FLOW event=accepted seq=9 length=1460 ack=9 Q=5 W=3 ack_bytes=20
+[2804 ms][q3-fast] APP timing wait_start_ms=2772 delivery_ms=2794 blocked_interval_ms=22
+[2815 ms][q3-fast] FLOW event=accepted seq=10 length=1460 ack=10 Q=6 W=2 ack_bytes=20
+[2825 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=2815 expected=5
+[2835 ms][q3-fast] FLOW event=accepted seq=11 length=1460 ack=11 Q=7 W=1 ack_bytes=20
+[2837 ms][q3-fast] FLOW event=accepted seq=12 length=1460 ack=12 Q=8 W=0 ack_bytes=20
+[2848 ms][q3-fast] FLOW event=read seq=5 length=1460 ack=12 Q=7 W=1 ack_bytes=20
+[2859 ms][q3-fast] APP delivery number=5 expected=5 length=1460 wait_ms=43 Q=7 verify=PASS
+Guru Meditation Error: Core  1 panic'ed (Unhandled debug exception). 
+Debug exception reason: Stack canary watchpoint triggered (application) 
+Core  1 register dump:
+PC      : 0x4037f193  PS      : 0x00060036  A0      : 0x8037dac8  A1      : 0x3fcb37a0  
+A2      : 0x3fc95270  A3      : 0xb33fffff  A4      : 0x0000cdcd  A5      : 0x00060023  
+A6      : 0x00060023  A7      : 0x0000abab  A8      : 0xb33fffff  A9      : 0xffffffff  
+A10     : 0x00000000  A11     : 0x3fc951b0  A12     : 0x7dbc0000  A13     : 0x0a3e0000  
+A14     : 0x02c95270  A15     : 0x00ffffff  SAR     : 0x0000000e  EXCCAUSE: 0x00000001  
+EXCVADDR: 0x00000000  LBEG    : 0x400556d5  LEND    : 0x400556e5  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x4037f190:0x3fcb37a0 0x4037dac5:0x3fcb37e0 0x4037c118:0x3fcb3810 0x4037c10e:0xa5a5a5a5 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 8be14a0aa66ab7ec
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42075376
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1201 ms][q3-fast] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1201 ms][q3-fast] firmware=a4-q3-v1 role=AP N=32 slots=8 app_delay=0 initial_pause=none timer_ms=500 faults=none
+[1211 ms][q3-fast] CRC self-test 123456789 = CBF43926 PASS
+[1280 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=1280 expected=1
+[1289 ms][q3-fast] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401
+[14588 ms][q3-fast] sender IP=192.168.4.2
+[14589 ms][q3-fast] FLOW event=accepted seq=1 length=1460 ack=1 Q=1 W=7 ack_bytes=20
+[14591 ms][q3-fast] FLOW event=read seq=1 length=1460 ack=1 Q=0 W=8 ack_bytes=20
+[14601 ms][q3-fast] APP delivery number=1 expected=1 length=1460 wait_ms=13321 Q=1 verify=PASS
+[14612 ms][q3-fast] FLOW event=accepted seq=2 length=1460 ack=2 Q=1 W=7 ack_bytes=20
+[14612 ms][q3-fast] APP timing wait_start_ms=1280 delivery_ms=14601 blocked_interval_ms=13321
+[14623 ms][q3-fast] FLOW event=accepted seq=3 length=1460 ack=3 Q=2 W=6 ack_bytes=20
+[14633 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=14623 expected=2
+[14644 ms][q3-fast] FLOW event=accepted seq=4 length=1460 ack=4 Q=3 W=5 ack_bytes=20
+[14645 ms][q3-fast] FLOW event=read seq=2 length=1460 ack=4 Q=2 W=6 ack_bytes=20
+[14656 ms][q3-fast] APP delivery number=2 expected=2 length=1460 wait_ms=33 Q=3 verify=PASS
+[14666 ms][q3-fast] FLOW event=accepted seq=5 length=1460 ack=5 Q=3 W=5 ack_bytes=20
+[14666 ms][q3-fast] APP timing wait_start_ms=14623 delivery_ms=14656 blocked_interval_ms=33
+[14677 ms][q3-fast] FLOW event=accepted seq=6 length=1460 ack=6 Q=4 W=4 ack_bytes=20
+[14687 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=14677 expected=3
+[14688 ms][q3-fast] FLOW event=read seq=3 length=1460 ack=6 Q=3 W=5 ack_bytes=20
+[14699 ms][q3-fast] APP delivery number=3 expected=3 length=1460 wait_ms=22 Q=4 verify=PASS
+[14709 ms][q3-fast] FLOW event=accepted seq=7 length=1460 ack=7 Q=4 W=4 ack_bytes=20
+[14720 ms][q3-fast] APP timing wait_start_ms=14677 delivery_ms=14699 blocked_interval_ms=22
+[14720 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=14720 expected=4
+[14730 ms][q3-fast] FLOW event=accepted seq=8 length=1460 ack=8 Q=5 W=3 ack_bytes=20
+[14741 ms][q3-fast] FLOW event=read seq=4 length=1460 ack=8 Q=4 W=4 ack_bytes=20
+[14742 ms][q3-fast] APP delivery number=4 expected=4 length=1460 wait_ms=22 Q=5 verify=PASS
+[14752 ms][q3-fast] FLOW event=accepted seq=9 length=1460 ack=9 Q=5 W=3 ack_bytes=20
+[14763 ms][q3-fast] APP timing wait_start_ms=14720 delivery_ms=14742 blocked_interval_ms=22
+[14773 ms][q3-fast] FLOW event=accepted seq=10 length=1460 ack=10 Q=6 W=2 ack_bytes=20
+[14773 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=14773 expected=5
+[14784 ms][q3-fast] FLOW event=accepted seq=11 length=1460 ack=11 Q=7 W=1 ack_bytes=20
+[14795 ms][q3-fast] FLOW event=read seq=5 length=1460 ack=11 Q=6 W=2 ack_bytes=20
+[14795 ms][q3-fast] APP delivery number=5 expected=5 length=1460 wait_ms=22 Q=7 verify=PASS
+[14806 ms][q3-fast] FLOW event=accepted seq=12 length=1460 ack=12 Q=7 W=1 ack_bytes=20
+[14816 ms][q3-fast] APP timing wait_start_ms=14773 delivery_ms=14795 blocked_interval_ms=22
+[14826 ms][q3-fast] FLOW event=accepted seq=13 length=1460 ack=13 Q=8 W=0 ack_bytes=20
+[14827 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=14827 expected=6
+
+
+
+
+Backtrace: 0xfffffffe:0x8037dbb8 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 8be14a0aa66ab7ec
+
+Rebooting...
+���ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037771c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1201 ms][q3-fast] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1201 ms][q3-fast] firmware=a4-q3-v1 role=AP N=32 slots=8 app_delay=0 initial_pause=none timer_ms=500 faults=none
+[1212 ms][q3-fast] CRC self-test 123456789 = CBF43926 PASS
+[1276 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=1276 expected=1
+[1285 ms][q3-fast] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401
+[66791 ms][q3-fast] sender IP=192.168.4.2
+[66792 ms][q3-fast] FLOW event=accepted seq=1 length=1460 ack=1 Q=1 W=7 ack_bytes=20
+[66793 ms][q3-fast] FLOW event=read seq=1 length=1460 ack=1 Q=0 W=8 ack_bytes=20
+[66804 ms][q3-fast] APP delivery number=1 expected=1 length=1460 wait_ms=65528 Q=1 verify=PASS
+[66815 ms][q3-fast] FLOW event=accepted seq=2 length=1460 ack=2 Q=1 W=7 ack_bytes=20
+[66816 ms][q3-fast] APP timing wait_start_ms=1276 delivery_ms=66804 blocked_interval_ms=65528
+[66826 ms][q3-fast] FLOW event=accepted seq=3 length=1460 ack=3 Q=2 W=6 ack_bytes=20
+[66836 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=66826 expected=2
+[66847 ms][q3-fast] FLOW event=accepted seq=4 length=1460 ack=4 Q=3 W=5 ack_bytes=20
+[66848 ms][q3-fast] FLOW event=accepted seq=5 length=1460 ack=5 Q=4 W=4 ack_bytes=20
+[66859 ms][q3-fast] FLOW event=read seq=2 length=1460 ack=5 Q=3 W=5 ack_bytes=20
+[66860 ms][q3-fast] APP delivery number=2 expected=2 length=1460 wait_ms=34 Q=4 verify=PASS
+[66870 ms][q3-fast] FLOW event=accepted seq=6 length=1460 ack=6 Q=4 W=4 ack_bytes=20
+[66881 ms][q3-fast] APP timing wait_start_ms=66826 delivery_ms=66860 blocked_interval_ms=34
+[66891 ms][q3-fast] FLOW event=accepted seq=7 length=1460 ack=7 Q=5 W=3 ack_bytes=20
+[66892 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=66892 expected=3
+[66902 ms][q3-fast] FLOW event=accepted seq=8 length=1460 ack=8 Q=6 W=2 ack_bytes=20
+[66913 ms][q3-fast] FLOW event=read seq=3 length=1460 ack=8 Q=5 W=3 ack_bytes=20
+[66914 ms][q3-fast] APP delivery number=3 expected=3 length=1460 wait_ms=21 Q=6 verify=PASS
+[66924 ms][q3-fast] FLOW event=accepted seq=9 length=1460 ack=9 Q=6 W=2 ack_bytes=20
+[66934 ms][q3-fast] APP timing wait_start_ms=66892 delivery_ms=66913 blocked_interval_ms=21
+[66945 ms][q3-fast] FLOW event=accepted seq=10 length=1460 ack=10 Q=7 W=1 ack_bytes=20
+[66945 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=66945 expected=4
+[66956 ms][q3-fast] FLOW event=read seq=4 length=1460 ack=10 Q=6 W=2 ack_bytes=20
+[66967 ms][q3-fast] APP delivery number=4 expected=4 length=1460 wait_ms=22 Q=7 verify=PASS
+[66967 ms][q3-fast] APP timing wait_start_ms=66945 delivery_ms=66967 blocked_interval_ms=22
+[66978 ms][q3-fast] FLOW event=accepted seq=11 length=1460 ack=11 Q=7 W=1 ack_bytes=20
+[66988 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=66978 expected=5
+[66999 ms][q3-fast] FLOW event=read seq=5 length=1460 ack=11 Q=6 W=2 ack_bytes=20
+[67000 ms][q3-fast] APP delivery number=5 expected=5 length=1460 wait_ms=22 Q=6 verify=PASS
+[67010 ms][q3-fast] FLOW event=accepted seq=12 length=1460 ack=12 Q=7 W=1 ack_bytes=20
+[67020 ms][q3-fast] APP timing wait_start_ms=66978 delivery_ms=67000 blocked_interval_ms=22
+[67021 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=67021 expected=6
+[67031 ms][q3-fast] FLOW event=accepted seq=13 length=1460 ack=13 Q=8 W=0 ack_bytes=20
+[67042 ms][q3-fast] FLOW event=read seq=6 length=1460 ack=13 Q=7 W=1 ack_bytes=20
+[67043 ms][q3-fast] APP delivery number=6 expected=6 length=1460 wait_ms=21 Q=7 verify=PASS
+[67053 ms][q3-fast] APP timing wait_start_ms=67021 delivery_ms=67042 blocked_interval_ms=21
+[67063 ms][q3-fast] FLOW event=accepted seq=14 length=1460 ack=14 Q=8 W=0 ack_bytes=20
+[67074 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=67063 expected=7
+[67074 ms][q3-fast] FLOW event=read seq=7 length=1460 ack=14 Q=7 W=1 ack_bytes=20
+[67085 ms][q3-fast] APP delivery number=7 expected=7 length=1460 wait_ms=22 Q=8 verify=PASS
+[67096 ms][q3-fast] FLOW event=accepted seq=15 length=1460 ack=15 Q=8 W=0 ack_bytes=20
+[67106 ms][q3-fast] APP timing wait_start_ms=67063 delivery_ms=67085 blocked_interval_ms=22
+[67106 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=67106 expected=8
+[67117 ms][q3-fast] FLOW event=read seq=8 length=1460 ack=15 Q=7 W=1 ack_bytes=20
+[67128 ms][q3-fast] APP delivery number=8 expected=8 length=1460 wait_ms=22 Q=8 verify=PASS
+[67128 ms][q3-fast] APP timing wait_start_ms=67106 delivery_ms=67128 blocked_interval_ms=22
+[67138 ms][q3-fast] FLOW event=accepted seq=16 length=1460 ack=16 Q=8 W=0 ack_bytes=20
+[67149 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=67139 expected=9
+[67160 ms][q3-fast] FLOW event=read seq=9 length=1460 ack=16 Q=7 W=1 ack_bytes=20
+[67160 ms][q3-fast] APP delivery number=9 expected=9 length=1460 wait_ms=21 Q=7 verify=PASS
+[67170 ms][q3-fast] FLOW event=accepted seq=17 length=1460 ack=17 Q=8 W=0 ack_bytes=20
+[67181 ms][q3-fast] APP timing wait_start_ms=67139 delivery_ms=67160 blocked_interval_ms=21
+[67181 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=67181 expected=10
+Guru Meditation Error: Core  1 panic'ed (Unhandled debug exception). 
+Debug exception reason: Stack canary watchpoint triggered (application) 
+Core  1 register dump:
+PC      : 0x4037f193  PS      : 0x00060036  A0      : 0x8037dac8  A1      : 0x3fcb37c0  
+A2      : 0x3fc95270  A3      : 0xb33fffff  A4      : 0x0000cdcd  A5      : 0x00060023  
+A6      : 0x00060023  A7      : 0x0000abab  A8      : 0xb33fffff  A9      : 0xffffffff  
+A10     : 0x00000000  A11     : 0x3fc951b0  A12     : 0x7db40000  A13     : 0x05a20000  
+A14     : 0x02c95270  A15     : 0x00ffffff  SAR     : 0x0000000e  EXCCAUSE: 0x00000001  
+EXCVADDR: 0x00000000  LBEG    : 0x400556d5  LEND    : 0x400556e5  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x4037f190:0x3fcb37c0 0x4037dac5:0x3fcb3800 0x4037c118:0x3fcb3830 0x4037c10e:0xa5a5a5a5 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 8be14a0aa66ab7ec
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42061fa1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1201 ms][q3-fast] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1201 ms][q3-fast] firmware=a4-q3-v1 role=AP N=32 slots=8 app_delay=0 initial_pause=none timer_ms=500 faults=none
+[1212 ms][q3-fast] CRC self-test 123456789 = CBF43926 PASS
+[1277 ms][q3-fast] APP WAIT: blocking on port 6401 queue wait_start_ms=1277 expected=1
+[1286 ms][q3-fast] AP READY SSID=CS640-A4-10 IP=192.168.4.1 /24 DHCP enabled protocol=253 port=6401

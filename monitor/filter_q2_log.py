@@ -15,6 +15,8 @@ class Q2Log(DeviceMonitorFilterBase):
         mode = role.partition("_")[2] or "normal"
         question = "q3" if mode.startswith("q3_") else "q2"
         directory = Path(self.project_dir or Path.cwd()) / "logs" / question / mode.split("_")[-1]
+        if mode == "q4":
+            directory = Path(self.project_dir or Path.cwd()) / "logs" / "q4" / "loss"
         directory.mkdir(parents=True, exist_ok=True)
         path = directory / f"{role}-{stamp}.log"
         previous = getattr(self, "_log", None)
