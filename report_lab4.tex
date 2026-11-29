@@ -35,17 +35,9 @@
 
 \section*{Setup Photo}
 
-% Put a photo of both boards in the same folder and name it boards.jpg.
-% It will replace the placeholder below automatically.
-% Change the filename or image dimensions here if needed.
 \begin{figure}[H]
     \centering
-    \IfFileExists{boards.jpg}{%
-        \includegraphics[width=0.9\linewidth,height=5cm,keepaspectratio]{boards.jpg}%
-    }{%
-        \fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering
-            Insert a photo showing both boards.}}%
-    }
+    \includegraphics[width=0.9\linewidth,height=0.42\textheight,keepaspectratio]{IMG_2753.jpg}
     \caption{Our two-board experimental setup.}
 \end{figure}
 
@@ -87,11 +79,28 @@
 \vspace{2cm}
 
 \subsection*{Q4}
-% Write your answer here.
-% Show ACK (8,0), one application read, the dropped ACK (8,1), the periodic
-% replacement, and acceptance of DATA 9. Explain why sending resumes even
-% though the ACK number stays at 8.
-% Show transfer completion and that no second application read broke the stall.
+These logs show the recovery sequence. In the AP log
+(\texttt{ap\_q4-20261129T170222.052006Z.log}, line 82), we can see the queue
+fill up to $Q=8$, advertising $W=0$. The transmitter received ACK $(8,0)$
+with no outstanding DATA (\texttt{transmitter\_q4-20261129T170245.002715Z.log},
+lines 160--161).
+
+Then at AP 15544, we can see a slot open up after an application read. The
+message was read, reporting $Q=7$ and $W=1$ (AP log, lines 83--84). The
+transmitter then deliberately drops the first ACK $(8,1)$ (transmitter log,
+line 162).
+
+At 16044~ms, exactly 500~ms after the read, the AP sent its periodic ACK
+$(8,1)$ (AP log, lines 84--88). The ACK number stayed at 8 because DATA 8
+was still the last packet accepted. The advertised window of one slot raised
+the sender's limit to $R=8+1=9$, so the transmitter sent DATA 9
+(transmitter log, lines 163--164).
+
+The AP accepted DATA 9 at 16133~ms, ending the repeats for $Z=8$. The next
+application read occurred at 16145~ms, after the periodic update had already
+broken the stall (AP log, lines 88--92). The transfer completed with valid ACK 32 (transmitter log,
+line 259), and the AP verified all 32 messages, with all bytes in order
+(AP log, line 260).
 \vspace{2cm}
 
 \subsection*{Q5}
