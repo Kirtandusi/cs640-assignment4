@@ -38,3 +38,6 @@
 - 2026-11-29T16:59Z [CODE] Q4 ap_q4 and transmitter_q4 implement monitoring under logs/q4/loss, paused reads, AP command 1 after sender ACK (8,0), one dropped (8,1), periodic 500 ms repeats and automatic resume on accepted DATA 9.
 - 2026-11-29T16:59Z [TOOL] Six Q2/Q3/Q4 builds, Q4 cppcheck roles, 32-message codec and repeat timer tests, monitor path/flush checks passed. Hardware Q4 run pending.
 - 2026-11-29T17:01Z [TOOL] Integrated Q3 transmitter logs from a9970e7 with Q4 code at 79c6b4d. Sole conflict was generated monitor bytecode, rebuilt from Q4 source.
+- 2026-11-29T17:03Z [TOOL] Second Q4 AP reset cycle shows one read at 15544 ms, replacement ACK (8,1) at 16044 ms, DATA 9 accepted at 16133 ms and 32-message/45277-byte PASS. Matching transmitter evidence remains on the other machine, unverified here.
+- 2026-11-29T17:09Z [CODE] Q5 ap_q5/transmitter_q5 support selecting F1–L3 after each reset, streamed 512-message trials, independent seeded loss on valid L arrivals, summary counters, and CSV/table processing. No boards flashed or measurements recorded.
+- 2026-11-29T17:09Z [TOOL] Both Q5 builds and Q2/Q4 role regressions passed, plus Q5 cppcheck, packet/window tests, monitor paths and a synthetic nine-trial CSV/table check including failure.

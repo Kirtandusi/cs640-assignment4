@@ -4,7 +4,7 @@
 #include <errno.h>
 #include <stdarg.h>
 #include "transport.h"
-#ifdef A4_Q4
+#if defined(A4_Q4) || defined(A4_Q5)
 #include "window_repeat.h"
 #endif
 
@@ -17,7 +17,26 @@ constexpr char kPassword[] = "cs640wifi";
 #ifndef Q2_FAULT
 #define Q2_FAULT 0
 #endif
-#ifdef A4_Q4
+#ifdef A4_Q5
+char kRun[] = "q5-?-00";
+char condition;
+uint32_t lossState;
+
+void selectTrial() {
+  Serial.println("Q5: enter condition and trial (F1-F3, S1-S3, L1-L3)");
+  for (;;) {
+    if (!Serial.available()) { delay(10); continue; }
+    const int key = toupper(Serial.read());
+    if (key == 'F' || key == 'S' || key == 'L') condition = key;
+    else if (condition && key >= '1' && key <= '3') {
+      kRun[3] = tolower(condition);
+      kRun[6] = key;
+      lossState = 0x9e3779b9U * (key - '0');
+      return;
+    }
+  }
+}
+#elif defined(A4_Q4)
 constexpr char kRun[] = "q4-loss";
 #elif defined(Q3_DELAY_MS)
 constexpr const char *kRun = Q3_DELAY_MS ? "q3-slow" : "q3-fast";
@@ -57,6 +76,11 @@ void logMessage(const char *format, ...) {
   xSemaphoreGive(logMutex);
 }
 #define LOG(...) logMessage(__VA_ARGS__)
+#ifdef A4_Q5
+#define TRACE(...) do { if (false) LOG(__VA_ARGS__); } while (0)
+#else
+#define TRACE(...) LOG(__VA_ARGS__)
+#endif
 
 void replayLog() {
   xSemaphoreTake(logMutex, portMAX_DELAY);
@@ -78,8 +102,35 @@ void fatal(const char *reason) {
 SemaphoreHandle_t receiverMutex, readable;
 uint32_t accepted = 0;
 sockaddr_in peer{};
-#ifdef A4_Q4
+#if defined(A4_Q4) || defined(A4_Q5)
 WindowRepeat repeat;
+#endif
+#ifdef A4_Q5
+struct TrialMetrics {
+  uint32_t firstMs = 0, elapsedMs = 0, deliveries = 0, bytes = 0, verified = 0;
+  uint32_t drops = 0, peak = 0, full = 0;
+  uint8_t seen[a4::kMessages / 8]{};
+  bool order = true, integrity = true, unique = true;
+} metrics;
+
+// Call with receiverMutex held for a consistent summary, including partial runs.
+void receiverSummary() {
+  const uint32_t elapsed = metrics.deliveries >= a4::kMessages ? metrics.elapsedMs :
+      (accepted ? millis() - metrics.firstMs : 0);
+  LOG("Q5 AP elapsed_ms=%lu deliveries=%lu verified=%lu bytes=%lu order=%u integrity=%u unique=%u drops=%lu peak=%lu full=%lu\n",
+      elapsed, metrics.deliveries, metrics.verified, metrics.bytes, metrics.order,
+      metrics.integrity, metrics.unique, metrics.drops, metrics.peak, metrics.full);
+}
+
+bool dropArrival() {
+  if (condition != 'L') return false;
+  lossState ^= lossState << 13;
+  lossState ^= lossState >> 17;
+  lossState ^= lossState << 5;
+  return lossState <= UINT32_MAX / 20;
+}
+#endif
+#ifdef A4_Q4
 SemaphoreHandle_t readPermit;
 bool firstReadReleased = false;
 #endif
@@ -87,7 +138,10 @@ bool firstReadReleased = false;
 // Caller holds receiverMutex across the queue change, ACK and trace.
 void advertise(const char *event, uint32_t seq, uint16_t length) {
   const unsigned q = uxQueueMessagesWaiting(messages);
-#ifdef A4_Q4
+#ifdef A4_Q5
+  if (q > metrics.peak) metrics.peak = q;
+#endif
+#if defined(A4_Q4) || defined(A4_Q5)
   repeat.advertised(accepted, 8 - q, millis());
 #endif
   uint8_t ack[a4::kHeader]{};
@@ -98,7 +152,7 @@ void advertise(const char *event, uint32_t seq, uint16_t length) {
   a4::write32(ack + 16, a4::crc32(ack, sizeof(ack)));
   const int sent = sendto(rawSocket, ack, sizeof(ack), 0,
       reinterpret_cast<sockaddr *>(&peer), sizeof(peer));
-  LOG("FLOW event=%s seq=%lu length=%u ack=%lu Q=%u W=%u ack_bytes=%d\n",
+  TRACE("FLOW event=%s seq=%lu length=%u ack=%lu Q=%u W=%u ack_bytes=%d\n",
       event, seq, length, accepted, q, 8 - q, sent);
 }
 #endif
@@ -109,13 +163,16 @@ void applicationTask(void *) {
   bool allValid = true;
   for (;;) {
     const uint32_t started = millis();
-    LOG("APP WAIT: blocking on port 6401 queue wait_start_ms=%lu expected=%lu\n",
+    TRACE("APP WAIT: blocking on port 6401 queue wait_start_ms=%lu expected=%lu\n",
         static_cast<unsigned long>(started), static_cast<unsigned long>(expected));
     // Blocks without polling when the eight-slot application queue is empty.
 #ifdef Q3_DELAY_MS
 #ifdef A4_Q4
     // One permit for the controlled read, another after DATA 9 arrives.
     if (expected <= 2) xSemaphoreTake(readPermit, portMAX_DELAY);
+#endif
+#ifdef A4_Q5
+    if (condition == 'S') vTaskDelay(pdMS_TO_TICKS(100));
 #endif
     if (Q3_DELAY_MS) vTaskDelay(pdMS_TO_TICKS(Q3_DELAY_MS));
     xSemaphoreTake(readable, portMAX_DELAY);
@@ -127,10 +184,34 @@ void applicationTask(void *) {
     if (xQueueReceive(messages, &message, portMAX_DELAY) != pdTRUE) continue;
 #endif
     const uint32_t delivered = millis();
+#ifdef A4_Q5
+    const uint32_t number = a4::read32(message.payload);
+    const bool intact = number >= 1 && a4::verify(message, number);
+    const bool valid = number == expected && intact;
+    const uint32_t verifiedAt = millis();
+    xSemaphoreTake(receiverMutex, portMAX_DELAY);
+    ++metrics.deliveries;
+    metrics.bytes += message.length;
+    metrics.verified += valid;
+    metrics.order &= number == expected;
+    metrics.integrity &= intact;
+    if (number >= 1 && number <= a4::kMessages) {
+      uint8_t &seen = metrics.seen[(number - 1) / 8];
+      const unsigned mask = 1U << ((number - 1) % 8);
+      if (seen & mask) metrics.unique = false;
+      seen |= mask;
+    } else {
+      metrics.unique = false;
+    }
+    if (expected == a4::kMessages) metrics.elapsedMs = verifiedAt - metrics.firstMs;
+    if (expected >= a4::kMessages) receiverSummary();
+    xSemaphoreGive(receiverMutex);
+#else
     const bool valid = a4::verify(message, expected);
+#endif
     allValid = allValid && valid;
     totalBytes += message.length;
-    LOG("APP delivery number=%lu expected=%lu length=%u wait_ms=%lu Q=%u verify=%s\n",
+    TRACE("APP delivery number=%lu expected=%lu length=%u wait_ms=%lu Q=%u verify=%s\n",
         static_cast<unsigned long>(a4::read32(message.payload)),
         static_cast<unsigned long>(expected), message.length,
         static_cast<unsigned long>(delivered - started),
@@ -139,7 +220,7 @@ void applicationTask(void *) {
       LOG("APP SUMMARY messages=%lu bytes=%lu order/length/every-byte=%s\n",
           a4::kMessages, static_cast<unsigned long>(totalBytes), allValid ? "PASS" : "FAIL");
     }
-    LOG("APP timing wait_start_ms=%lu delivery_ms=%lu blocked_interval_ms=%lu\n",
+    TRACE("APP timing wait_start_ms=%lu delivery_ms=%lu blocked_interval_ms=%lu\n",
         static_cast<unsigned long>(started), static_cast<unsigned long>(delivered),
         static_cast<unsigned long>(delivered - started));
     if (expected > a4::kMessages) {
@@ -174,7 +255,7 @@ void transportTask(void *) {
   bool injected = false;
   for (;;) {
     size_t size;
-#ifdef A4_Q4
+#if defined(A4_Q4) || defined(A4_Q5)
     xSemaphoreTake(receiverMutex, portMAX_DELAY);
     if (repeat.due(millis())) advertise("periodic", repeat.zeroAck, 0);
     xSemaphoreGive(receiverMutex);
@@ -191,23 +272,41 @@ void transportTask(void *) {
     }
     uint32_t received = 0, computed = 0;
     if (!a4::decode(header, size, message, received, computed)) {
-      LOG("discard DATA seq=%lu received_crc=%08lx computed_crc=%08lx\n", seq, received, computed);
+      TRACE("discard DATA seq=%lu received_crc=%08lx computed_crc=%08lx\n", seq, received, computed);
       continue;
     }
 #ifdef Q3_DELAY_MS
     xSemaphoreTake(receiverMutex, portMAX_DELAY);
 #endif
+#ifdef A4_Q5
+    if (dropArrival()) {
+      ++metrics.drops;
+      xSemaphoreGive(receiverMutex);
+      continue;
+    }
+#endif
     const char *result;
     if (seq <= accepted) result = "duplicate";
     else if (seq != accepted + 1) result = "out-of-order";
-    else if (xQueueSend(messages, &message, 0) != pdTRUE) result = "queue-full";
+    else if (xQueueSend(messages, &message, 0) != pdTRUE) {
+      result = "queue-full";
+#ifdef A4_Q5
+      ++metrics.full;
+#endif
+    }
     else {
       result = "accepted";
       if (!accepted) {
+#ifdef A4_Q5
+        metrics.firstMs = millis();
+#endif
         memcpy(&peer.sin_addr, packet + 12, 4);
         LOG("sender IP=%s\n", inet_ntoa(peer.sin_addr));
       }
       ++accepted;
+#ifdef A4_Q5
+      repeat.accept(seq);
+#endif
 #ifdef A4_Q4
       if (repeat.accept(seq)) LOG("accepted DATA %lu ends repeats for Z=%lu\n", seq, repeat.zeroAck);
       if (seq == 9) {
@@ -257,10 +356,17 @@ void transportTask(void *) {
   uint32_t acked = 0, highest = 0, ready = 0, timer = 0, first = 0;
   uint32_t limit = 1;
   bool injected = false, started = false;
+#ifdef A4_Q5
+  uint32_t attemptsThrough = 0, retransmissions = 0;
+#endif
   auto transmit = [&](uint32_t seq, bool retry) {
+#ifdef A4_Q5
+    if (seq <= attemptsThrough) ++retransmissions;
+    else attemptsThrough = seq;
+#endif
     size_t size = a4::encode(packet, slot(seq));
     int sent = sendto(rawSocket, packet, size, 0, reinterpret_cast<sockaddr *>(&peer), sizeof(peer));
-    LOG("TX %s seq=%lu length=%u result=%d As=%lu\n",
+    TRACE("TX %s seq=%lu length=%u result=%d As=%lu\n",
         retry ? "retry" : "first", seq, slot(seq).length, sent, acked);
     return sent == static_cast<int>(size);
   };
@@ -276,7 +382,7 @@ void transportTask(void *) {
       if (!transmit(highest + 1, false)) break;
       if (highest == acked) timer = now;
       ++highest;
-      LOG("outstanding=%lu..%lu timer_start_ms=%lu\n", acked + 1, highest, timer);
+      TRACE("outstanding=%lu..%lu timer_start_ms=%lu\n", acked + 1, highest, timer);
     }
     size_t size;
     auto *h = receiveHeader(packet, size, false);
@@ -306,12 +412,12 @@ void transportTask(void *) {
 #endif
       if (received != computed || a4::read16(h) != 6401 || a4::read16(h + 2) != 6400 ||
           a4::read32(h + 4) || a4::read16(h + 12) || !validWindow || ack > highest) {
-        LOG("reject ACK=%lu Window=%u received_crc=%08lx computed_crc=%08lx As=%lu highest=%lu\n",
+        TRACE("reject ACK=%lu Window=%u received_crc=%08lx computed_crc=%08lx As=%lu highest=%lu\n",
             ack, a4::read16(h + 14), received, computed, acked, highest);
       } else {
         const uint32_t previous = limit;
         if ((ack || acked) && ack + window > limit) limit = ack + window;
-        LOG("RX valid ACK=%lu Window=%u previous_As=%lu R_before=%lu R=%lu highest=%lu\n",
+        TRACE("RX valid ACK=%lu Window=%u previous_As=%lu R_before=%lu R=%lu highest=%lu\n",
             ack, window, acked, previous, limit, highest);
         if (ack > acked) {
           timer = millis();
@@ -324,13 +430,16 @@ void transportTask(void *) {
       }
     }
     if (highest > acked && millis() - timer >= 500) {
-      LOG("TIMEOUT timer_start_ms=%lu elapsed_ms=%lu retransmit=%lu..%lu\n",
+      TRACE("TIMEOUT timer_start_ms=%lu elapsed_ms=%lu retransmit=%lu..%lu\n",
           timer, millis() - timer, acked + 1, highest);
       for (uint32_t seq = acked + 1; seq <= highest; ++seq) transmit(seq, true);
       timer = millis();
     }
     vTaskDelay(1);
   }
+#ifdef A4_Q5
+  LOG("Q5 TX ack=%lu retransmissions=%lu elapsed_ms=%lu\n", acked, retransmissions, millis() - first);
+#endif
   if (acked == a4::kMessages) LOG("TX complete valid ACK %lu\n", acked);
   vTaskDelete(nullptr);
 }
@@ -344,8 +453,15 @@ void setup() {
     Serial.println("FATAL: log mutex allocation");
     for (;;) delay(1000);
   }
+#ifdef A4_Q5
+  selectTrial();
+#endif
   LOG("RUN BEGIN; serial commands: l=replay saved transcript, r=restart board\n");
-#ifdef A4_Q4
+#ifdef A4_Q5
+  LOG("firmware=a4-q5-v1 role=%s condition=%c N=512 slots=8 app_delay=%u data_timer_ms=500 update_timer_ms=500 loss_pct=%u prng=xorshift32 seed=%lu\n",
+      A4_AP ? "AP" : "transmitter", condition, condition == 'S' ? 100 : 0,
+      condition == 'L' ? 5 : 0, lossState);
+#elif defined(A4_Q4)
   LOG("firmware=a4-q4-v1 role=%s N=32 slots=8 app_delay=0 initial_reads=paused data_timer_ms=500 update_timer_ms=500 fault=drop-first-ACK(8,1)\n",
       A4_AP ? "AP" : "transmitter");
 #elif defined(Q3_DELAY_MS)
@@ -380,7 +496,7 @@ void setup() {
   rawSocket = socket(AF_INET, SOCK_RAW, 253);
   if (rawSocket < 0) fatal("raw protocol-253 socket");
 #if A4_AP
-#ifdef A4_Q4
+#if defined(A4_Q4) || defined(A4_Q5)
   // Wake even without inbound DATA so a lost update cannot stall the link.
   timeval pollInterval{0, 10000};
   if (setsockopt(rawSocket, SOL_SOCKET, SO_RCVTIMEO, &pollInterval, sizeof(pollInterval)) < 0)
@@ -424,6 +540,13 @@ void loop() {
       } else {
         LOG("read command ignored accepted=%lu released=%u\n", accepted, firstReadReleased);
       }
+      xSemaphoreGive(receiverMutex);
+    }
+#endif
+#if A4_AP && defined(A4_Q5)
+    if (command == 's' || command == 'S') {
+      xSemaphoreTake(receiverMutex, portMAX_DELAY);
+      receiverSummary();
       xSemaphoreGive(receiverMutex);
     }
 #endif

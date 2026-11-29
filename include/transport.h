@@ -5,7 +5,9 @@
 namespace a4 {
 constexpr size_t kHeader = 20;
 constexpr size_t kMaxPayload = 1460;
-#ifdef Q3_DELAY_MS
+#ifdef A4_Q5
+constexpr uint32_t kMessages = 512;
+#elif defined(Q3_DELAY_MS)
 constexpr uint32_t kMessages = 32;
 #else
 constexpr uint32_t kMessages = 20;

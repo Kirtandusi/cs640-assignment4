@@ -1,4 +1,8 @@
-# Assignment 4 — Question 4 (group 10)
+# Assignment 4 — Question 5 (group 10)
+
+Use the [Q5 run and analysis instructions](logs/q5/README.md) for the nine performance trials.
+
+## Question 4
 
 Use the [Q4 run instructions](logs/q4/README.md) for the lost-window-update experiment.
 
