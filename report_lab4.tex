@@ -44,11 +44,131 @@
 \newpage
 
 \subsection*{Q1}
-% Write your answer here.
-% Decode one actual 20-byte DATA header and show successful CRC verification.
-% Show application delivery and verification of the final 17-byte message.
-% With a two-second initial send delay, show the application waiting and waking.
-% Cite the blocking queue-receive call in your code.
+
+\textbf{Evidence:} run ID \texttt{q1-001}, firmware \texttt{a4-q1-v2}. Annotated
+logs are in \texttt{logs/q1/q1.log}; unedited serial logs are
+\texttt{ap-20261124T164219.120521Z.log} (AP) and
+\texttt{transmitter-20261124T164328.709224Z.log} (transmitter). The two boards
+use unsynchronized clocks, so we never subtract timestamps across boards.
+
+\paragraph{(a) Decoding one DATA header and verifying its CRC.}
+The first DATA packet (sequence 1) was received by the AP with these 20 header
+bytes (\texttt{q1.log}, lines 93--94):
+\begin{center}
+\texttt{19 00 19 01 00 00 00 01 00 00 00 00 05 b4 00 00 a9 76 95 ad}
+\end{center}
+
+\begin{center}
+\begin{tabular}{|c|l|l|r|}
+\hline
+\textbf{Bytes} & \textbf{Field} & \textbf{Hex} & \textbf{Value} \\ \hline
+0--1   & Source port         & \texttt{19 00}      & 6400 \\
+2--3   & Destination port    & \texttt{19 01}      & 6401 \\
+4--7   & Sequence number     & \texttt{00 00 00 01} & 1 \\
+8--11  & Acknowledgment number & \texttt{00 00 00 00} & 0 \\
+12--13 & Payload length      & \texttt{05 b4}      & 1460 \\
+14--15 & Window              & \texttt{00 00}      & 0 \\
+16--19 & CRC-32              & \texttt{a9 76 95 ad} & \texttt{0xA97695AD} \\ \hline
+\end{tabular}
+\end{center}
+
+To verify the CRC we zero the CRC field and run CRC-32/IEEE (reflected
+polynomial \texttt{0xEDB88320}, initial register \texttt{0xFFFFFFFF}, final XOR
+\texttt{0xFFFFFFFF}) over the 20-byte header followed by the 1460 payload bytes
+(1480 bytes in total). Selected register values from our trace:
+
+\begin{center}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Step} & \textbf{Byte} & \textbf{CRC register} \\ \hline
+Initial state & --- & \texttt{0xFFFFFFFF} \\
+Byte 0    & \texttt{0x19} & \texttt{0x4996B8B2} \\
+Byte 1    & \texttt{0x00} & \texttt{0x25264418} \\
+Byte 2    & \texttt{0x19} & \texttt{0x772216D2} \\
+Byte 3    & \texttt{0x01} & \texttt{0x1FADA178} \\
+Byte 4    & \texttt{0x00} & \texttt{0x5EC154AF} \\
+\multicolumn{3}{|c|}{\ldots\ (bytes 5--1474 omitted)} \\
+Byte 1475 & \texttt{0xB0} & \texttt{0x5E5D5285} \\
+Byte 1476 & \texttt{0xB1} & \texttt{0x21EAA9E7} \\
+Byte 1477 & \texttt{0xB2} & \texttt{0x1B204FD2} \\
+Byte 1478 & \texttt{0xB3} & \texttt{0x3AAE7181} \\
+Byte 1479 & \texttt{0xB4} & \texttt{0x56896A52} \\
+Final XOR & --- & \texttt{0xA97695AD} \\ \hline
+\end{tabular}
+\end{center}
+
+The recomputed value equals the received CRC field, so verification passes. The
+AP log confirms this (\texttt{q1.log}, line 94):
+\begin{small}
+\begin{verbatim}
+[76509 ms][q1-001] DECODE src=6400 dst=6401 seq=1 ack=0 length=1460
+    window=0 CRC=a97695ad recomputed=a97695ad PASS IHL=20
+\end{verbatim}
+\end{small}
+
+\paragraph{(b) Final 17-byte message.}
+The AP decoded, accepted, and verified message 20 (\texttt{q1.log}, lines
+246--251):
+\begin{small}
+\begin{verbatim}
+[78423 ms][q1-001] DECODE src=6400 dst=6401 seq=20 ack=0 length=17
+    window=0 CRC=908243ee recomputed=908243ee PASS IHL=20
+[78443 ms][q1-001] RX seq=20 length=17 CRC=PASS
+[78454 ms][q1-001] APP delivery number=20 expected=20 length=17
+    wait_ms=79 Q=0 verify=PASS
+[78454 ms][q1-001] APP SUMMARY messages=20 bytes=27757
+    order/length/every-byte=PASS
+\end{verbatim}
+\end{small}
+The 17-byte payload was delivered as message 20, in order, with matching
+content (\texttt{verify=PASS}), and all 20 messages totalled 27,757 bytes
+($19\times1460+17$).
+
+\paragraph{(c) Two-second initial send delay.}
+Transmitter log (\texttt{transmitter-20261124T164328\ldots log}, lines 1--5):
+\begin{small}
+\begin{verbatim}
+[5549 ms][q1-001] Client IP=192.168.4.2 AP IP=192.168.4.1
+[5549 ms][q1-001] IP acquired; AP receiver ready before association.
+    First send delayed 2000 ms
+[7559 ms][q1-001] INITIAL DELAY elapsed_ms=1999 target_ms=2000
+[7561 ms][q1-001] TX first seq=1 payload=1460 transport_bytes=1480
+    result=1480 errno=0
+[7663 ms][q1-001] TX first seq=2 payload=1460 transport_bytes=1480
+    result=1480 errno=0
+\end{verbatim}
+\end{small}
+The delay shows as 5549~ms $\to$ 7559~ms (1999~ms), and DATA 1 is sent at
+7561~ms. Later sends follow about every 100~ms (7663, 7764, \ldots).
+
+On the AP, the application was already blocked and woke only when data arrived
+(\texttt{q1.log}, lines 259 and 266--267):
+\begin{small}
+\begin{verbatim}
+[1246 ms][q1-001] APP WAIT: blocking on port 6401 queue
+    wait_start_ms=1246 expected=1
+[76540 ms][q1-001] APP delivery number=1 expected=1 length=1460
+    wait_ms=75283 Q=0 verify=PASS
+\end{verbatim}
+\end{small}
+The application slept in the queue receive from 1246~ms until delivery at
+76529~ms ($\text{wait\_ms}=75283$). This interval includes time before the
+sender started, so it does not measure the 2-second delay itself; the delay is
+measured on the transmitter's own clock above.
+
+\textbf{Blocking queue receive} (Q1 firmware, commit \texttt{2243a0c},
+\texttt{src/main.cpp:74}):
+\begin{small}
+\begin{verbatim}
+if (xQueueReceive(messages, &message, portMAX_DELAY) != pdTRUE) continue;
+\end{verbatim}
+\end{small}
+With \texttt{portMAX\_DELAY} the application task sleeps, without polling,
+until the transport task enqueues a message.
+
+\textit{Note:} both logs use run ID \texttt{q1-001} but were captured as
+separate serial files; same-transfer pairing is not confirmed, so we compare
+events within each board only.
 \vspace{2cm}
 
 \subsection*{Q2}
