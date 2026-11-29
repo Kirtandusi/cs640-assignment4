@@ -5,7 +5,11 @@
 namespace a4 {
 constexpr size_t kHeader = 20;
 constexpr size_t kMaxPayload = 1460;
+#ifdef Q3_DELAY_MS
+constexpr uint32_t kMessages = 32;
+#else
 constexpr uint32_t kMessages = 20;
+#endif
 struct Message {
   uint16_t length;
   uint8_t payload[kMaxPayload];

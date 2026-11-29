@@ -1,4 +1,8 @@
-# Assignment 4 — Question 2 (group 10)
+# Assignment 4 — Question 3 (group 10)
+
+Use the [Q3 firmware environments and capture instructions](logs/q3/README.md) for the 32-message flow-control experiments. The default `ap` environment still selects Q2.
+
+## Question 2
 
 The current firmware implements Step 2. See [Q2 setup and capture](logs/q2/README.md) for the three environment pairs and log locations. Q1 firmware, configuration, and instructions are preserved at commit `2243a0c`.
 

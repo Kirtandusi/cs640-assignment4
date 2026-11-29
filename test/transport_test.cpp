@@ -8,10 +8,10 @@ int main() {
   uint8_t packet[1481]{};
   a4::Message original{}, decoded{};
   uint32_t received = 0, computed = 0;
-  for (uint32_t sequence = 1; sequence <= 20; ++sequence) {
+  for (uint32_t sequence = 1; sequence <= a4::kMessages; ++sequence) {
     a4::generate(original, sequence);
     const size_t size = a4::encode(packet, original);
-    assert(size == (sequence == 20 ? 37 : 1480));
+    assert(size == (sequence == a4::kMessages ? 37 : 1480));
     assert(packet[0] == 0x19 && packet[1] == 0 && packet[2] == 0x19 && packet[3] == 1);
     assert(a4::read32(packet + 4) == sequence);
     assert(a4::decode(packet, size, decoded, received, computed));
@@ -32,5 +32,5 @@ int main() {
   a4::write32(packet + 16, a4::crc32(packet, size));
   assert(!a4::decode(packet, size, decoded, received, computed));
   assert(!a4::decode(packet, 19, decoded, received, computed));
-  puts("PASS: CRC vector, 20 payloads, lengths, order, corruption, wrong port, truncated header");
+  puts("PASS: CRC vector, all payloads, lengths, order, corruption, wrong port, truncated header");
 }

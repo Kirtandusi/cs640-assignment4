@@ -14,8 +14,12 @@ constexpr char kPassword[] = "cs640wifi";
 #ifndef Q2_FAULT
 #define Q2_FAULT 0
 #endif
+#ifdef Q3_DELAY_MS
+constexpr const char *kRun = Q3_DELAY_MS ? "q3-slow" : "q3-fast";
+#else
 constexpr const char *kRun = Q2_FAULT == 1 ? "q2-loss" :
                              Q2_FAULT == 2 ? "q2-corrupt" : "q2-normal";
+#endif
 QueueHandle_t messages;
 int rawSocket = -1;
 
@@ -65,6 +69,26 @@ void fatal(const char *reason) {
 }
 
 #if A4_AP
+#ifdef Q3_DELAY_MS
+SemaphoreHandle_t receiverMutex, readable;
+uint32_t accepted = 0;
+sockaddr_in peer{};
+
+// Caller holds receiverMutex across the queue change, ACK and trace.
+void advertise(const char *event, uint32_t seq, uint16_t length) {
+  const unsigned q = uxQueueMessagesWaiting(messages);
+  uint8_t ack[a4::kHeader]{};
+  a4::write16(ack, 6401);
+  a4::write16(ack + 2, 6400);
+  a4::write32(ack + 8, accepted);
+  a4::write16(ack + 14, 8 - q);
+  a4::write32(ack + 16, a4::crc32(ack, sizeof(ack)));
+  const int sent = sendto(rawSocket, ack, sizeof(ack), 0,
+      reinterpret_cast<sockaddr *>(&peer), sizeof(peer));
+  LOG("FLOW event=%s seq=%lu length=%u ack=%lu Q=%u W=%u ack_bytes=%d\n",
+      event, seq, length, accepted, q, 8 - q, sent);
+}
+#endif
 void applicationTask(void *) {
   a4::Message message{};
   uint32_t expected = 1;
@@ -75,7 +99,16 @@ void applicationTask(void *) {
     LOG("APP WAIT: blocking on port 6401 queue wait_start_ms=%lu expected=%lu\n",
         static_cast<unsigned long>(started), static_cast<unsigned long>(expected));
     // Blocks without polling when the eight-slot application queue is empty.
+#ifdef Q3_DELAY_MS
+    if (Q3_DELAY_MS) vTaskDelay(pdMS_TO_TICKS(Q3_DELAY_MS));
+    xSemaphoreTake(readable, portMAX_DELAY);
+    xSemaphoreTake(receiverMutex, portMAX_DELAY);
+    if (xQueueReceive(messages, &message, 0) != pdTRUE) fatal("receive slot accounting");
+    advertise("read", a4::read32(message.payload), message.length);
+    xSemaphoreGive(receiverMutex);
+#else
     if (xQueueReceive(messages, &message, portMAX_DELAY) != pdTRUE) continue;
+#endif
     const uint32_t delivered = millis();
     const bool valid = a4::verify(message, expected);
     allValid = allValid && valid;
@@ -86,14 +119,14 @@ void applicationTask(void *) {
         static_cast<unsigned long>(delivered - started),
         static_cast<unsigned>(uxQueueMessagesWaiting(messages)), valid ? "PASS" : "FAIL");
     if (expected == a4::kMessages) {
-      LOG("APP SUMMARY messages=20 bytes=%lu order/length/every-byte=%s\n",
-          static_cast<unsigned long>(totalBytes), allValid ? "PASS" : "FAIL");
+      LOG("APP SUMMARY messages=%lu bytes=%lu order/length/every-byte=%s\n",
+          a4::kMessages, static_cast<unsigned long>(totalBytes), allValid ? "PASS" : "FAIL");
     }
     LOG("APP timing wait_start_ms=%lu delivery_ms=%lu blocked_interval_ms=%lu\n",
         static_cast<unsigned long>(started), static_cast<unsigned long>(delivered),
         static_cast<unsigned long>(delivered - started));
     if (expected > a4::kMessages) {
-      LOG("RUN INVALID: extra delivery after 20 messages; reset BOTH boards for a new run (serial r).\n");
+      LOG("RUN INVALID: extra delivery after final message; reset BOTH boards for a new run (serial r).\n");
     }
     ++expected;
   }
@@ -116,8 +149,10 @@ uint8_t *receiveHeader(uint8_t (&packet)[1536], size_t &length, bool wait) {
 void transportTask(void *) {
   uint8_t packet[1536];
   a4::Message message{};
+#ifndef Q3_DELAY_MS
   uint32_t accepted = 0;
   sockaddr_in peer{};
+#endif
   peer.sin_family = AF_INET;
   bool injected = false;
   for (;;) {
@@ -137,6 +172,9 @@ void transportTask(void *) {
       LOG("discard DATA seq=%lu received_crc=%08lx computed_crc=%08lx\n", seq, received, computed);
       continue;
     }
+#ifdef Q3_DELAY_MS
+    xSemaphoreTake(receiverMutex, portMAX_DELAY);
+#endif
     const char *result;
     if (seq <= accepted) result = "duplicate";
     else if (seq != accepted + 1) result = "out-of-order";
@@ -148,7 +186,14 @@ void transportTask(void *) {
         LOG("sender IP=%s\n", inet_ntoa(peer.sin_addr));
       }
       ++accepted;
+#ifdef Q3_DELAY_MS
+      xSemaphoreGive(readable);
+#endif
     }
+#ifdef Q3_DELAY_MS
+    advertise(result, seq, message.length);
+    xSemaphoreGive(receiverMutex);
+#else
     uint8_t ack[a4::kHeader]{};
     a4::write16(ack, 6401);
     a4::write16(ack + 2, 6400);
@@ -158,6 +203,7 @@ void transportTask(void *) {
     int sent = sendto(rawSocket, ack, sizeof(ack), 0, reinterpret_cast<sockaddr *>(&peer), sizeof(peer));
     LOG("RX DATA seq=%lu length=%u %s; TX ACK=%lu Window=4 result=%d\n",
         seq, message.length, result, accepted, sent);
+#endif
   }
 }
 #else
@@ -180,6 +226,7 @@ void transportTask(void *) {
   peer.sin_addr.s_addr = inet_addr("192.168.4.1");
   uint8_t packet[1536];
   uint32_t acked = 0, highest = 0, ready = 0, timer = 0, first = 0;
+  uint32_t limit = 1;
   bool injected = false, started = false;
   auto transmit = [&](uint32_t seq, bool retry) {
     size_t size = a4::encode(packet, slot(seq));
@@ -194,7 +241,7 @@ void transportTask(void *) {
       break;
     }
     while (xSemaphoreTake(readySlots, 0) == pdTRUE) ++ready;
-    while (highest < ready && highest < (acked ? acked + 4 : 1)) {
+    while (highest < ready && highest < limit) {
       const uint32_t now = millis();
       if (!started) { started = true; first = now; }
       if (!transmit(highest + 1, false)) break;
@@ -214,12 +261,21 @@ void transportTask(void *) {
       uint32_t received = a4::read32(h + 16);
       a4::write32(h + 16, 0);
       uint32_t computed = a4::crc32(h, size);
+      const uint16_t window = a4::read16(h + 14);
+#ifdef Q3_DELAY_MS
+      const bool validWindow = window <= 8;
+#else
+      const bool validWindow = window == 4;
+#endif
       if (received != computed || a4::read16(h) != 6401 || a4::read16(h + 2) != 6400 ||
-          a4::read32(h + 4) || a4::read16(h + 12) || a4::read16(h + 14) != 4 || ack > highest) {
+          a4::read32(h + 4) || a4::read16(h + 12) || !validWindow || ack > highest) {
         LOG("reject ACK=%lu Window=%u received_crc=%08lx computed_crc=%08lx As=%lu highest=%lu\n",
             ack, a4::read16(h + 14), received, computed, acked, highest);
       } else {
-        LOG("RX valid ACK=%lu Window=4 previous_As=%lu\n", ack, acked);
+        const uint32_t previous = limit;
+        if ((ack || acked) && ack + window > limit) limit = ack + window;
+        LOG("RX valid ACK=%lu Window=%u previous_As=%lu R_before=%lu R=%lu highest=%lu\n",
+            ack, window, acked, previous, limit, highest);
         if (ack > acked) {
           timer = millis();
           while (acked < ack) { ++acked; xSemaphoreGive(freeSlots); }
@@ -234,7 +290,7 @@ void transportTask(void *) {
     }
     vTaskDelay(1);
   }
-  if (acked == a4::kMessages) LOG("TX complete valid ACK 20\n");
+  if (acked == a4::kMessages) LOG("TX complete valid ACK %lu\n", acked);
   vTaskDelete(nullptr);
 }
 #endif
@@ -248,12 +304,22 @@ void setup() {
     for (;;) delay(1000);
   }
   LOG("RUN BEGIN; serial commands: l=replay saved transcript, r=restart board\n");
+#ifdef Q3_DELAY_MS
+  LOG("firmware=a4-q3-v1 role=%s N=32 slots=8 app_delay=%u initial_pause=none timer_ms=500 faults=none\n",
+      A4_AP ? "AP" : "transmitter", Q3_DELAY_MS);
+#else
   LOG("firmware=a4-q2-v1 role=%s N=20 slots=8 app_delay=0 Window=4 timer_ms=500 fault=%s\n",
       A4_AP ? "AP" : "transmitter", kRun);
+#endif
   const uint8_t crcTest[] = "123456789";
   if (a4::crc32(crcTest, 9) != 0xcbf43926) fatal("CRC self-test failed");
   LOG("CRC self-test 123456789 = CBF43926 PASS\n");
 #if A4_AP
+#ifdef Q3_DELAY_MS
+  receiverMutex = xSemaphoreCreateMutex();
+  readable = xSemaphoreCreateCounting(8, 0);
+  if (!receiverMutex || !readable) fatal("receiver synchronization allocation");
+#endif
   messages = xQueueCreate(8, sizeof(a4::Message));
   if (!messages) fatal("queue allocation");
 #else
