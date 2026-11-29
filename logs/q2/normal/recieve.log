@@ -1,0 +1,269 @@
+[45287 ms][q2-normal] sender IP=192.168.4.2
+[45287 ms][q2-normal] APP delivery number=1 expected=1 length=1460 wait_ms=44018 Q=0 verify=PASS
+[45298 ms][q2-normal] RX DATA seq=1 length=1460 accepted; TX ACK=1 Window=4 result=20
+[45298 ms][q2-normal] APP timing wait_start_ms=1269 delivery_ms=45287 blocked_interval_ms=44018
+[45308 ms][q2-normal] RX DATA seq=2 length=1460 accepted; TX ACK=2 Window=4 result=20
+[45319 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45309 expected=2
+[45329 ms][q2-normal] RX DATA seq=3 length=1460 accepted; TX ACK=3 Window=4 result=20
+[45330 ms][q2-normal] APP delivery number=2 expected=2 length=1460 wait_ms=21 Q=2 verify=PASS
+[45340 ms][q2-normal] RX DATA seq=4 length=1460 accepted; TX ACK=4 Window=4 result=20
+[45351 ms][q2-normal] APP timing wait_start_ms=45309 delivery_ms=45330 blocked_interval_ms=21
+[45351 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45351 expected=3
+[45361 ms][q2-normal] RX DATA seq=5 length=1460 accepted; TX ACK=5 Window=4 result=20
+[45372 ms][q2-normal] APP delivery number=3 expected=3 length=1460 wait_ms=11 Q=2 verify=PASS
+[45382 ms][q2-normal] RX DATA seq=6 length=1460 accepted; TX ACK=6 Window=4 result=20
+[45383 ms][q2-normal] APP timing wait_start_ms=45351 delivery_ms=45362 blocked_interval_ms=11
+[45393 ms][q2-normal] RX DATA seq=7 length=1460 accepted; TX ACK=7 Window=4 result=20
+[45404 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45394 expected=4
+[45414 ms][q2-normal] RX DATA seq=8 length=1460 accepted; TX ACK=8 Window=4 result=20
+[45414 ms][q2-normal] APP delivery number=4 expected=4 length=1460 wait_ms=20 Q=4 verify=PASS
+[45425 ms][q2-normal] RX DATA seq=9 length=1460 accepted; TX ACK=9 Window=4 result=20
+[45435 ms][q2-normal] APP timing wait_start_ms=45394 delivery_ms=45414 blocked_interval_ms=20
+[45445 ms][q2-normal] RX DATA seq=10 length=1460 accepted; TX ACK=10 Window=4 result=20
+[45446 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45446 expected=5
+[45456 ms][q2-normal] RX DATA seq=11 length=1460 accepted; TX ACK=11 Window=4 result=20
+[45467 ms][q2-normal] APP delivery number=5 expected=5 length=1460 wait_ms=11 Q=6 verify=PASS
+[45477 ms][q2-normal] RX DATA seq=12 length=1460 accepted; TX ACK=12 Window=4 result=20
+[45478 ms][q2-normal] APP timing wait_start_ms=45446 delivery_ms=45457 blocked_interval_ms=11
+[45488 ms][q2-normal] RX DATA seq=13 length=1460 accepted; TX ACK=13 Window=4 result=20
+[45499 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45489 expected=6
+[45509 ms][q2-normal] RX DATA seq=14 length=1460 queue-full; TX ACK=13 Window=4 result=20
+[45510 ms][q2-normal] APP delivery number=6 expected=6 length=1460 wait_ms=21 Q=7 verify=PASS
+[45520 ms][q2-normal] RX DATA seq=15 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[45531 ms][q2-normal] APP timing wait_start_ms=45489 delivery_ms=45510 blocked_interval_ms=21
+[45541 ms][q2-normal] RX DATA seq=16 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[45542 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45542 expected=7
+[45552 ms][q2-normal] RX DATA seq=17 length=1460 out-of-order; TX ACK=13 Window=4 result=20
+[45563 ms][q2-normal] APP delivery number=7 expected=7 length=1460 wait_ms=10 Q=6 verify=PASS
+[45573 ms][q2-normal] APP timing wait_start_ms=45542 delivery_ms=45552 blocked_interval_ms=10
+[45573 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45573 expected=8
+[45583 ms][q2-normal] APP delivery number=8 expected=8 length=1460 wait_ms=10 Q=5 verify=PASS
+[45594 ms][q2-normal] APP timing wait_start_ms=45573 delivery_ms=45583 blocked_interval_ms=10
+[45604 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45604 expected=9
+[45604 ms][q2-normal] APP delivery number=9 expected=9 length=1460 wait_ms=0 Q=4 verify=PASS
+[45614 ms][q2-normal] APP timing wait_start_ms=45604 delivery_ms=45604 blocked_interval_ms=0
+[45625 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45625 expected=10
+[45635 ms][q2-normal] APP delivery number=10 expected=10 length=1460 wait_ms=10 Q=3 verify=PASS
+[45645 ms][q2-normal] APP timing wait_start_ms=45625 delivery_ms=45635 blocked_interval_ms=10
+[45645 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45645 expected=11
+[45656 ms][q2-normal] APP delivery number=11 expected=11 length=1460 wait_ms=11 Q=2 verify=PASS
+[45666 ms][q2-normal] APP timing wait_start_ms=45645 delivery_ms=45656 blocked_interval_ms=11
+[45676 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45676 expected=12
+[45687 ms][q2-normal] APP delivery number=12 expected=12 length=1460 wait_ms=11 Q=1 verify=PASS
+[45687 ms][q2-normal] APP timing wait_start_ms=45676 delivery_ms=45687 blocked_interval_ms=11
+[45697 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45697 expected=13
+[45707 ms][q2-normal] APP delivery number=13 expected=13 length=1460 wait_ms=10 Q=0 verify=PASS
+[45718 ms][q2-normal] APP timing wait_start_ms=45697 delivery_ms=45707 blocked_interval_ms=10
+[45718 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=45718 expected=14
+[46025 ms][q2-normal] APP delivery number=14 expected=14 length=1460 wait_ms=306 Q=0 verify=PASS
+[46025 ms][q2-normal] APP timing wait_start_ms=45718 delivery_ms=46024 blocked_interval_ms=306
+[46035 ms][q2-normal] RX DATA seq=14 length=1460 accepted; TX ACK=14 Window=4 result=20
+[46046 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46035 expected=15
+[46056 ms][q2-normal] RX DATA seq=15 length=1460 accepted; TX ACK=15 Window=4 result=20
+[46057 ms][q2-normal] APP delivery number=15 expected=15 length=1460 wait_ms=22 Q=1 verify=PASS
+[46067 ms][q2-normal] RX DATA seq=16 length=1460 accepted; TX ACK=16 Window=4 result=20
+[46078 ms][q2-normal] APP timing wait_start_ms=46035 delivery_ms=46057 blocked_interval_ms=22
+[46078 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46078 expected=16
+[46088 ms][q2-normal] RX DATA seq=17 length=1460 accepted; TX ACK=17 Window=4 result=20
+[46099 ms][q2-normal] APP delivery number=16 expected=16 length=1460 wait_ms=11 Q=1 verify=PASS
+[46109 ms][q2-normal] RX DATA seq=18 length=1460 accepted; TX ACK=18 Window=4 result=20
+[46110 ms][q2-normal] APP timing wait_start_ms=46078 delivery_ms=46089 blocked_interval_ms=11
+[46120 ms][q2-normal] RX DATA seq=19 length=1460 accepted; TX ACK=19 Window=4 result=20
+[46131 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46121 expected=17
+[46141 ms][q2-normal] RX DATA seq=20 length=17 accepted; TX ACK=20 Window=4 result=20
+[46142 ms][q2-normal] APP delivery number=17 expected=17 length=1460 wait_ms=21 Q=3 verify=PASS
+[46152 ms][q2-normal] APP timing wait_start_ms=46121 delivery_ms=46142 blocked_interval_ms=21
+[46162 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46162 expected=18
+[46172 ms][q2-normal] APP delivery number=18 expected=18 length=1460 wait_ms=10 Q=2 verify=PASS
+[46183 ms][q2-normal] APP timing wait_start_ms=46162 delivery_ms=46172 blocked_interval_ms=10
+[46183 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46183 expected=19
+[46193 ms][q2-normal] APP delivery number=19 expected=19 length=1460 wait_ms=10 Q=1 verify=PASS
+[46203 ms][q2-normal] APP timing wait_start_ms=46183 delivery_ms=46193 blocked_interval_ms=10
+[46214 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46214 expected=20
+[46224 ms][q2-normal] APP delivery number=20 expected=20 length=17 wait_ms=10 Q=0 verify=PASS
+[46224 ms][q2-normal] APP SUMMARY messages=20 bytes=27757 order/length/every-byte=PASS
+[46234 ms][q2-normal] APP timing wait_start_ms=46214 delivery_ms=46224 blocked_interval_ms=10
+[46245 ms][q2-normal] APP WAIT: blocking on port 6401 queue wait_start_ms=46245 expected=21
+[102815 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[103313 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[103814 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[104320 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[104816 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[105317 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[105820 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[106319 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[106821 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[107321 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[107822 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[108323 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[108825 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[109336 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[109841 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[110350 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[110852 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[111353 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[111865 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[112366 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[112867 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[113369 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[113871 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[114382 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[114883 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[115385 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[115897 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[116409 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[116909 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[117421 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[117922 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[118434 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[118934 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[119437 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[119941 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[120450 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[120951 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[121453 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[121954 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[122457 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[122956 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[123457 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[123958 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[124460 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[124972 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[125475 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[125974 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[126475 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[126976 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[127478 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[127978 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[128479 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[128981 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[129482 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[129983 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[130485 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[130986 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[131487 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[131988 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[132489 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[132993 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[133491 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[133994 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[134494 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[134996 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[135499 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[136009 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[136511 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[137012 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[137515 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[138017 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[138528 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[139039 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[139552 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[140052 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[140553 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[141054 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[141567 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[142067 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[142569 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[143070 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[143571 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[144073 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[144584 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[145085 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[145586 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[146088 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[146589 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[147090 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[147591 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[148103 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[148604 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[149105 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[149606 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[150107 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[150608 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[151109 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[151621 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[152122 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[152623 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[153136 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[153648 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[154160 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[154672 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[155185 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[155696 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[156209 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[156719 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[157219 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[157721 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[158221 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[158722 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[159236 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[159748 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[160247 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[160748 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[161250 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[161751 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[162253 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[162754 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[163254 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[163756 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[164257 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[164771 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[165281 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[165783 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[166295 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[166806 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[167309 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[167808 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[168309 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[168810 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[169311 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[169814 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[170326 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[170826 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[171327 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[171828 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[172329 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[172830 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[173334 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[173832 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[174344 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[174856 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[175368 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[175870 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[176371 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[176872 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[177373 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[177876 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[178376 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[178880 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[179377 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[179881 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[180379 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[180880 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[181381 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[181883 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[182384 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[182885 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[183386 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[183887 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[184389 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[184890 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[185394 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[185904 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[186415 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[186915 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[187416 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[187919 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[188432 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[188943 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[189443 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[189944 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[190445 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[190957 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[191458 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[191959 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[192460 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[192961 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[193462 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[193963 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
+[194464 ms][q2-normal] RX DATA seq=1 length=1460 duplicate; TX ACK=20 Window=4 result=20
