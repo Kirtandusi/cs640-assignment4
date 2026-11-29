@@ -37,3 +37,4 @@
 - 2026-11-29T16:48Z [USER] The 164332 capture paired the fast AP with the slow transmitter environment. Receiver PASS stands; user is rerunning with matched environments for Q3 evidence.
 - 2026-11-29T16:59Z [CODE] Q4 ap_q4 and transmitter_q4 implement monitoring under logs/q4/loss, paused reads, AP command 1 after sender ACK (8,0), one dropped (8,1), periodic 500 ms repeats and automatic resume on accepted DATA 9.
 - 2026-11-29T16:59Z [TOOL] Six Q2/Q3/Q4 builds, Q4 cppcheck roles, 32-message codec and repeat timer tests, monitor path/flush checks passed. Hardware Q4 run pending.
+- 2026-11-29T17:01Z [TOOL] Integrated Q3 transmitter logs from a9970e7 with Q4 code at 79c6b4d. Sole conflict was generated monitor bytecode, rebuilt from Q4 source.
