@@ -1,0 +1,259 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1171 ms][q4-loss] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1171 ms][q4-loss] firmware=a4-q4-v1 role=transmitter N=32 slots=8 app_delay=0 initial_reads=paused data_timer_ms=500 update_timer_ms=500 fault=drop-first-ACK(8,1)
+[1192 ms][q4-loss] CRC self-test 123456789 = CBF43926 PASS
+[5750 ms][q4-loss] Client IP=192.168.4.2 AP IP=192.168.4.1
+[5752 ms][q4-loss] TX first seq=1 length=1460 result=1480 As=0
+[5753 ms][q4-loss] outstanding=1..1 timer_start_ms=5751
+[5763 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[6251 ms][q4-loss] TIMEOUT timer_start_ms=5751 elapsed_ms=500 retransmit=1..1
+[6252 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[6257 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[6753 ms][q4-loss] TIMEOUT timer_start_ms=6253 elapsed_ms=500 retransmit=1..1
+[6754 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[6757 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[7255 ms][q4-loss] TIMEOUT timer_start_ms=6755 elapsed_ms=500 retransmit=1..1
+[7256 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[7259 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[7757 ms][q4-loss] TIMEOUT timer_start_ms=7257 elapsed_ms=500 retransmit=1..1
+[7758 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[7762 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[8259 ms][q4-loss] TIMEOUT timer_start_ms=7759 elapsed_ms=500 retransmit=1..1
+[8260 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[8264 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[8761 ms][q4-loss] TIMEOUT timer_start_ms=8261 elapsed_ms=500 retransmit=1..1
+[8762 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[8766 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[9263 ms][q4-loss] TIMEOUT timer_start_ms=8763 elapsed_ms=500 retransmit=1..1
+[9264 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[9267 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[9765 ms][q4-loss] TIMEOUT timer_start_ms=9265 elapsed_ms=500 retransmit=1..1
+[9766 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[9770 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[10267 ms][q4-loss] TIMEOUT timer_start_ms=9767 elapsed_ms=500 retransmit=1..1
+[10268 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[10271 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[10769 ms][q4-loss] TIMEOUT timer_start_ms=10269 elapsed_ms=500 retransmit=1..1
+[10770 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[10773 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[11271 ms][q4-loss] TIMEOUT timer_start_ms=10771 elapsed_ms=500 retransmit=1..1
+[11272 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[11276 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[11773 ms][q4-loss] TIMEOUT timer_start_ms=11273 elapsed_ms=500 retransmit=1..1
+[11774 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[11777 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[12274 ms][q4-loss] TIMEOUT timer_start_ms=11774 elapsed_ms=500 retransmit=1..1
+[12275 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[12278 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[12776 ms][q4-loss] TIMEOUT timer_start_ms=12276 elapsed_ms=500 retransmit=1..1
+[12777 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[12780 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[13278 ms][q4-loss] TIMEOUT timer_start_ms=12778 elapsed_ms=500 retransmit=1..1
+[13279 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[13282 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[13780 ms][q4-loss] TIMEOUT timer_start_ms=13280 elapsed_ms=500 retransmit=1..1
+[13781 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[13784 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[14282 ms][q4-loss] TIMEOUT timer_start_ms=13782 elapsed_ms=500 retransmit=1..1
+[14283 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[14286 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[14783 ms][q4-loss] TIMEOUT timer_start_ms=14283 elapsed_ms=500 retransmit=1..1
+[14784 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[14787 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[15285 ms][q4-loss] TIMEOUT timer_start_ms=14785 elapsed_ms=500 retransmit=1..1
+[15286 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[15289 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[15787 ms][q4-loss] TIMEOUT timer_start_ms=15287 elapsed_ms=500 retransmit=1..1
+[15788 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[15793 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[16289 ms][q4-loss] TIMEOUT timer_start_ms=15789 elapsed_ms=500 retransmit=1..1
+[16290 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[16294 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[16791 ms][q4-loss] TIMEOUT timer_start_ms=16291 elapsed_ms=500 retransmit=1..1
+[16792 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[16795 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[17293 ms][q4-loss] TIMEOUT timer_start_ms=16793 elapsed_ms=500 retransmit=1..1
+[17294 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[17297 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[17795 ms][q4-loss] TIMEOUT timer_start_ms=17295 elapsed_ms=500 retransmit=1..1
+[17796 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[17799 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[18297 ms][q4-loss] TIMEOUT timer_start_ms=17797 elapsed_ms=500 retransmit=1..1
+[18298 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[18302 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[18799 ms][q4-loss] TIMEOUT timer_start_ms=18299 elapsed_ms=500 retransmit=1..1
+[18800 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[18803 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[19301 ms][q4-loss] TIMEOUT timer_start_ms=18801 elapsed_ms=500 retransmit=1..1
+[19302 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[19305 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[19803 ms][q4-loss] TIMEOUT timer_start_ms=19303 elapsed_ms=500 retransmit=1..1
+[19804 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[19808 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[20305 ms][q4-loss] TIMEOUT timer_start_ms=19805 elapsed_ms=500 retransmit=1..1
+[20306 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[20311 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[20807 ms][q4-loss] TIMEOUT timer_start_ms=20307 elapsed_ms=500 retransmit=1..1
+[20808 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[20826 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[21308 ms][q4-loss] TIMEOUT timer_start_ms=20808 elapsed_ms=500 retransmit=1..1
+[21309 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[21312 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[21809 ms][q4-loss] TIMEOUT timer_start_ms=21309 elapsed_ms=500 retransmit=1..1
+[21810 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[21818 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[22311 ms][q4-loss] TIMEOUT timer_start_ms=21811 elapsed_ms=500 retransmit=1..1
+[22312 ms][q4-loss] TX retry seq=1 length=1460 result=1480 As=0
+[22315 ms][q4-loss] reject ACK=8 Window=0 received_crc=ad35bbe9 computed_crc=ad35bbe9 As=0 highest=1
+[22813 ms][q4-loss] TIMEOUT timer_start_ms=22313 elapsed_ms=500 retransmit=1..1
+[22813 ms][q4-loss] TX retry seq=1 length=1460 result=-1 As=0
+[23324 ms][q4-loss] TIMEOUT timer_start_ms=22824 elapsed_ms=500 retransmit=1..1
+[23324 ms][q4-loss] TX retry seq=1 length=1460 result=-1 As=0
+[23835 ms][q4-loss] TIMEOUT timer_start_ms=23335 elapsed_ms=500 retransmit=1..1
+[23835 ms][q4-loss] TX retry seq=1 length=1460 result=-1 As=0
+[24214 ms][q4-loss] Restart requested; RAM transcript will be cleared.
+x��ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x420751ba
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+[1176 ms][q4-loss] RUN BEGIN; serial commands: l=replay saved transcript, r=restart board
+[1177 ms][q4-loss] firmware=a4-q4-v1 role=transmitter N=32 slots=8 app_delay=0 initial_reads=paused data_timer_ms=500 update_timer_ms=500 fault=drop-first-ACK(8,1)
+[1197 ms][q4-loss] CRC self-test 123456789 = CBF43926 PASS
+[1354 ms][q4-loss] Client IP=192.168.4.2 AP IP=192.168.4.1
+[1355 ms][q4-loss] TX first seq=1 length=1460 result=1480 As=0
+[1356 ms][q4-loss] outstanding=1..1 timer_start_ms=1354
+[1366 ms][q4-loss] RX valid ACK=1 Window=7 previous_As=0 R_before=1 R=8 highest=1
+[1368 ms][q4-loss] TX first seq=2 length=1460 result=1480 As=1
+[1379 ms][q4-loss] outstanding=2..2 timer_start_ms=1367
+[1380 ms][q4-loss] TX first seq=3 length=1460 result=1480 As=1
+[1390 ms][q4-loss] outstanding=2..3 timer_start_ms=1367
+[1392 ms][q4-loss] TX first seq=4 length=1460 result=1480 As=1
+[1392 ms][q4-loss] outstanding=2..4 timer_start_ms=1367
+[1403 ms][q4-loss] TX first seq=5 length=1460 result=1480 As=1
+[1403 ms][q4-loss] outstanding=2..5 timer_start_ms=1367
+[1415 ms][q4-loss] TX first seq=6 length=1460 result=1480 As=1
+[1415 ms][q4-loss] outstanding=2..6 timer_start_ms=1367
+[1426 ms][q4-loss] TX first seq=7 length=1460 result=1480 As=1
+[1427 ms][q4-loss] outstanding=2..7 timer_start_ms=1367
+[1438 ms][q4-loss] TX first seq=8 length=1460 result=1480 As=1
+[1438 ms][q4-loss] outstanding=2..8 timer_start_ms=1367
+[1439 ms][q4-loss] RX valid ACK=2 Window=6 previous_As=1 R_before=8 R=8 highest=8
+[1449 ms][q4-loss] RX valid ACK=3 Window=5 previous_As=2 R_before=8 R=8 highest=8
+[1460 ms][q4-loss] RX valid ACK=4 Window=4 previous_As=3 R_before=8 R=8 highest=8
+[1461 ms][q4-loss] RX valid ACK=5 Window=3 previous_As=4 R_before=8 R=8 highest=8
+[1472 ms][q4-loss] RX valid ACK=6 Window=2 previous_As=5 R_before=8 R=8 highest=8
+[1483 ms][q4-loss] RX valid ACK=7 Window=1 previous_As=6 R_before=8 R=8 highest=8
+[1484 ms][q4-loss] RX valid ACK=8 Window=0 previous_As=7 R_before=8 R=8 highest=8
+[1494 ms][q4-loss] ACK (8,0) confirmed; outstanding=0. Type 1 on AP to release one read.
+[14176 ms][q4-loss] FAULT dropped first ACK (8,1) As=8 R=8 outstanding=0
+[14587 ms][q4-loss] RX valid ACK=8 Window=1 previous_As=8 R_before=8 R=9 highest=8
+[14589 ms][q4-loss] TX first seq=9 length=1460 result=1480 As=8
+[14590 ms][q4-loss] outstanding=9..9 timer_start_ms=14588
+[14600 ms][q4-loss] RX valid ACK=9 Window=0 previous_As=8 R_before=9 R=9 highest=9
+[14611 ms][q4-loss] RX valid ACK=9 Window=1 previous_As=9 R_before=9 R=10 highest=9
+[14613 ms][q4-loss] TX first seq=10 length=1460 result=1480 As=9
+[14624 ms][q4-loss] outstanding=10..10 timer_start_ms=14612
+[14635 ms][q4-loss] RX valid ACK=10 Window=0 previous_As=9 R_before=10 R=10 highest=10
+[14646 ms][q4-loss] RX valid ACK=10 Window=1 previous_As=10 R_before=10 R=11 highest=10
+[14648 ms][q4-loss] TX first seq=11 length=1460 result=1480 As=10
+[14659 ms][q4-loss] outstanding=11..11 timer_start_ms=14647
+[14659 ms][q4-loss] RX valid ACK=11 Window=0 previous_As=10 R_before=11 R=11 highest=11
+[14689 ms][q4-loss] RX valid ACK=11 Window=1 previous_As=11 R_before=11 R=12 highest=11
+[14691 ms][q4-loss] TX first seq=12 length=1460 result=1480 As=11
+[14702 ms][q4-loss] outstanding=12..12 timer_start_ms=14690
+[14702 ms][q4-loss] RX valid ACK=12 Window=0 previous_As=11 R_before=12 R=12 highest=12
+[14732 ms][q4-loss] RX valid ACK=12 Window=1 previous_As=12 R_before=12 R=13 highest=12
+[14734 ms][q4-loss] TX first seq=13 length=1460 result=1480 As=12
+[14745 ms][q4-loss] outstanding=13..13 timer_start_ms=14733
+[14745 ms][q4-loss] RX valid ACK=13 Window=0 previous_As=12 R_before=13 R=13 highest=13
+[14774 ms][q4-loss] RX valid ACK=13 Window=1 previous_As=13 R_before=13 R=14 highest=13
+[14776 ms][q4-loss] TX first seq=14 length=1460 result=1480 As=13
+[14787 ms][q4-loss] outstanding=14..14 timer_start_ms=14775
+[14787 ms][q4-loss] RX valid ACK=14 Window=0 previous_As=13 R_before=14 R=14 highest=14
+[14817 ms][q4-loss] RX valid ACK=14 Window=1 previous_As=14 R_before=14 R=15 highest=14
+[14819 ms][q4-loss] TX first seq=15 length=1460 result=1480 As=14
+[14830 ms][q4-loss] outstanding=15..15 timer_start_ms=14818
+[14839 ms][q4-loss] RX valid ACK=15 Window=0 previous_As=14 R_before=15 R=15 highest=15
+[14870 ms][q4-loss] RX valid ACK=15 Window=1 previous_As=15 R_before=15 R=16 highest=15
+[14872 ms][q4-loss] TX first seq=16 length=1460 result=1480 As=15
+[14872 ms][q4-loss] outstanding=16..16 timer_start_ms=14871
+[14883 ms][q4-loss] RX valid ACK=16 Window=0 previous_As=15 R_before=16 R=16 highest=16
+[14913 ms][q4-loss] RX valid ACK=16 Window=1 previous_As=16 R_before=16 R=17 highest=16
+[14915 ms][q4-loss] TX first seq=17 length=1460 result=1480 As=16
+[14926 ms][q4-loss] outstanding=17..17 timer_start_ms=14914
+[14926 ms][q4-loss] RX valid ACK=17 Window=0 previous_As=16 R_before=17 R=17 highest=17
+[14955 ms][q4-loss] RX valid ACK=17 Window=1 previous_As=17 R_before=17 R=18 highest=17
+[14957 ms][q4-loss] TX first seq=18 length=1460 result=1480 As=17
+[14968 ms][q4-loss] outstanding=18..18 timer_start_ms=14956
+[14977 ms][q4-loss] RX valid ACK=18 Window=0 previous_As=17 R_before=18 R=18 highest=18
+[14998 ms][q4-loss] RX valid ACK=18 Window=1 previous_As=18 R_before=18 R=19 highest=18
+[15000 ms][q4-loss] TX first seq=19 length=1460 result=1480 As=18
+[15011 ms][q4-loss] outstanding=19..19 timer_start_ms=14999
+[15020 ms][q4-loss] RX valid ACK=19 Window=0 previous_As=18 R_before=19 R=19 highest=19
+[15041 ms][q4-loss] RX valid ACK=19 Window=1 previous_As=19 R_before=19 R=20 highest=19
+[15043 ms][q4-loss] TX first seq=20 length=1460 result=1480 As=19
+[15043 ms][q4-loss] outstanding=20..20 timer_start_ms=15042
+[15063 ms][q4-loss] RX valid ACK=20 Window=0 previous_As=19 R_before=20 R=20 highest=20
+[15083 ms][q4-loss] RX valid ACK=20 Window=1 previous_As=20 R_before=20 R=21 highest=20
+[15085 ms][q4-loss] TX first seq=21 length=1460 result=1480 As=20
+[15096 ms][q4-loss] outstanding=21..21 timer_start_ms=15084
+[15096 ms][q4-loss] RX valid ACK=21 Window=0 previous_As=20 R_before=21 R=21 highest=21
+[15127 ms][q4-loss] RX valid ACK=21 Window=1 previous_As=21 R_before=21 R=22 highest=21
+[15129 ms][q4-loss] TX first seq=22 length=1460 result=1480 As=21
+[15140 ms][q4-loss] outstanding=22..22 timer_start_ms=15128
+[15140 ms][q4-loss] RX valid ACK=22 Window=0 previous_As=21 R_before=22 R=22 highest=22
+[15169 ms][q4-loss] RX valid ACK=22 Window=1 previous_As=22 R_before=22 R=23 highest=22
+[15171 ms][q4-loss] TX first seq=23 length=1460 result=1480 As=22
+[15182 ms][q4-loss] outstanding=23..23 timer_start_ms=15170
+[15182 ms][q4-loss] RX valid ACK=23 Window=0 previous_As=22 R_before=23 R=23 highest=23
+[15212 ms][q4-loss] RX valid ACK=23 Window=1 previous_As=23 R_before=23 R=24 highest=23
+[15214 ms][q4-loss] TX first seq=24 length=1460 result=1480 As=23
+[15225 ms][q4-loss] outstanding=24..24 timer_start_ms=15213
+[15225 ms][q4-loss] RX valid ACK=24 Window=0 previous_As=23 R_before=24 R=24 highest=24
+[15254 ms][q4-loss] RX valid ACK=24 Window=1 previous_As=24 R_before=24 R=25 highest=24
+[15256 ms][q4-loss] TX first seq=25 length=1460 result=1480 As=24
+[15267 ms][q4-loss] outstanding=25..25 timer_start_ms=15255
+[15276 ms][q4-loss] RX valid ACK=25 Window=0 previous_As=24 R_before=25 R=25 highest=25
+[15307 ms][q4-loss] RX valid ACK=25 Window=1 previous_As=25 R_before=25 R=26 highest=25
+[15309 ms][q4-loss] TX first seq=26 length=1460 result=1480 As=25
+[15320 ms][q4-loss] outstanding=26..26 timer_start_ms=15308
+[15320 ms][q4-loss] RX valid ACK=26 Window=0 previous_As=25 R_before=26 R=26 highest=26
+[15350 ms][q4-loss] RX valid ACK=26 Window=1 previous_As=26 R_before=26 R=27 highest=26
+[15352 ms][q4-loss] TX first seq=27 length=1460 result=1480 As=26
+[15352 ms][q4-loss] outstanding=27..27 timer_start_ms=15351
+[15371 ms][q4-loss] RX valid ACK=27 Window=0 previous_As=26 R_before=27 R=27 highest=27
+[15392 ms][q4-loss] RX valid ACK=27 Window=1 previous_As=27 R_before=27 R=28 highest=27
+[15394 ms][q4-loss] TX first seq=28 length=1460 result=1480 As=27
+[15395 ms][q4-loss] outstanding=28..28 timer_start_ms=15393
+[15415 ms][q4-loss] RX valid ACK=28 Window=0 previous_As=27 R_before=28 R=28 highest=28
+[15435 ms][q4-loss] RX valid ACK=28 Window=1 previous_As=28 R_before=28 R=29 highest=28
+[15437 ms][q4-loss] TX first seq=29 length=1460 result=1480 As=28
+[15448 ms][q4-loss] outstanding=29..29 timer_start_ms=15436
+[15448 ms][q4-loss] RX valid ACK=29 Window=0 previous_As=28 R_before=29 R=29 highest=29
+[15478 ms][q4-loss] RX valid ACK=29 Window=1 previous_As=29 R_before=29 R=30 highest=29
+[15480 ms][q4-loss] TX first seq=30 length=1460 result=1480 As=29
+[15491 ms][q4-loss] outstanding=30..30 timer_start_ms=15479
+[15491 ms][q4-loss] RX valid ACK=30 Window=0 previous_As=29 R_before=30 R=30 highest=30
+[15522 ms][q4-loss] RX valid ACK=30 Window=1 previous_As=30 R_before=30 R=31 highest=30
+[15524 ms][q4-loss] TX first seq=31 length=1460 result=1480 As=30
+[15535 ms][q4-loss] outstanding=31..31 timer_start_ms=15523
+[15535 ms][q4-loss] RX valid ACK=31 Window=0 previous_As=30 R_before=31 R=31 highest=31
+[15564 ms][q4-loss] RX valid ACK=31 Window=1 previous_As=31 R_before=31 R=32 highest=31
+[15566 ms][q4-loss] TX first seq=32 length=17 result=37 As=31
+[15576 ms][q4-loss] outstanding=32..32 timer_start_ms=15565
+[15576 ms][q4-loss] RX valid ACK=32 Window=0 previous_As=31 R_before=32 R=32 highest=32
+[15587 ms][q4-loss] TX complete valid ACK 32
