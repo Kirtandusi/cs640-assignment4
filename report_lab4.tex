@@ -182,20 +182,81 @@ events within each board only.
 \vspace{2cm}
 
 \subsection*{Q3}
-% Write your answer here and insert your queue/window plot.
-% Plot queue occupancy Q and advertised Window W using the receiver's clock.
-% Identify a packet acknowledged before the application read it; mark both events.
-% Show one sender-side ACK (a,w), the resulting limit R, and newly allowed DATA.
-% Explain overflow prevention and compare the fast and slow runs.
-% State whether you used an initial pause in application reads.
-%
-% Example for inserting your plot (uncomment after adding the image):
-% \begin{figure}[H]
-%     \centering
-%     \includegraphics[width=\linewidth]{queue_window.pdf}
-%     \caption{Queue occupancy and advertised window during our slow run.}
-%     \label{fig:queue-window}
-% \end{figure}
+\textbf{Evidence:} firmware \texttt{a4-q3-v1}, $N=32$, 8 receive slots, no
+injected faults. Slow run (100~ms application delay):
+\texttt{logs/q3/slow/ap\_q3\_slow-20261129T164955\ldots log} (AP) and
+\texttt{transmitter\_q3\_slow-20261129T165006\ldots log} (sender). The AP
+header confirms the settings (line 11):
+\begin{small}
+\begin{verbatim}
+[1196 ms][q3-slow] firmware=a4-q3-v1 role=AP N=32 slots=8 app_delay=100
+    initial_pause=none timer_ms=500 faults=none
+\end{verbatim}
+\end{small}
+\textbf{We did not use an initial pause in application reads
+(\texttt{initial\_pause=none}).} The 100~ms reader fills the queue by itself.
+
+\paragraph{(a) Queue occupancy $Q$ and advertised Window $W$, slow run.}
+Figure~\ref{fig:queue-window} plots $Q$ and $W=8-Q$ against the AP's local
+time; the data are in \texttt{logs/q3/slow/queue.csv} and the plot was made
+with \texttt{scripts/plot\_q3.py}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{logs/q3/slow/queue.pdf}
+    \caption{Queue occupancy $Q$ and advertised window $W$ during the slow run
+    (AP clock). DATA 9 is acknowledged at 16294~ms and read at 17225~ms.}
+    \label{fig:queue-window}
+\end{figure}
+
+\begin{itemize}
+\item \textbf{Filling:} $Q$ rises from 1 to 8 between 16201 and 16294~ms while
+$W$ falls from 7 to 0 (AP log, lines 16 and 28):
+\begin{small}
+\begin{verbatim}
+[16201 ms] FLOW event=accepted seq=1 length=1460 ack=1 Q=1 W=7 ack_bytes=20
+[16294 ms] FLOW event=accepted seq=9 length=1460 ack=9 Q=8 W=0 ack_bytes=20
+\end{verbatim}
+\end{small}
+\item \textbf{Steady state:} each 100~ms read frees one slot ($Q=7$, $W=1$),
+the sender immediately refills it ($Q=8$, $W=0$), so $Q$ oscillates between 6
+and 8.
+\item \textbf{Draining:} the last DATA (seq 32) is accepted at 19216~ms (line
+147). After that nothing refills the queue, and the application reads about
+one message per 121~ms until the queue is empty (line 172):
+\begin{small}
+\begin{verbatim}
+[19216 ms] FLOW event=accepted seq=32 length=17 ack=32 Q=7 W=1 ack_bytes=20
+[20042 ms] FLOW event=read seq=32 length=17 ack=32 Q=0 W=8 ack_bytes=20
+\end{verbatim}
+\end{small}
+\end{itemize}
+At every event $W=8-Q$, and the run ends with all 32 messages verified
+(\texttt{APP SUMMARY messages=32 bytes=45277 order/length/every-byte=PASS},
+line 174).
+
+\paragraph{(b) A packet acknowledged before it was read.}
+DATA 9 is accepted into the queue and acknowledged at 16294~ms, but the
+application does not read it until 17225~ms, about 0.9~s later (AP log, lines
+28 and 64--65):
+\begin{small}
+\begin{verbatim}
+[16294 ms] FLOW event=accepted seq=9 length=1460 ack=9 Q=8 W=0 ack_bytes=20
+    <-- ACK 9 sent (message 9 queued, not yet read)
+...
+[17225 ms] FLOW event=read seq=9 length=1460 ack=16 Q=7 W=1 ack_bytes=20
+    <-- application read of message 9 frees a slot
+[17225 ms] APP delivery number=9 expected=9 length=1460 wait_ms=100 Q=7
+    verify=PASS
+\end{verbatim}
+\end{small}
+The two events are separate: the ACK (queue acceptance) frees the sender's
+copy, while the read frees the receiver's slot. By the time message 9 is read
+the receiver has already accepted DATA up to 16 (\texttt{ack=16}). Every
+message after the first behaves the same way; only message 1 is read
+immediately (1~ms after it is accepted).
+
+% Q3 (c) and (d): to be added.
 \vspace{2cm}
 
 \subsection*{Q4}
